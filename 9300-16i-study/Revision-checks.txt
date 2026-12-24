@@ -1,27 +1,17 @@
-Amiga PPC   |   KiCad 10   |   0.13   |   9300-16i-study
-All dimensions in mm from the top left of the component side.
+Amiga PPC Carrier | Engineering revision 0.19 | LSI 9300 | 24 December 2026
+Physical marking Rev 1.0. Engineering review only. Do not fabricate or power.
 
-PASS  All numbered pads retained on their original nets.
-PASS  Only F1, F2, TP1 and TP2 changed position.
-PASS  All schematic records unchanged apart from the draft number.
-PASS  Same perimeter, slot, cutouts, breakaway tabs and plate as the previous donor layout.
-PASS  884 track segments and 161 vias on all other nets unchanged, including PCI, clock, fan 12 V output and the regulated 3.3 V feed.
-PASS  Two existing 12 V vias repositioned. No additional vias. The via beside the F3 legend now sits between the fuses.
-PASS  AUX_5 reaches exactly J2.1 F2.1 TP2.1
-PASS  FAN_5 reaches exactly F2.2 J5.2
-PASS  AUX_12 reaches exactly J2.4 F1.1
-PASS  FUSED_12 reaches exactly F1.2 TP1.1 C1.1 C2.1 F3.1 U1.2
-PASS  FAN_12 reaches exactly F3.2 J6.2
-PASS  Both bracket fixings and both fan returns share the FDD ground.
-PASS  Nine J12 supply pads use the local 3.3 V rail. No PCI edge pad on this rail.
-PASS  F2 is 6.50 left of F3, TP2 is 4.00 left of TP1, F1 is 7.50 below TP1. Bracket and J5 positions retained.
-PASS  Straight 1.35 wide 12 V input track from J2 pin 4 to F1 pin 1.
-PASS  F2 input on right, output on left. Nearest pad edge is 12.575 from top edge.
-PASS  Initial J5, J6 and J2 plug envelopes remain clear. F2 pads clear the nominal 8.4 wide J5 corridor by 0.875.
-PASS  TP2 exposed pad starts 1.75 beyond the nominal 30.00 J2 insertion path.
-PASS  Both vertical board titles centred at Y 44.00 between fan holes Y 21.00 and 67.00.
-PASS  Six fan identification bars removed. Voltage labels retained front and back.
-PASS  Power and fan plate markings retained.
+Compared with the corresponding 0.18 board in the KiCad archive.
+Excluding the engineering revision field and the two new artwork footprints, the board files match byte for byte.
+The front artwork and all earlier legends are unchanged. The detachable plate remains blank on the rear.
+Rear artwork is readable with the PCI contacts at the bottom and the bracket on the right.
+The 790 UK Computing and 76 JMC polygons match their front counterparts after horizontal reflection about each centre.
+LOGO3 and LOGO4 carry no copper or pads and are excluded from the BOM and placement files.
+The JMC bounding box clears the side by 3.50 mm and the bottom of the main board by 4.365 mm.
 
-The plug and pad gaps use nominal plan dimensions. Check actual leads, screw heads, cable bends and module before manufacture.
-Electrical release remains on hold. R1 is open. PCI lengths, timing, thermal and power requirements are unresolved.
+All 140 exported net memberships, assembly lists and all 56 signal lengths are unchanged.
+Four copper layers, 862 track segments, 149 vias, 107 footprints including four logos, 46 proposed component placements.
+Ground-coverage.csv and Route-comparison.csv use revision 0.16 as the pre-reroute baseline.
+The 114.225 mm clock is unchanged. Clock voltage, signal timing, power delivery, temperature and fit remain unverified.
+
+Board SHA-256  1995c7e95c3e438cb3644434ae39875bf00f228a1a48dea7b9d15b86bf14a4d1

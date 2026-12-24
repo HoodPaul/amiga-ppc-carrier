@@ -1,0 +1,8 @@
+# Preserve the exact PCB bytes identified in each Revision-checks.txt.
+*.kicad_pcb -text
+# Keep the supplier import files identical to the copies in the ZIP.
+BOM/imports/*.csv -text
+*.pdf binary
+*.png binary
+*.xlsx binary
+*.zip binary

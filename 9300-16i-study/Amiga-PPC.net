@@ -1,0 +1,8008 @@
+(export
+	(version "E")
+	(design
+		(source "Amiga-PPC.kicad_sch")
+		(date "2026-12-24T21:05:56")
+		(tool "Eeschema 10.0.9")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "01   /   Mediator PCI to PrPMC")
+				(company "UK Computing  /  Amiga PPC Carrier – Rev 1.0")
+				(rev "0.19")
+				(date "2026-12-24")
+				(source "Amiga-PPC.kicad_sch")
+				(comment
+					(number "1")
+					(value "PRPMC8005E-1259   |   ENGINEERING REVIEW ONLY   |   NO FABRICATION")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/Power and cooling/")
+			(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			(title_block
+				(title "02   /   Local supply and fan headers")
+				(company "UK Computing  /  Amiga PPC Carrier – Rev 1.0")
+				(rev "0.19")
+				(date "2026-12-24")
+				(source "Power.kicad_sch")
+				(comment
+					(number "1")
+					(value "PRPMC8005E-1259   |   ENGINEERING REVIEW ONLY   |   NO FABRICATION")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/PCI edge bypass/")
+			(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			(title_block
+				(title "03   /   PCI edge bypass and returns")
+				(company "UK Computing  /  Amiga PPC Carrier – Rev 1.0")
+				(rev "0.19")
+				(date "2026-12-24")
+				(source "Bypass.kicad_sch")
+				(comment
+					(number "1")
+					(value "PRPMC8005E-1259   |   ENGINEERING REVIEW ONLY   |   NO FABRICATION")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "J1")
+			(value "PCI 2.2    /    A solder     B component")
+			(footprint "Artwork:PCI_32_Dual")
+			(fields
+				(field
+					(name "Review") "Dual key, 33 MHz. Verify A/B orientation, both notches, slot VIO, clock and PMC key before use.")
+				(field
+					(name "Footprint") "Artwork:PCI_32_Dual")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "PCI_32_DUAL")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Dual key, 33 MHz. Verify A/B orientation, both notches, slot VIO, clock and PMC key before use.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Amiga-PPC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Amiga-PPC.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "000f2862-22e3-5809-8f6c-a8c80eac3c67")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A2")
+						)
+						(pin
+							(num "A3")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "A10")
+						)
+						(pin
+							(num "A11")
+						)
+						(pin
+							(num "A14")
+						)
+						(pin
+							(num "A15")
+						)
+						(pin
+							(num "A16")
+						)
+						(pin
+							(num "A17")
+						)
+						(pin
+							(num "A18")
+						)
+						(pin
+							(num "A19")
+						)
+						(pin
+							(num "A20")
+						)
+						(pin
+							(num "A21")
+						)
+						(pin
+							(num "A22")
+						)
+						(pin
+							(num "A23")
+						)
+						(pin
+							(num "A24")
+						)
+						(pin
+							(num "A25")
+						)
+						(pin
+							(num "A26")
+						)
+						(pin
+							(num "A27")
+						)
+						(pin
+							(num "A28")
+						)
+						(pin
+							(num "A29")
+						)
+						(pin
+							(num "A30")
+						)
+						(pin
+							(num "A31")
+						)
+						(pin
+							(num "A32")
+						)
+						(pin
+							(num "A33")
+						)
+						(pin
+							(num "A34")
+						)
+						(pin
+							(num "A35")
+						)
+						(pin
+							(num "A36")
+						)
+						(pin
+							(num "A37")
+						)
+						(pin
+							(num "A38")
+						)
+						(pin
+							(num "A39")
+						)
+						(pin
+							(num "A40")
+						)
+						(pin
+							(num "A41")
+						)
+						(pin
+							(num "A42")
+						)
+						(pin
+							(num "A43")
+						)
+						(pin
+							(num "A44")
+						)
+						(pin
+							(num "A45")
+						)
+						(pin
+							(num "A46")
+						)
+						(pin
+							(num "A47")
+						)
+						(pin
+							(num "A48")
+						)
+						(pin
+							(num "A49")
+						)
+						(pin
+							(num "A52")
+						)
+						(pin
+							(num "A53")
+						)
+						(pin
+							(num "A54")
+						)
+						(pin
+							(num "A55")
+						)
+						(pin
+							(num "A56")
+						)
+						(pin
+							(num "A57")
+						)
+						(pin
+							(num "A58")
+						)
+						(pin
+							(num "A59")
+						)
+						(pin
+							(num "A60")
+						)
+						(pin
+							(num "A61")
+						)
+						(pin
+							(num "A62")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B2")
+						)
+						(pin
+							(num "B3")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "B8")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "B10")
+						)
+						(pin
+							(num "B11")
+						)
+						(pin
+							(num "B14")
+						)
+						(pin
+							(num "B15")
+						)
+						(pin
+							(num "B16")
+						)
+						(pin
+							(num "B17")
+						)
+						(pin
+							(num "B18")
+						)
+						(pin
+							(num "B19")
+						)
+						(pin
+							(num "B20")
+						)
+						(pin
+							(num "B21")
+						)
+						(pin
+							(num "B22")
+						)
+						(pin
+							(num "B23")
+						)
+						(pin
+							(num "B24")
+						)
+						(pin
+							(num "B25")
+						)
+						(pin
+							(num "B26")
+						)
+						(pin
+							(num "B27")
+						)
+						(pin
+							(num "B28")
+						)
+						(pin
+							(num "B29")
+						)
+						(pin
+							(num "B30")
+						)
+						(pin
+							(num "B31")
+						)
+						(pin
+							(num "B32")
+						)
+						(pin
+							(num "B33")
+						)
+						(pin
+							(num "B34")
+						)
+						(pin
+							(num "B35")
+						)
+						(pin
+							(num "B36")
+						)
+						(pin
+							(num "B37")
+						)
+						(pin
+							(num "B38")
+						)
+						(pin
+							(num "B39")
+						)
+						(pin
+							(num "B40")
+						)
+						(pin
+							(num "B41")
+						)
+						(pin
+							(num "B42")
+						)
+						(pin
+							(num "B43")
+						)
+						(pin
+							(num "B44")
+						)
+						(pin
+							(num "B45")
+						)
+						(pin
+							(num "B46")
+						)
+						(pin
+							(num "B47")
+						)
+						(pin
+							(num "B48")
+						)
+						(pin
+							(num "B49")
+						)
+						(pin
+							(num "B52")
+						)
+						(pin
+							(num "B53")
+						)
+						(pin
+							(num "B54")
+						)
+						(pin
+							(num "B55")
+						)
+						(pin
+							(num "B56")
+						)
+						(pin
+							(num "B57")
+						)
+						(pin
+							(num "B58")
+						)
+						(pin
+							(num "B59")
+						)
+						(pin
+							(num "B60")
+						)
+						(pin
+							(num "B61")
+						)
+						(pin
+							(num "B62")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J11")
+			(value "P11    /    64 contacts    /    10 mm stack")
+			(footprint "Artwork:PMC_71439_0164")
+			(fields
+				(field
+					(name "Review") "Molex 71439-0164. Prove stack height, paste, mating and peg fit on first article.")
+				(field
+					(name "Footprint") "Artwork:PMC_71439_0164")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "PMC_P11")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Molex 71439-0164. Prove stack height, paste, mating and peg fit on first article.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Amiga-PPC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Amiga-PPC.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8ffafa1b-4f66-5393-8863-6eb5361a6ae6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "57")
+						)
+						(pin
+							(num "59")
+						)
+						(pin
+							(num "61")
+						)
+						(pin
+							(num "63")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "52")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "56")
+						)
+						(pin
+							(num "58")
+						)
+						(pin
+							(num "60")
+						)
+						(pin
+							(num "62")
+						)
+						(pin
+							(num "64")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J12")
+			(value "P12    /    64 contacts    /    10 mm stack")
+			(footprint "Artwork:PMC_71439_0164")
+			(fields
+				(field
+					(name "Review") "Molex 71439-0164. Prove stack height, paste, mating and peg fit on first article.")
+				(field
+					(name "Footprint") "Artwork:PMC_71439_0164")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "PMC_P12")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Molex 71439-0164. Prove stack height, paste, mating and peg fit on first article.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Amiga-PPC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Amiga-PPC.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "431972f4-9324-5dab-9554-4ad8f49ee188")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "57")
+						)
+						(pin
+							(num "59")
+						)
+						(pin
+							(num "61")
+						)
+						(pin
+							(num "63")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "52")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "56")
+						)
+						(pin
+							(num "58")
+						)
+						(pin
+							(num "60")
+						)
+						(pin
+							(num "62")
+						)
+						(pin
+							(num "64")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "4k7")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "Proposed idle bias. Verify module pull network.")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Proposed idle bias. Verify module pull network.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Amiga-PPC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Amiga-PPC.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "926f3cf4-5285-5769-85aa-f49e7127a771")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "4k7")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "Proposed idle bias. Verify module pull network.")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Proposed idle bias. Verify module pull network.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Amiga-PPC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Amiga-PPC.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fed067b5-7156-596c-9af5-b4203f3efbcd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "4k7")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "Proposed idle bias. Verify module pull network.")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Proposed idle bias. Verify module pull network.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Amiga-PPC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Amiga-PPC.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1480135a-dd49-5018-911b-2b50d9ee4bbf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "4k7")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "Proposed idle bias. Verify module pull network.")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Proposed idle bias. Verify module pull network.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Amiga-PPC")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Amiga-PPC.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6321ffd1-ef35-55d5-b0e8-a4a12a8ea8d5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "22u / 25V")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(fields
+				(field
+					(name "Review") "X7R. Verify effective capacitance at working voltage.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R. Verify effective capacitance at working voltage.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "cff3d34b-6245-5520-afa8-08fd307d311b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "22u / 25V")
+			(footprint "Capacitor_SMD:C_1210_3225Metric")
+			(fields
+				(field
+					(name "Review") "X7R. Verify effective capacitance at working voltage.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1210_3225Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R. Verify effective capacitance at working voltage.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "8894230f-c6ca-50ca-8493-7554acebe875")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "10u / 10V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Review") "X7R. Verify effective capacitance at working voltage.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R. Verify effective capacitance at working voltage.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "ca0c8aa7-f3c9-5398-82b5-b18bb370bff4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "100n / 16V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Review") "X7R. Verify effective capacitance at working voltage.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R. Verify effective capacitance at working voltage.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "8bb443e2-369a-5fc6-8df1-76812cb15b0d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "100n / 16V")
+			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Review") "X7R. Verify effective capacitance at working voltage.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R. Verify effective capacitance at working voltage.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "f9b5d63f-8b6c-5b7b-94b1-76b5046e42f2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "Green")
+			(footprint "LED_SMD:LED_0805_2012Metric")
+			(fields
+				(field
+					(name "Review") "Status only, not a voltage monitor.")
+				(field
+					(name "Footprint") "LED_SMD:LED_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "LED")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Status only, not a voltage monitor.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "e8346e8c-880e-5761-a248-0b9b096fe632")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F1")
+			(value "2.5 A fast")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(fields
+				(field
+					(name "Review") "Provisional 32 V DC minimum. Check inrush and clearing rating.")
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "Fuse")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Provisional 32 V DC minimum. Check inrush and clearing rating.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "9d7fefa6-3adf-5f33-bd17-a07eed0a27af")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F2")
+			(value "0.5 A T")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(fields
+				(field
+					(name "Review") "Confirm fan start current and DC interrupt rating.")
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "Fuse")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Confirm fan start current and DC interrupt rating.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "5615053a-1b62-53a5-b895-c87a5ac78664")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "F3")
+			(value "0.5 A T")
+			(footprint "Fuse:Fuse_1206_3216Metric")
+			(fields
+				(field
+					(name "Review") "Confirm fan start current and DC interrupt rating.")
+				(field
+					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "Fuse")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Confirm fan start current and DC interrupt rating.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "483536d9-d78e-5717-9d6f-b2da9aad0061")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "TE 171826-4")
+			(footprint "Artwork:TE_171826-4_FDD_1x04_P2.50mm_Horizontal")
+			(fields
+				(field
+					(name "Review") "FDD Berg, horizontal. 171822-4 plug, 20 AWG. Check 1 +5 V, 2/3 GND, 4 +12 V.")
+				(field
+					(name "Footprint") "Artwork:TE_171826-4_FDD_1x04_P2.50mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "DC_IN")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "FDD Berg, horizontal. 171822-4 plug, 20 AWG. Check 1 +5 V, 2/3 GND, 4 +12 V.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "1855c99a-8c7e-5ee0-aace-c2d6223de483")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "5 V  /  XH 2P 90deg")
+			(footprint "Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal")
+			(fields
+				(field
+					(name "Review") "JST S2B-XH-A. Pin 1 ground. Same key on 5 V and 12 V. Verify voltage.")
+				(field
+					(name "Footprint") "Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "FAN5")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "JST S2B-XH-A. Pin 1 ground. Same key on 5 V and 12 V. Verify voltage.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "fec1e999-3052-533c-ba9c-b7070118c71b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J6")
+			(value "12 V  /  XH 2P 90deg")
+			(footprint "Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal")
+			(fields
+				(field
+					(name "Review") "JST S2B-XH-A. Pin 1 ground. Same key on 5 V and 12 V. Verify voltage.")
+				(field
+					(name "Footprint") "Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "FAN12")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "JST S2B-XH-A. Pin 1 ground. Same key on 5 V and 12 V. Verify voltage.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "e711cb07-59b5-5fd3-8912-46471c349545")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "2k18  0.1%")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "100 ppm/K or better. Short return to pin 7.")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "100 ppm/K or better. Short return to pin 7.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "491e03a6-3a25-52cd-ae54-80c5b6b6171f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "1k5")
+			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "Check LED brightness.")
+				(field
+					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "R")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Check LED brightness.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "8662f238-64a1-5433-b069-b86f3845f5c0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP1")
+			(value "FUSED_12")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "Review") "Supply check")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "Pad")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Supply check")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "5a106f87-2243-5596-8210-1851edc99ae0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "AUX_5")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "Review") "Supply check")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "Pad")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Supply check")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "01461fdf-ffd8-57dd-8d97-340c00ea0b3f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP3")
+			(value "PMC_3V3")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "Review") "Supply check")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "Pad")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Supply check")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "481ebdab-a86a-545c-921d-7ecc2061de2c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP4")
+			(value "GND")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "Review") "Supply check")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "Pad")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Supply check")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "51c179a7-c74d-50bb-9128-1e61ca16d055")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP5")
+			(value "PMC_3V3")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "Review") "Rail end beside P12")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "Pad")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Rail end beside P12")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "39c82943-9434-5983-bf6b-27b29c3bde3f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP6")
+			(value "GND")
+			(footprint "TestPoint:TestPoint_Pad_D1.5mm")
+			(fields
+				(field
+					(name "Review") "Rail end beside P12")
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_D1.5mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "Pad")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "Rail end beside P12")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "f742c50f-f4ee-569b-aef3-58ff032fbd7a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "OKL-T/6-W12P-C")
+			(footprint "Artwork:Murata_OKL_T6_P83")
+			(fields
+				(field
+					(name "Review") "P suffix positive logic. P83 per Fig 3. Verify sample. Reflow only.")
+				(field
+					(name "Footprint") "Artwork:Murata_OKL_T6_P83")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "OKL6P")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "P suffix positive logic. P83 per Fig 3. Verify sample. Reflow only.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Power and cooling")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Power.kicad_sch")
+			)
+			(sheetpath
+				(names "/Power and cooling/")
+				(tstamps "/27d7c850-1411-5185-851c-6223b504bf50/")
+			)
+			(tstamps "21e4d195-5f76-52cb-8c9c-a8e882125771")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A10 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A10 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "ab119921-adfc-5e87-a530-d1e80fc8c5d4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A16 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A16 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "b1c2b122-ec99-580d-89fb-a50677632869")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B19 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B19 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "2289a0e0-486a-5d26-be62-5b1aa89238e2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A59 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A59 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "d731cec0-865e-5e6e-b93f-eccf775b82c1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B59 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B59 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "1de144f0-38cc-5f7e-b4c9-5825b9640df1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A5 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A5 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "c65c6cc8-0ce0-595e-8b55-fd5ba5de0615")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A8 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A8 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "5c3a0a4b-a0b1-5f08-941a-167f3d6816f1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A61 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A61 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "ceefcf6e-d721-57c6-b27c-6243e5e77ffe")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A62 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A62 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "ad953567-1b13-5fc3-8e30-a5b0f71dfcf3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B5 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B5 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "5546279a-8580-5235-a7c6-fab39f10463d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B6 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B6 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "e51c2c1e-a3ff-502b-9de0-95d08eda6a25")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B61 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B61 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "4a06df7b-0fda-5d9d-ace8-b7e543e6bb26")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C18")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B62 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B62 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "54d3f3eb-c1ba-5f1b-815b-14acb13b3246")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C19")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A21 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A21 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "42377341-5a7a-5bc8-87c9-cfefedbb0376")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C20")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A27 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A27 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "fe303666-9f59-5270-8cdc-cb23d544ad4a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C21")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A33 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A33 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "f7886833-013e-5cdf-be2d-3c3acefe3c8b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C22")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A39 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A39 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "48d4bd5d-c486-50e9-a1cd-57cfc2330b3d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C23")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A45 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A45 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "e2f62f75-53a0-5c2e-9232-698dca5edf2a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C24")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-A53 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-A53 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "df49b232-2b60-592f-94e7-f4dc56706aae")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C25")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B25 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B25 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "e8e0eb8d-ec1a-5c0e-b5ed-5fc2483e4155")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C26")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B31 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B31 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "ca1d6e0b-b07b-54ce-9f1d-bacab6073324")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C27")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B36 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B36 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "a274f500-20fb-51a3-afa0-bcd199fcad64")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C28")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B41 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B41 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "fb966dd7-f9e5-5ccd-9dc2-a89723db8d05")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C29")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B43 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B43 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "e5c45b7a-2a2b-5bd5-90ca-9c52c56f56d4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C30")
+			(value "47n / 16V")
+			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Review") "X7R 16 V. Bypass J1-B54 at the edge. Check pad distance and return via.")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "UKC")
+				(part "C")
+				(description "")
+			)
+			(property
+				(name "Review")
+				(value "X7R 16 V. Bypass J1-B54 at the edge. Check pad distance and return via.")
+			)
+			(property
+				(name "Sheetname")
+				(value "PCI edge bypass")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Bypass.kicad_sch")
+			)
+			(sheetpath
+				(names "/PCI edge bypass/")
+				(tstamps "/86771e21-6f4c-5bda-92d6-e0c9f2ec6670/")
+			)
+			(tstamps "2e3efe0d-b676-595a-94c6-8fa41a696af3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "UKC")
+			(part "C")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "DC_IN")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "DC_IN")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "5V")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "12V")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "FAN12")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "FAN12")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "+12V")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "FAN5")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "FAN5")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "+5V")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "Fuse")
+			(fields
+				(field
+					(name "Reference") "F")
+				(field
+					(name "Value") "Fuse")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "LED")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "OKL6P")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "OKL6P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "ON_/_OFF")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "VOUT")
+					(type "power_out")
+				)
+				(pin
+					(num "5")
+					(name "SENSE")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "TRIM")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "NC_(no_SEQ)")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "PGOOD")
+					(type "open_collector")
+				)
+				(pin
+					(num "11")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "NC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "PCI_32_DUAL")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "PCI_32_DUAL")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "TRST#")
+					(type "passive")
+				)
+				(pin
+					(num "A2")
+					(name "+12V")
+					(type "passive")
+				)
+				(pin
+					(num "A3")
+					(name "TMS")
+					(type "passive")
+				)
+				(pin
+					(num "A4")
+					(name "TDI")
+					(type "passive")
+				)
+				(pin
+					(num "A5")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "A6")
+					(name "INTA#")
+					(type "passive")
+				)
+				(pin
+					(num "A7")
+					(name "INTC#")
+					(type "passive")
+				)
+				(pin
+					(num "A8")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "A9")
+					(name "RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "A10")
+					(name "VIO")
+					(type "passive")
+				)
+				(pin
+					(num "A11")
+					(name "RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "A14")
+					(name "3V3aux")
+					(type "passive")
+				)
+				(pin
+					(num "A15")
+					(name "RST#")
+					(type "passive")
+				)
+				(pin
+					(num "A16")
+					(name "VIO")
+					(type "passive")
+				)
+				(pin
+					(num "A17")
+					(name "GNT#")
+					(type "passive")
+				)
+				(pin
+					(num "A18")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A19")
+					(name "PME#")
+					(type "passive")
+				)
+				(pin
+					(num "A20")
+					(name "AD30")
+					(type "passive")
+				)
+				(pin
+					(num "A21")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "A22")
+					(name "AD28")
+					(type "passive")
+				)
+				(pin
+					(num "A23")
+					(name "AD26")
+					(type "passive")
+				)
+				(pin
+					(num "A24")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A25")
+					(name "AD24")
+					(type "passive")
+				)
+				(pin
+					(num "A26")
+					(name "IDSEL")
+					(type "passive")
+				)
+				(pin
+					(num "A27")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "A28")
+					(name "AD22")
+					(type "passive")
+				)
+				(pin
+					(num "A29")
+					(name "AD20")
+					(type "passive")
+				)
+				(pin
+					(num "A30")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A31")
+					(name "AD18")
+					(type "passive")
+				)
+				(pin
+					(num "A32")
+					(name "AD16")
+					(type "passive")
+				)
+				(pin
+					(num "A33")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "A34")
+					(name "FRAME#")
+					(type "passive")
+				)
+				(pin
+					(num "A35")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A36")
+					(name "TRDY#")
+					(type "passive")
+				)
+				(pin
+					(num "A37")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A38")
+					(name "STOP#")
+					(type "passive")
+				)
+				(pin
+					(num "A39")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "A40")
+					(name "RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "A41")
+					(name "RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "A42")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A43")
+					(name "PAR")
+					(type "passive")
+				)
+				(pin
+					(num "A44")
+					(name "AD15")
+					(type "passive")
+				)
+				(pin
+					(num "A45")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "A46")
+					(name "AD13")
+					(type "passive")
+				)
+				(pin
+					(num "A47")
+					(name "AD11")
+					(type "passive")
+				)
+				(pin
+					(num "A48")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A49")
+					(name "AD09")
+					(type "passive")
+				)
+				(pin
+					(num "A52")
+					(name "C/BE0#")
+					(type "passive")
+				)
+				(pin
+					(num "A53")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "A54")
+					(name "AD06")
+					(type "passive")
+				)
+				(pin
+					(num "A55")
+					(name "AD04")
+					(type "passive")
+				)
+				(pin
+					(num "A56")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "A57")
+					(name "AD02")
+					(type "passive")
+				)
+				(pin
+					(num "A58")
+					(name "AD00")
+					(type "passive")
+				)
+				(pin
+					(num "A59")
+					(name "VIO")
+					(type "passive")
+				)
+				(pin
+					(num "A60")
+					(name "REQ64#")
+					(type "passive")
+				)
+				(pin
+					(num "A61")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "A62")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "B1")
+					(name "-12V")
+					(type "passive")
+				)
+				(pin
+					(num "B2")
+					(name "TCK")
+					(type "passive")
+				)
+				(pin
+					(num "B3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B4")
+					(name "TDO")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "B6")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "B7")
+					(name "INTB#")
+					(type "passive")
+				)
+				(pin
+					(num "B8")
+					(name "INTD#")
+					(type "passive")
+				)
+				(pin
+					(num "B9")
+					(name "PRSNT1#")
+					(type "passive")
+				)
+				(pin
+					(num "B10")
+					(name "RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "B11")
+					(name "PRSNT2#")
+					(type "passive")
+				)
+				(pin
+					(num "B14")
+					(name "RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "B15")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B16")
+					(name "CLK")
+					(type "passive")
+				)
+				(pin
+					(num "B17")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B18")
+					(name "REQ#")
+					(type "passive")
+				)
+				(pin
+					(num "B19")
+					(name "VIO")
+					(type "passive")
+				)
+				(pin
+					(num "B20")
+					(name "AD31")
+					(type "passive")
+				)
+				(pin
+					(num "B21")
+					(name "AD29")
+					(type "passive")
+				)
+				(pin
+					(num "B22")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B23")
+					(name "AD27")
+					(type "passive")
+				)
+				(pin
+					(num "B24")
+					(name "AD25")
+					(type "passive")
+				)
+				(pin
+					(num "B25")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "B26")
+					(name "C/BE3#")
+					(type "passive")
+				)
+				(pin
+					(num "B27")
+					(name "AD23")
+					(type "passive")
+				)
+				(pin
+					(num "B28")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B29")
+					(name "AD21")
+					(type "passive")
+				)
+				(pin
+					(num "B30")
+					(name "AD19")
+					(type "passive")
+				)
+				(pin
+					(num "B31")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "B32")
+					(name "AD17")
+					(type "passive")
+				)
+				(pin
+					(num "B33")
+					(name "C/BE2#")
+					(type "passive")
+				)
+				(pin
+					(num "B34")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B35")
+					(name "IRDY#")
+					(type "passive")
+				)
+				(pin
+					(num "B36")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "B37")
+					(name "DEVSEL#")
+					(type "passive")
+				)
+				(pin
+					(num "B38")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B39")
+					(name "LOCK#")
+					(type "passive")
+				)
+				(pin
+					(num "B40")
+					(name "PERR#")
+					(type "passive")
+				)
+				(pin
+					(num "B41")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "B42")
+					(name "SERR#")
+					(type "passive")
+				)
+				(pin
+					(num "B43")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "B44")
+					(name "C/BE1#")
+					(type "passive")
+				)
+				(pin
+					(num "B45")
+					(name "AD14")
+					(type "passive")
+				)
+				(pin
+					(num "B46")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B47")
+					(name "AD12")
+					(type "passive")
+				)
+				(pin
+					(num "B48")
+					(name "AD10")
+					(type "passive")
+				)
+				(pin
+					(num "B49")
+					(name "M66EN")
+					(type "passive")
+				)
+				(pin
+					(num "B52")
+					(name "AD08")
+					(type "passive")
+				)
+				(pin
+					(num "B53")
+					(name "AD07")
+					(type "passive")
+				)
+				(pin
+					(num "B54")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "B55")
+					(name "AD05")
+					(type "passive")
+				)
+				(pin
+					(num "B56")
+					(name "AD03")
+					(type "passive")
+				)
+				(pin
+					(num "B57")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "B58")
+					(name "AD01")
+					(type "passive")
+				)
+				(pin
+					(num "B59")
+					(name "VIO")
+					(type "passive")
+				)
+				(pin
+					(num "B60")
+					(name "ACK64#")
+					(type "passive")
+				)
+				(pin
+					(num "B61")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "B62")
+					(name "+5V")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "PMC_P11")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "PMC_P11")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TCK")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "NC(-12V)")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "INTA#")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "INTB#")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "INTC#")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "PRESENT#")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "NC(+5V)")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "INTD#")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "CLK")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "GNT#")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "REQ#")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "NC(+5V)")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "VIO")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "AD31")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "AD28")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "AD27")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "AD25")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "C/BE3#")
+					(type "passive")
+				)
+				(pin
+					(num "27")
+					(name "AD22")
+					(type "passive")
+				)
+				(pin
+					(num "28")
+					(name "AD21")
+					(type "passive")
+				)
+				(pin
+					(num "29")
+					(name "AD19")
+					(type "passive")
+				)
+				(pin
+					(num "30")
+					(name "NC(+5V)")
+					(type "passive")
+				)
+				(pin
+					(num "31")
+					(name "VIO")
+					(type "passive")
+				)
+				(pin
+					(num "32")
+					(name "AD17")
+					(type "passive")
+				)
+				(pin
+					(num "33")
+					(name "FRAME#")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "35")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "36")
+					(name "IRDY#")
+					(type "passive")
+				)
+				(pin
+					(num "37")
+					(name "DEVSEL#")
+					(type "passive")
+				)
+				(pin
+					(num "38")
+					(name "NC(+5V)")
+					(type "passive")
+				)
+				(pin
+					(num "39")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "40")
+					(name "LOCK#")
+					(type "passive")
+				)
+				(pin
+					(num "41")
+					(name "SDONE#")
+					(type "passive")
+				)
+				(pin
+					(num "42")
+					(name "SBO#")
+					(type "passive")
+				)
+				(pin
+					(num "43")
+					(name "PAR")
+					(type "passive")
+				)
+				(pin
+					(num "44")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "45")
+					(name "VIO")
+					(type "passive")
+				)
+				(pin
+					(num "46")
+					(name "AD15")
+					(type "passive")
+				)
+				(pin
+					(num "47")
+					(name "AD12")
+					(type "passive")
+				)
+				(pin
+					(num "48")
+					(name "AD11")
+					(type "passive")
+				)
+				(pin
+					(num "49")
+					(name "AD09")
+					(type "passive")
+				)
+				(pin
+					(num "50")
+					(name "NC(+5V)")
+					(type "passive")
+				)
+				(pin
+					(num "51")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "52")
+					(name "C/BE0#")
+					(type "passive")
+				)
+				(pin
+					(num "53")
+					(name "AD06")
+					(type "passive")
+				)
+				(pin
+					(num "54")
+					(name "AD05")
+					(type "passive")
+				)
+				(pin
+					(num "55")
+					(name "AD04")
+					(type "passive")
+				)
+				(pin
+					(num "56")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "57")
+					(name "VIO")
+					(type "passive")
+				)
+				(pin
+					(num "58")
+					(name "AD03")
+					(type "passive")
+				)
+				(pin
+					(num "59")
+					(name "AD02")
+					(type "passive")
+				)
+				(pin
+					(num "60")
+					(name "AD01")
+					(type "passive")
+				)
+				(pin
+					(num "61")
+					(name "AD00")
+					(type "passive")
+				)
+				(pin
+					(num "62")
+					(name "NC(+5V)")
+					(type "passive")
+				)
+				(pin
+					(num "63")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "64")
+					(name "REQ64#")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "PMC_P12")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "PMC_P12")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "NC(+12V)")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "TRST#")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "TMS")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "TDO")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "TDI")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "MOT_RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "RST#")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "MOT_RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "MOT_RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "AD30")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "AD29")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "AD26")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "AD24")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "IDSEL")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "AD23")
+					(type "passive")
+				)
+				(pin
+					(num "27")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "28")
+					(name "AD20")
+					(type "passive")
+				)
+				(pin
+					(num "29")
+					(name "AD18")
+					(type "passive")
+				)
+				(pin
+					(num "30")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "31")
+					(name "AD16")
+					(type "passive")
+				)
+				(pin
+					(num "32")
+					(name "C/BE2#")
+					(type "passive")
+				)
+				(pin
+					(num "33")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "IDSELB")
+					(type "passive")
+				)
+				(pin
+					(num "35")
+					(name "TRDY#")
+					(type "passive")
+				)
+				(pin
+					(num "36")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "37")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "38")
+					(name "STOP#")
+					(type "passive")
+				)
+				(pin
+					(num "39")
+					(name "PERR#")
+					(type "passive")
+				)
+				(pin
+					(num "40")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "41")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "42")
+					(name "SERR#")
+					(type "passive")
+				)
+				(pin
+					(num "43")
+					(name "C/BE1#")
+					(type "passive")
+				)
+				(pin
+					(num "44")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "45")
+					(name "AD14")
+					(type "passive")
+				)
+				(pin
+					(num "46")
+					(name "AD13")
+					(type "passive")
+				)
+				(pin
+					(num "47")
+					(name "M66EN")
+					(type "passive")
+				)
+				(pin
+					(num "48")
+					(name "AD10")
+					(type "passive")
+				)
+				(pin
+					(num "49")
+					(name "AD08")
+					(type "passive")
+				)
+				(pin
+					(num "50")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "51")
+					(name "AD07")
+					(type "passive")
+				)
+				(pin
+					(num "52")
+					(name "REQB_L")
+					(type "passive")
+				)
+				(pin
+					(num "53")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "54")
+					(name "GNTB_L")
+					(type "passive")
+				)
+				(pin
+					(num "55")
+					(name "MOT_RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "56")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "57")
+					(name "MOT_RSVD")
+					(type "passive")
+				)
+				(pin
+					(num "58")
+					(name "EREADY")
+					(type "passive")
+				)
+				(pin
+					(num "59")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "60")
+					(name "RESETOUT_L")
+					(type "passive")
+				)
+				(pin
+					(num "61")
+					(name "ACK64#")
+					(type "passive")
+				)
+				(pin
+					(num "62")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "63")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "64")
+					(name "MONARCH#")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "Pad")
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "Pad")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "UKC")
+			(part "R")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "UKC")
+			(uri "${KIPRJMOD}/UKC.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/CLK")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B16")
+				(pinfunction "CLK_B16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "13")
+				(pinfunction "CLK_13")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C21")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C23")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C25")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C26")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C27")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C28")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C30")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A18")
+				(pinfunction "GND_A18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A24")
+				(pinfunction "GND_A24")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A30")
+				(pinfunction "GND_A30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A35")
+				(pinfunction "GND_A35")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A37")
+				(pinfunction "GND_A37")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A42")
+				(pinfunction "GND_A42")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A48")
+				(pinfunction "GND_A48")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A56")
+				(pinfunction "GND_A56")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B15")
+				(pinfunction "GND_B15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B17")
+				(pinfunction "GND_B17")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B22")
+				(pinfunction "GND_B22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B28")
+				(pinfunction "GND_B28")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B3")
+				(pinfunction "GND_B3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B34")
+				(pinfunction "GND_B34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B38")
+				(pinfunction "GND_B38")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B46")
+				(pinfunction "GND_B46")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B49")
+				(pinfunction "M66EN_B49")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B57")
+				(pinfunction "GND_B57")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pinfunction "PRSNT1#_B9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "11")
+				(pinfunction "GND_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "14")
+				(pinfunction "GND_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "15")
+				(pinfunction "GND_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "24")
+				(pinfunction "GND_24")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "25")
+				(pinfunction "GND_25")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "34")
+				(pinfunction "GND_34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "35")
+				(pinfunction "GND_35")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "39")
+				(pinfunction "GND_39")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "44")
+				(pinfunction "GND_44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "51")
+				(pinfunction "GND_51")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "56")
+				(pinfunction "GND_56")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "63")
+				(pinfunction "GND_63")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "18")
+				(pinfunction "GND_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "21")
+				(pinfunction "GND_21")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "30")
+				(pinfunction "GND_30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "33")
+				(pinfunction "GND_33")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "37")
+				(pinfunction "GND_37")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "40")
+				(pinfunction "GND_40")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "44")
+				(pinfunction "GND_44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "47")
+				(pinfunction "M66EN_47")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "56")
+				(pinfunction "GND_56")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "59")
+				(pinfunction "GND_59")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "6")
+				(pinfunction "GND_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "63")
+				(pinfunction "GND_63")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "/JTAG_BYP")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A4")
+				(pinfunction "TDI_A4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B4")
+				(pinfunction "TDO_B4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/PCI_ACK64_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B60")
+				(pinfunction "ACK64#_B60")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "61")
+				(pinfunction "ACK64#_61")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/PCI_AD00")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A58")
+				(pinfunction "AD00_A58")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "61")
+				(pinfunction "AD00_61")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/PCI_AD01")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B58")
+				(pinfunction "AD01_B58")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "60")
+				(pinfunction "AD01_60")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/PCI_AD02")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A57")
+				(pinfunction "AD02_A57")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "59")
+				(pinfunction "AD02_59")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/PCI_AD03")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B56")
+				(pinfunction "AD03_B56")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "58")
+				(pinfunction "AD03_58")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/PCI_AD04")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A55")
+				(pinfunction "AD04_A55")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "55")
+				(pinfunction "AD04_55")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/PCI_AD05")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B55")
+				(pinfunction "AD05_B55")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "54")
+				(pinfunction "AD05_54")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/PCI_AD06")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A54")
+				(pinfunction "AD06_A54")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "53")
+				(pinfunction "AD06_53")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/PCI_AD07")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B53")
+				(pinfunction "AD07_B53")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "51")
+				(pinfunction "AD07_51")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "/PCI_AD08")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B52")
+				(pinfunction "AD08_B52")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "49")
+				(pinfunction "AD08_49")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/PCI_AD09")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A49")
+				(pinfunction "AD09_A49")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "49")
+				(pinfunction "AD09_49")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "/PCI_AD10")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B48")
+				(pinfunction "AD10_B48")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "48")
+				(pinfunction "AD10_48")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "/PCI_AD11")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A47")
+				(pinfunction "AD11_A47")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "48")
+				(pinfunction "AD11_48")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "/PCI_AD12")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B47")
+				(pinfunction "AD12_B47")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "47")
+				(pinfunction "AD12_47")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/PCI_AD13")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A46")
+				(pinfunction "AD13_A46")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "46")
+				(pinfunction "AD13_46")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/PCI_AD14")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B45")
+				(pinfunction "AD14_B45")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "45")
+				(pinfunction "AD14_45")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/PCI_AD15")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A44")
+				(pinfunction "AD15_A44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "46")
+				(pinfunction "AD15_46")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "/PCI_AD16")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A32")
+				(pinfunction "AD16_A32")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "31")
+				(pinfunction "AD16_31")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "/PCI_AD17")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B32")
+				(pinfunction "AD17_B32")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "32")
+				(pinfunction "AD17_32")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "/PCI_AD18")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A31")
+				(pinfunction "AD18_A31")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "29")
+				(pinfunction "AD18_29")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "/PCI_AD19")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B30")
+				(pinfunction "AD19_B30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "29")
+				(pinfunction "AD19_29")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "/PCI_AD20")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A29")
+				(pinfunction "AD20_A29")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "28")
+				(pinfunction "AD20_28")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "/PCI_AD21")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B29")
+				(pinfunction "AD21_B29")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "28")
+				(pinfunction "AD21_28")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "/PCI_AD22")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A28")
+				(pinfunction "AD22_A28")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "27")
+				(pinfunction "AD22_27")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "/PCI_AD23")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B27")
+				(pinfunction "AD23_B27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "26")
+				(pinfunction "AD23_26")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "/PCI_AD24")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A25")
+				(pinfunction "AD24_A25")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "23")
+				(pinfunction "AD24_23")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "/PCI_AD25")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B24")
+				(pinfunction "AD25_B24")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "23")
+				(pinfunction "AD25_23")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "/PCI_AD26")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A23")
+				(pinfunction "AD26_A23")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "22")
+				(pinfunction "AD26_22")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "/PCI_AD27")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B23")
+				(pinfunction "AD27_B23")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "22")
+				(pinfunction "AD27_22")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "/PCI_AD28")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A22")
+				(pinfunction "AD28_A22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "21")
+				(pinfunction "AD28_21")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "/PCI_AD29")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B21")
+				(pinfunction "AD29_B21")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "20")
+				(pinfunction "AD29_20")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "/PCI_AD30")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A20")
+				(pinfunction "AD30_A20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "19")
+				(pinfunction "AD30_19")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "/PCI_AD31")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B20")
+				(pinfunction "AD31_B20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "20")
+				(pinfunction "AD31_20")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "/PCI_CBE0_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A52")
+				(pinfunction "C/BE0#_A52")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "52")
+				(pinfunction "C/BE0#_52")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "/PCI_CBE1_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B44")
+				(pinfunction "C/BE1#_B44")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "43")
+				(pinfunction "C/BE1#_43")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "/PCI_CBE2_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B33")
+				(pinfunction "C/BE2#_B33")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "32")
+				(pinfunction "C/BE2#_32")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "/PCI_CBE3_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B26")
+				(pinfunction "C/BE3#_B26")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "26")
+				(pinfunction "C/BE3#_26")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "/PCI_DEVSEL_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B37")
+				(pinfunction "DEVSEL#_B37")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "37")
+				(pinfunction "DEVSEL#_37")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "42")
+			(name "/PCI_FRAME_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A34")
+				(pinfunction "FRAME#_A34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "33")
+				(pinfunction "FRAME#_33")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "43")
+			(name "/PCI_GNT_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A17")
+				(pinfunction "GNT#_A17")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "16")
+				(pinfunction "GNT#_16")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "44")
+			(name "/PCI_IDSEL")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A26")
+				(pinfunction "IDSEL_A26")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "25")
+				(pinfunction "IDSEL_25")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "45")
+			(name "/PCI_INTA_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A6")
+				(pinfunction "INTA#_A6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "4")
+				(pinfunction "INTA#_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "46")
+			(name "/PCI_INTB_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B7")
+				(pinfunction "INTB#_B7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "5")
+				(pinfunction "INTB#_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "47")
+			(name "/PCI_INTC_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A7")
+				(pinfunction "INTC#_A7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "6")
+				(pinfunction "INTC#_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "48")
+			(name "/PCI_INTD_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B8")
+				(pinfunction "INTD#_B8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "9")
+				(pinfunction "INTD#_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "49")
+			(name "/PCI_IRDY_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B35")
+				(pinfunction "IRDY#_B35")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "36")
+				(pinfunction "IRDY#_36")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "50")
+			(name "/PCI_LOCK_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B39")
+				(pinfunction "LOCK#_B39")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "40")
+				(pinfunction "LOCK#_40")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "51")
+			(name "/PCI_PAR")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A43")
+				(pinfunction "PAR_A43")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "43")
+				(pinfunction "PAR_43")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "52")
+			(name "/PCI_PERR_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B40")
+				(pinfunction "PERR#_B40")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "39")
+				(pinfunction "PERR#_39")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "53")
+			(name "/PCI_REQ64_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A60")
+				(pinfunction "REQ64#_A60")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "64")
+				(pinfunction "REQ64#_64")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "54")
+			(name "/PCI_REQ_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B18")
+				(pinfunction "REQ#_B18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "17")
+				(pinfunction "REQ#_17")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "55")
+			(name "/PCI_RST_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A15")
+				(pinfunction "RST#_A15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "13")
+				(pinfunction "RST#_13")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "56")
+			(name "/PCI_SERR_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B42")
+				(pinfunction "SERR#_B42")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "42")
+				(pinfunction "SERR#_42")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "57")
+			(name "/PCI_STOP_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A38")
+				(pinfunction "STOP#_A38")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "38")
+				(pinfunction "STOP#_38")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "58")
+			(name "/PCI_TRDY_N")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A36")
+				(pinfunction "TRDY#_A36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "35")
+				(pinfunction "TRDY#_35")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "59")
+			(name "/PMC_3V3")
+			(class "Default")
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "12")
+				(pinfunction "+3V3_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "15")
+				(pinfunction "+3V3_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "24")
+				(pinfunction "+3V3_24")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "27")
+				(pinfunction "+3V3_27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "36")
+				(pinfunction "+3V3_36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "41")
+				(pinfunction "+3V3_41")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "50")
+				(pinfunction "+3V3_50")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "53")
+				(pinfunction "+3V3_53")
+				(pintype "passive")
+			)
+			(node
+				(ref "J12")
+				(pin "62")
+				(pinfunction "+3V3_62")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "VOUT_4")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "SENSE_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "60")
+			(name "/Power and cooling/AUX_5")
+			(class "Default")
+			(node
+				(ref "F2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "5V_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "61")
+			(name "/Power and cooling/AUX_12")
+			(class "Default")
+			(node
+				(ref "F1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "12V_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "62")
+			(name "/Power and cooling/FAN_5")
+			(class "Default")
+			(node
+				(ref "F2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "+5V_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "63")
+			(name "/Power and cooling/FAN_12")
+			(class "Default")
+			(node
+				(ref "F3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "2")
+				(pinfunction "+12V_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "64")
+			(name "/Power and cooling/FUSED_12")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "F1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "F3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "VIN_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "65")
+			(name "/Power and cooling/LED_A")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "66")
+			(name "/Power and cooling/V_TRIM")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "TRIM_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "67")
+			(name "/TAP_TCK")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "1")
+				(pinfunction "TCK_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "68")
+			(name "/TAP_TDI")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "5")
+				(pinfunction "TDI_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "69")
+			(name "/TAP_TMS")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "3")
+				(pinfunction "TMS_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "70")
+			(name "/TAP_TRST_N")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "2")
+				(pinfunction "TRST#_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "71")
+			(name "/VIO_SLOT")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A10")
+				(pinfunction "VIO_A10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A16")
+				(pinfunction "VIO_A16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A59")
+				(pinfunction "VIO_A59")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B19")
+				(pinfunction "VIO_B19")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B59")
+				(pinfunction "VIO_B59")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "19")
+				(pinfunction "VIO_19")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "31")
+				(pinfunction "VIO_31")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "45")
+				(pinfunction "VIO_45")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "57")
+				(pinfunction "VIO_57")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "72")
+			(name "3V3_A21")
+			(class "Default")
+			(node
+				(ref "C19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A21")
+				(pinfunction "+3V3_A21")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "73")
+			(name "3V3_A27")
+			(class "Default")
+			(node
+				(ref "C20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A27")
+				(pinfunction "+3V3_A27")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "74")
+			(name "3V3_A33")
+			(class "Default")
+			(node
+				(ref "C21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A33")
+				(pinfunction "+3V3_A33")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "75")
+			(name "3V3_A39")
+			(class "Default")
+			(node
+				(ref "C22")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A39")
+				(pinfunction "+3V3_A39")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "76")
+			(name "3V3_A45")
+			(class "Default")
+			(node
+				(ref "C23")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A45")
+				(pinfunction "+3V3_A45")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "77")
+			(name "3V3_A53")
+			(class "Default")
+			(node
+				(ref "C24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A53")
+				(pinfunction "+3V3_A53")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "78")
+			(name "3V3_B25")
+			(class "Default")
+			(node
+				(ref "C25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B25")
+				(pinfunction "+3V3_B25")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "79")
+			(name "3V3_B31")
+			(class "Default")
+			(node
+				(ref "C26")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B31")
+				(pinfunction "+3V3_B31")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "80")
+			(name "3V3_B36")
+			(class "Default")
+			(node
+				(ref "C27")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B36")
+				(pinfunction "+3V3_B36")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "81")
+			(name "3V3_B41")
+			(class "Default")
+			(node
+				(ref "C28")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B41")
+				(pinfunction "+3V3_B41")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "82")
+			(name "3V3_B43")
+			(class "Default")
+			(node
+				(ref "C29")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B43")
+				(pinfunction "+3V3_B43")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "83")
+			(name "3V3_B54")
+			(class "Default")
+			(node
+				(ref "C30")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B54")
+				(pinfunction "+3V3_B54")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "84")
+			(name "5V_A5")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pinfunction "+5V_A5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "85")
+			(name "5V_A8")
+			(class "Default")
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A8")
+				(pinfunction "+5V_A8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "86")
+			(name "5V_A61")
+			(class "Default")
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A61")
+				(pinfunction "+5V_A61")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "87")
+			(name "5V_A62")
+			(class "Default")
+			(node
+				(ref "C14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A62")
+				(pinfunction "+5V_A62")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "88")
+			(name "5V_B5")
+			(class "Default")
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pinfunction "+5V_B5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "89")
+			(name "5V_B6")
+			(class "Default")
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pinfunction "+5V_B6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "90")
+			(name "5V_B61")
+			(class "Default")
+			(node
+				(ref "C17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B61")
+				(pinfunction "+5V_B61")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "91")
+			(name "5V_B62")
+			(class "Default")
+			(node
+				(ref "C18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B62")
+				(pinfunction "+5V_B62")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "92")
+			(name "unconnected-(J1-+12V-PadA2)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A2")
+				(pinfunction "+12V_A2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "93")
+			(name "unconnected-(J1--12V-PadB1)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B1")
+				(pinfunction "-12V_B1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "94")
+			(name "unconnected-(J1-3V3aux-PadA14)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A14")
+				(pinfunction "3V3aux_A14")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "95")
+			(name "unconnected-(J1-PME#-PadA19)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A19")
+				(pinfunction "PME#_A19")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "96")
+			(name "unconnected-(J1-PRSNT2#-PadB11)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B11")
+				(pinfunction "PRSNT2#_B11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "97")
+			(name "unconnected-(J1-RSVD-PadA9)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pinfunction "RSVD_A9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "98")
+			(name "unconnected-(J1-RSVD-PadA11)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A11")
+				(pinfunction "RSVD_A11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "99")
+			(name "unconnected-(J1-RSVD-PadA40)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A40")
+				(pinfunction "RSVD_A40")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "100")
+			(name "unconnected-(J1-RSVD-PadA41)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A41")
+				(pinfunction "RSVD_A41")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "101")
+			(name "unconnected-(J1-RSVD-PadB10)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B10")
+				(pinfunction "RSVD_B10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "102")
+			(name "unconnected-(J1-RSVD-PadB14)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B14")
+				(pinfunction "RSVD_B14")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "103")
+			(name "unconnected-(J1-TCK-PadB2)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B2")
+				(pinfunction "TCK_B2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "104")
+			(name "unconnected-(J1-TMS-PadA3)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A3")
+				(pinfunction "TMS_A3")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "105")
+			(name "unconnected-(J1-TRST#-PadA1)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A1")
+				(pinfunction "TRST#_A1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "106")
+			(name "unconnected-(J11-NC(+5V)-Pad8)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "8")
+				(pinfunction "NC(+5V)_8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "107")
+			(name "unconnected-(J11-NC(+5V)-Pad18)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "18")
+				(pinfunction "NC(+5V)_18")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "108")
+			(name "unconnected-(J11-NC(+5V)-Pad30)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "30")
+				(pinfunction "NC(+5V)_30")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "109")
+			(name "unconnected-(J11-NC(+5V)-Pad38)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "38")
+				(pinfunction "NC(+5V)_38")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "110")
+			(name "unconnected-(J11-NC(+5V)-Pad50)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "50")
+				(pinfunction "NC(+5V)_50")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "111")
+			(name "unconnected-(J11-NC(+5V)-Pad62)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "62")
+				(pinfunction "NC(+5V)_62")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "112")
+			(name "unconnected-(J11-NC(-12V)-Pad2)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "2")
+				(pinfunction "NC(-12V)_2")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "113")
+			(name "unconnected-(J11-NC-Pad10)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "10")
+				(pinfunction "NC_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "114")
+			(name "unconnected-(J11-NC-Pad12)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "12")
+				(pinfunction "NC_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "115")
+			(name "unconnected-(J11-PRESENT#-Pad7)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "7")
+				(pinfunction "PRESENT#_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "116")
+			(name "unconnected-(J11-SBO#-Pad42)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "42")
+				(pinfunction "SBO#_42")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "117")
+			(name "unconnected-(J11-SDONE#-Pad41)")
+			(class "Default")
+			(node
+				(ref "J11")
+				(pin "41")
+				(pinfunction "SDONE#_41")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "118")
+			(name "unconnected-(J12-EREADY-Pad58)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "58")
+				(pinfunction "EREADY_58")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "119")
+			(name "unconnected-(J12-GNTB_L-Pad54)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "54")
+				(pinfunction "GNTB_L_54")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "120")
+			(name "unconnected-(J12-IDSELB-Pad34)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "34")
+				(pinfunction "IDSELB_34")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "121")
+			(name "unconnected-(J12-MONARCH#-Pad64)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "64")
+				(pinfunction "MONARCH#_64")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "122")
+			(name "unconnected-(J12-MOT_RSVD-Pad11)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "11")
+				(pinfunction "MOT_RSVD_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "123")
+			(name "unconnected-(J12-MOT_RSVD-Pad14)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "14")
+				(pinfunction "MOT_RSVD_14")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "124")
+			(name "unconnected-(J12-MOT_RSVD-Pad16)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "16")
+				(pinfunction "MOT_RSVD_16")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "125")
+			(name "unconnected-(J12-MOT_RSVD-Pad55)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "55")
+				(pinfunction "MOT_RSVD_55")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "126")
+			(name "unconnected-(J12-MOT_RSVD-Pad57)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "57")
+				(pinfunction "MOT_RSVD_57")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "127")
+			(name "unconnected-(J12-NC(+12V)-Pad1)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "1")
+				(pinfunction "NC(+12V)_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "128")
+			(name "unconnected-(J12-NC-Pad8)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "8")
+				(pinfunction "NC_8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "129")
+			(name "unconnected-(J12-NC-Pad9)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "9")
+				(pinfunction "NC_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "130")
+			(name "unconnected-(J12-NC-Pad10)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "10")
+				(pinfunction "NC_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "131")
+			(name "unconnected-(J12-NC-Pad17)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "17")
+				(pinfunction "NC_17")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "132")
+			(name "unconnected-(J12-REQB_L-Pad52)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "52")
+				(pinfunction "REQB_L_52")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "133")
+			(name "unconnected-(J12-RESETOUT_L-Pad60)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "60")
+				(pinfunction "RESETOUT_L_60")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "134")
+			(name "unconnected-(J12-TDO-Pad4)")
+			(class "Default")
+			(node
+				(ref "J12")
+				(pin "4")
+				(pinfunction "TDO_4")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "135")
+			(name "unconnected-(U1-NC-Pad8)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "NC_8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "136")
+			(name "unconnected-(U1-NC-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "NC_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "137")
+			(name "unconnected-(U1-NC-Pad12)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "NC_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "138")
+			(name "unconnected-(U1-NC_(no_SEQ)-Pad9)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "NC_(no_SEQ)_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "139")
+			(name "unconnected-(U1-ON_{slash}_OFF-Pad1)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "ON_/_OFF_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "140")
+			(name "unconnected-(U1-PGOOD-Pad10)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "PGOOD_10")
+				(pintype "open_collector+no_connect")
+			)
+		)
+	)
+)
