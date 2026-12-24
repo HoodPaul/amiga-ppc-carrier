@@ -1,20 +1,12 @@
-Amiga PPC – Rev 1.0 | Engineering review 0.13 | 24 December 2026 | KiCad 10.0.9
-Schematic connectivity review
-PASS  Native ERC, no errors or warnings under the project settings
-PASS  XML netlist checked against the design intent for 352 physical component pins
-PASS  74 named nets, 49 separate unused pins
-PASS  116 PCI contacts and 8 omitted pads at keyways 12/13 and 50/51, P11 and P12 each 64 contacts
-PASS  32 AD pairs + 23 control, arbitration, interrupt and parity pairs checked independently
-PASS  Clock nets separated by R1. R1 marked DNP in the schematic
-PASS  Slot VIO contacts and module VIO mapped separately from nine regulated P12 power pins
-PASS  C6 to C30 mapped individually to 5 VIO, 8 fixed 5 V and 12 fixed 3.3 V contacts
-PASS  Each bypass is 47 nF, X7R, 16 V, 0603 to GND. Both fixed slot rails are isolated from DC loads
-PASS  All returns, PRSNT, M66EN, non-monarch, scan bypass and unused sidebands
-PASS  FDD J2-1 +5 V, 2/3 common GND, J2-4 +12 V via F1 to U1-2. U1 enable open. Fixed slot rails feed bypass capacitors only
-PASS  No auxiliary or locally generated positive rail on J1. J12-13 and J12-60 separate
-PASS  Two pins per fan header, pin 1 ground. TP5/6 on the module rail and ground
-PASS  DC-DC pin assignments, auxiliary input and different fan voltage branches
+Amiga PPC Carrier | 0.19 | LSI 9300 | 24 December 2026
 
-This checks the generated schematic netlist. It does not verify fitted hardware, pin-1
-orientation, PCB geometry, voltage limits, timing, PCI loading or thermal performance.
-Electrical review only. No fabrication or assembly release.
+Checked with KiCad 10.0.9 under the supplied project settings.
+- Three schematic sheets, zero ERC errors or warnings.
+- Zero DRC violations, unconnected items and schematic parity issues, both with the saved zones and with a fresh refill.
+- The exported netlist has one /CLK net with exactly J1 B16 and J11 pin 13.
+- The board has a continuous seven-segment front track between these pins. No series component or via.
+- All prior footprints, copper, holes, outlines and 140 net memberships match 0.18. LOGO3 and LOGO4 are rear silkscreen only.
+- Silkscreen proofs, front and rear renders, three-sheet schematic PDF and netlist regenerated.
+- Refer to ERC.txt and Board-check.txt for the settings and ignored checks.
+
+Clock voltage, timing, mechanical fit, power and thermal behaviour remain unverified. Do not fabricate or power.

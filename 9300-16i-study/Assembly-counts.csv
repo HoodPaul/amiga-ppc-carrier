@@ -8,4 +8,3 @@ Test input bias,4,4,0,20,R2 R3 R4 R5,Check onboard bias before considering omiss
 3.3 V indicator,2,2,0,10,D1 R7,"Optional pair, retained in base count"
 Total,46,33,13,230,,"Excludes fan, cable and mounting hardware. No production release."
 Printed features,0,0,0,0,J1 TP1 TP2 TP3 TP4 TP5 TP6,No purchased parts
-Clock link,0,0,0,0,R1,DNP pending electrical redesign or verification
