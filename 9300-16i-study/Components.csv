@@ -1,0 +1,55 @@
+﻿Reference,Value or candidate,State,Proposed footprint,Check before release
+J1,PCI 2.2    /    A solder     B component,PCB only,Artwork:PCI_32_Dual,"Dual key, 33 MHz. Verify A/B orientation, both notches, slot VIO, clock and PMC key before use."
+J11,P11    /    64 contacts    /    10 mm stack,Review,Artwork:PMC_71439_0164,"Molex 71439-0164. Prove stack height, paste, mating and peg fit on first article."
+J12,P12    /    64 contacts    /    10 mm stack,Review,Artwork:PMC_71439_0164,"Molex 71439-0164. Prove stack height, paste, mating and peg fit on first article."
+R1,0R   /   DNP,DNP,Resistor_SMD:R_0603_1608Metric,"Do not fit until CLK swing, overshoot and skew verified"
+R2,4k7,Review,Resistor_SMD:R_0603_1608Metric,Proposed idle bias. Verify module pull network.
+R3,4k7,Review,Resistor_SMD:R_0603_1608Metric,Proposed idle bias. Verify module pull network.
+R4,4k7,Review,Resistor_SMD:R_0603_1608Metric,Proposed idle bias. Verify module pull network.
+R5,4k7,Review,Resistor_SMD:R_0603_1608Metric,Proposed idle bias. Verify module pull network.
+J2,TE 171826-4,Review,Artwork:TE_171826-4_FDD_1x04_P2.50mm_Horizontal,"FDD Berg, horizontal. 171822-4 plug, 20 AWG. Check 1 +5 V, 2/3 GND, 4 +12 V."
+F1,2.5 A fast,Review,Fuse:Fuse_1206_3216Metric,Provisional 32 V DC minimum. Check inrush and clearing rating.
+U1,OKL-T/6-W12P-C,Review,Artwork:Murata_OKL_T6_P83,P suffix positive logic. P83 per Fig 3. Verify sample. Reflow only.
+C1,22u / 25V,Review,Capacitor_SMD:C_1210_3225Metric,X7R. Verify effective capacitance at working voltage.
+C2,22u / 25V,Review,Capacitor_SMD:C_1210_3225Metric,X7R. Verify effective capacitance at working voltage.
+C3,10u / 10V,Review,Capacitor_SMD:C_0805_2012Metric,X7R. Verify effective capacitance at working voltage.
+C4,100n / 16V,Review,Capacitor_SMD:C_0805_2012Metric,X7R. Verify effective capacitance at working voltage.
+C5,100n / 16V,Review,Capacitor_SMD:C_0805_2012Metric,X7R. Verify effective capacitance at working voltage.
+R6,2k18  0.1%,Review,Resistor_SMD:R_0603_1608Metric,100 ppm/K or better. Short return to pin 7.
+F2,0.5 A T,Review,Fuse:Fuse_1206_3216Metric,Confirm fan start current and DC interrupt rating.
+J5,5 V  /  XH 2P 90deg,Review,Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,JST S2B-XH-A. Pin 1 ground. Same key on 5 V and 12 V. Verify voltage.
+F3,0.5 A T,Review,Fuse:Fuse_1206_3216Metric,Confirm fan start current and DC interrupt rating.
+J6,12 V  /  XH 2P 90deg,Review,Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,JST S2B-XH-A. Pin 1 ground. Same key on 5 V and 12 V. Verify voltage.
+R7,1k5,Review,Resistor_SMD:R_0603_1608Metric,Check LED brightness.
+D1,Green,Review,LED_SMD:LED_0805_2012Metric,"Status only, not a voltage monitor."
+TP1,FUSED_12,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check
+TP2,AUX_5,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check
+TP3,PMC_3V3,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check
+TP4,GND,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check
+TP5,PMC_3V3,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Rail end beside P12
+TP6,GND,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Rail end beside P12
+C6,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A10 at the edge. Check pad distance and return via.
+C7,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A16 at the edge. Check pad distance and return via.
+C8,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B19 at the edge. Check pad distance and return via.
+C9,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A59 at the edge. Check pad distance and return via.
+C10,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B59 at the edge. Check pad distance and return via.
+C11,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A5 at the edge. Check pad distance and return via.
+C12,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A8 at the edge. Check pad distance and return via.
+C13,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A61 at the edge. Check pad distance and return via.
+C14,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A62 at the edge. Check pad distance and return via.
+C15,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B5 at the edge. Check pad distance and return via.
+C16,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B6 at the edge. Check pad distance and return via.
+C17,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B61 at the edge. Check pad distance and return via.
+C18,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B62 at the edge. Check pad distance and return via.
+C19,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A21 at the edge. Check pad distance and return via.
+C20,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A27 at the edge. Check pad distance and return via.
+C21,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A33 at the edge. Check pad distance and return via.
+C22,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A39 at the edge. Check pad distance and return via.
+C23,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A45 at the edge. Check pad distance and return via.
+C24,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-A53 at the edge. Check pad distance and return via.
+C25,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B25 at the edge. Check pad distance and return via.
+C26,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B31 at the edge. Check pad distance and return via.
+C27,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B36 at the edge. Check pad distance and return via.
+C28,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B41 at the edge. Check pad distance and return via.
+C29,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B43 at the edge. Check pad distance and return via.
+C30,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B54 at the edge. Check pad distance and return via.

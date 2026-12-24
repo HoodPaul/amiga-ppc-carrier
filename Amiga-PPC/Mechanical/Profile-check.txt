@@ -1,0 +1,14 @@
+Amiga PPC | 0.13  |  Board profile and LSI template
+Dimensions in millimetres, component side up, datum at upper left. Positive Y downwards.
+The saved DXF was read back and checked independently against the intended outline.
+
+PASS  1:1 review template, page 5. Round front holes 69.50 apart and rear holes 68.00 apart.
+PASS  BR1 and BR2: X 3.50, Y 41.27 and 95.17, bore 3.175, pitch 53.90
+PASS  Support edge: X 0 through 14 at Y 100. Depth 8.76 from the new horizontal edge.
+PASS  Slot opening: X 14 to 36.77, 22.77 between straight walls. Support R1.00, PCI R0.50.
+PASS  One horizontal run from X 15.00 to X 36.27 at Y 91.24. The MH2 ring is 0.99 from this edge.
+PASS  Both key slots: 1.854 nominal width, R0.50 internal corners, 0.381 entry chamfers.
+PASS  Printable A4 fit sheet: 53.90 pitch measured on the 1:1 PDF paths.
+PASS  Same fit sheet on review page 9.
+
+Checks cover drawn geometry only. Confirm the bracket and slot end wall, the space below the extended edge, enclosure, assembly and all fabrication tolerances. Apply the through-thickness bevel to the PCI contact tongue only.

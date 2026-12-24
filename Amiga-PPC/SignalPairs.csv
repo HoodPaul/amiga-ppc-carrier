@@ -1,0 +1,57 @@
+﻿Net,J1 edge,Module,Connection
+CLK_HOST,B16,P11-13,"Via R1, open as issued. P11-13 is 3.3 V only. Scope before fitting."
+PCI_ACK64_N,B60,P12-61,32-bit slot. Verify host deassertion at reset. No P13.
+PCI_AD00,A58,P11-61,Point to point
+PCI_AD01,B58,P11-60,Point to point
+PCI_AD02,A57,P11-59,Point to point
+PCI_AD03,B56,P11-58,Point to point
+PCI_AD04,A55,P11-55,Point to point
+PCI_AD05,B55,P11-54,Point to point
+PCI_AD06,A54,P11-53,Point to point
+PCI_AD07,B53,P12-51,Point to point
+PCI_AD08,B52,P12-49,Point to point
+PCI_AD09,A49,P11-49,Point to point
+PCI_AD10,B48,P12-48,Point to point
+PCI_AD11,A47,P11-48,Point to point
+PCI_AD12,B47,P11-47,Point to point
+PCI_AD13,A46,P12-46,Point to point
+PCI_AD14,B45,P12-45,Point to point
+PCI_AD15,A44,P11-46,Point to point
+PCI_AD16,A32,P12-31,Point to point
+PCI_AD17,B32,P11-32,Point to point
+PCI_AD18,A31,P12-29,Point to point
+PCI_AD19,B30,P11-29,Point to point
+PCI_AD20,A29,P12-28,Point to point
+PCI_AD21,B29,P11-28,Point to point
+PCI_AD22,A28,P11-27,Point to point
+PCI_AD23,B27,P12-26,Point to point
+PCI_AD24,A25,P12-23,Point to point
+PCI_AD25,B24,P11-23,Point to point
+PCI_AD26,A23,P12-22,Point to point
+PCI_AD27,B23,P11-22,Point to point
+PCI_AD28,A22,P11-21,Point to point
+PCI_AD29,B21,P12-20,Point to point
+PCI_AD30,A20,P12-19,Point to point
+PCI_AD31,B20,P11-20,Point to point
+PCI_CBE0_N,A52,P11-52,Point to point
+PCI_CBE1_N,B44,P12-43,Point to point
+PCI_CBE2_N,B33,P12-32,Point to point
+PCI_CBE3_N,B26,P11-26,Point to point
+PCI_DEVSEL_N,B37,P11-37,Point to point
+PCI_FRAME_N,A34,P11-33,Point to point
+PCI_GNT_N,A17,P11-16,Point to point
+PCI_IDSEL,A26,P12-25,Point to point
+PCI_INTA_N,A6,P11-4,Point to point
+PCI_INTB_N,B7,P11-5,Point to point
+PCI_INTC_N,A7,P11-6,Point to point
+PCI_INTD_N,B8,P11-9,Point to point
+PCI_IRDY_N,B35,P11-36,Point to point
+PCI_LOCK_N,B39,P11-40,Point to point
+PCI_PAR,A43,P11-43,Point to point
+PCI_PERR_N,B40,P12-39,Point to point
+PCI_REQ64_N,A60,P11-64,32-bit slot. Verify host deassertion at reset. No P13.
+PCI_REQ_N,B18,P11-17,Point to point
+PCI_RST_N,A15,P12-13,Host reset to P12-13 only. Verify relative to local supply ramp.
+PCI_SERR_N,B42,P12-42,Point to point
+PCI_STOP_N,A38,P12-38,Point to point
+PCI_TRDY_N,A36,P12-35,Point to point

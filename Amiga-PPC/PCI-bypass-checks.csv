@@ -1,0 +1,26 @@
+﻿Finger,Rail,Part,Face,Direct width mm,Pad edge to pad edge mm,Max 6.35 mm and min 0.508 mm
+A10,VIO_SLOT,C6,B,0.52,4.24,Pass for nominal copper geometry
+A16,VIO_SLOT,C7,B,0.52,4.24,Pass for nominal copper geometry
+B19,VIO_SLOT,C8,F,0.52,4.24,Pass for nominal copper geometry
+A59,VIO_SLOT,C9,B,0.52,4.24,Pass for nominal copper geometry
+B59,VIO_SLOT,C10,F,0.52,4.24,Pass for nominal copper geometry
+A5,SLOT_5V,C11,B,0.52,4.24,Pass for nominal copper geometry
+A8,SLOT_5V,C12,B,0.52,4.24,Pass for nominal copper geometry
+A61,SLOT_5V,C13,B,0.52,4.3021,Pass for nominal copper geometry
+A62,SLOT_5V,C14,B,0.52,4.3021,Pass for nominal copper geometry
+B5,SLOT_5V,C15,F,0.52,4.3021,Pass for nominal copper geometry
+B6,SLOT_5V,C16,F,0.52,4.3021,Pass for nominal copper geometry
+B61,SLOT_5V,C17,F,0.52,4.3021,Pass for nominal copper geometry
+B62,SLOT_5V,C18,F,0.52,4.3021,Pass for nominal copper geometry
+A21,SLOT_3V3,C19,B,0.52,4.24,Pass for nominal copper geometry
+A27,SLOT_3V3,C20,B,0.52,4.24,Pass for nominal copper geometry
+A33,SLOT_3V3,C21,B,0.52,4.24,Pass for nominal copper geometry
+A39,SLOT_3V3,C22,B,0.52,4.24,Pass for nominal copper geometry
+A45,SLOT_3V3,C23,B,0.52,4.24,Pass for nominal copper geometry
+A53,SLOT_3V3,C24,B,0.52,4.24,Pass for nominal copper geometry
+B25,SLOT_3V3,C25,F,0.52,4.24,Pass for nominal copper geometry
+B31,SLOT_3V3,C26,F,0.52,4.24,Pass for nominal copper geometry
+B36,SLOT_3V3,C27,F,0.52,4.24,Pass for nominal copper geometry
+B41,SLOT_3V3,C28,F,0.52,4.24,Pass for nominal copper geometry
+B43,SLOT_3V3,C29,F,0.52,4.24,Pass for nominal copper geometry
+B54,SLOT_3V3,C30,F,0.52,4.24,Pass for nominal copper geometry
