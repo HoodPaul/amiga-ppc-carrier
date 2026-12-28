@@ -46,3 +46,11 @@ Fit both headers. Use the one matching the fan voltage. Both accept a two-pin JS
 The [v1.0 file guide](Amiga-PPC-v1.0/README.md) explains the W4, P1 and S1 engineering identifiers. The board, Gerbers and schematic keep their original identifiers for traceability. The [S1 comparison](Amiga-PPC-v1.0/Checks/Comparison.txt) and [file checksums](Amiga-PPC-v1.0/SHA256SUMS.txt) document the approved project.
 
 The [W4 engineering archive](history/Amiga-PPC-Rev0.19-W4-9300-16i-KiCad.zip) and [earlier 0.19 studies](https://github.com/HoodPaul/amiga-ppc-carrier/tree/b6154aec726773396c563c783a5b8781399996a4) are historical references. Use the **Amiga-PPC-v1.0** folder for this build.
+
+## Attribution
+
+**Paul of UK Computing Limited** and **Jon of JMC Electronics** collaborated on the Amiga PPC Carrier with **AI assistance through Codex**.
+
+The collaborators ask that anyone sharing or adapting this design keeps the UK Computing and JMC logos in their existing positions on both sides of the PCB, including on manufactured boards. Please retain the project credits and any applicable template credits in the accompanying documentation.
+
+See [Attribution and supplied artwork](NOTICE.md).

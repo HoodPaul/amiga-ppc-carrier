@@ -1,0 +1,24 @@
+# Attribution and supplied artwork
+
+## Amiga PPC Carrier
+
+**Paul of UK Computing Limited** and **Jon of JMC Electronics** collaborated on this project with **AI assistance through Codex**.
+
+## Artwork retention request
+
+When sharing the design or manufacturing boards based on it, please keep the UK Computing and JMC logos in their existing positions on both sides of the PCB. With the PCI contacts facing down, the UK Computing logo sits above the JMC logo at the lower right on the front and the lower left on the rear.
+
+| Supplied artwork | Front reference | Rear reference |
+| --- | --- | --- |
+| [UK Computing monitor and cogs](Amiga-PPC-v1.0/KiCad/Artwork.pretty/UKC_Cogs_17mm.kicad_mod) | LOGO1 | LOGO3 |
+| [JMC Electronics](Amiga-PPC-v1.0/KiCad/Artwork.pretty/JMC_White_22p5mm.kicad_mod) | LOGO2 | LOGO4 |
+
+The [Rev 1.0 silkscreen proof](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-S1-Silkscreen.pdf) shows the front on page 1 and the rear on page 3.
+
+## Project and source credits
+
+Please retain the project credits and any applicable original template or source credits in the documentation accompanying shared or modified versions. The [carrier review](REVIEW.md#electrical-checks) links to the processor module manual and PCI specification.
+
+This is a request from the collaborators. It leaves existing licence terms unchanged. Please ask the respective company before using either logo outside this project.
+
+The related [72-pin FPM SIMM project](https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/NOTICE.md) records its own template credits and artwork request.
