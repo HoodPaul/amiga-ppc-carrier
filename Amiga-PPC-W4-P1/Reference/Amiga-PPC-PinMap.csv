@@ -1,0 +1,253 @@
+﻿Connector,Position,Manual signal,Schematic net,Peer or action,Engineering note
+J1 PCI 2.2,A1,TRST#,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,A2,PLUS 12V,NC,Open,No slot supply connection here. No backfeed.
+J1 PCI 2.2,A3,TMS,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,A4,TDI,JTAG_BYP,B4,No host boundary scan. Bypass on edge.
+J1 PCI 2.2,A5,PLUS 5V,5V_A5,C11 bypass,C11 to GND at A5. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,A6,INTA#,PCI_INTA_N,P11-4,Point to point
+J1 PCI 2.2,A7,INTC#,PCI_INTC_N,P11-6,Point to point
+J1 PCI 2.2,A8,PLUS 5V,5V_A8,C12 bypass,C12 to GND at A8. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,A9,RSVD,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,A10,VIO,VIO_SLOT,P11-19/31/45/57 C6,"Slot signalling reference, 3.3 V or 5 V. Bypass at A10 with C6. Keep isolated from fixed rails."
+J1 PCI 2.2,A11,RSVD,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,A12,KEY,KEY,No pad,3.3 V keyway
+J1 PCI 2.2,A13,KEY,KEY,No pad,3.3 V keyway
+J1 PCI 2.2,A14,3V3aux,NC,Open,No slot supply connection here. No backfeed.
+J1 PCI 2.2,A15,RST#,PCI_RST_N,P12-13,Host reset to P12-13 only. Verify relative to local supply ramp.
+J1 PCI 2.2,A16,VIO,VIO_SLOT,P11-19/31/45/57 C7,"Slot signalling reference, 3.3 V or 5 V. Bypass at A16 with C7. Keep isolated from fixed rails."
+J1 PCI 2.2,A17,GNT#,PCI_GNT_N,P11-16,Point to point
+J1 PCI 2.2,A18,GND,GND,Plane,Common return
+J1 PCI 2.2,A19,PME#,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,A20,AD30,PCI_AD30,P12-19,Point to point
+J1 PCI 2.2,A21,PLUS 3V3,3V3_A21,C19 bypass,C19 to GND at A21. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,A22,AD28,PCI_AD28,P11-21,Point to point
+J1 PCI 2.2,A23,AD26,PCI_AD26,P12-22,Point to point
+J1 PCI 2.2,A24,GND,GND,Plane,Common return
+J1 PCI 2.2,A25,AD24,PCI_AD24,P12-23,Point to point
+J1 PCI 2.2,A26,IDSEL,PCI_IDSEL,P12-25,Point to point
+J1 PCI 2.2,A27,PLUS 3V3,3V3_A27,C20 bypass,C20 to GND at A27. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,A28,AD22,PCI_AD22,P11-27,Point to point
+J1 PCI 2.2,A29,AD20,PCI_AD20,P12-28,Point to point
+J1 PCI 2.2,A30,GND,GND,Plane,Common return
+J1 PCI 2.2,A31,AD18,PCI_AD18,P12-29,Point to point
+J1 PCI 2.2,A32,AD16,PCI_AD16,P12-31,Point to point
+J1 PCI 2.2,A33,PLUS 3V3,3V3_A33,C21 bypass,C21 to GND at A33. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,A34,FRAME#,PCI_FRAME_N,P11-33,Point to point
+J1 PCI 2.2,A35,GND,GND,Plane,Common return
+J1 PCI 2.2,A36,TRDY#,PCI_TRDY_N,P12-35,Point to point
+J1 PCI 2.2,A37,GND,GND,Plane,Common return
+J1 PCI 2.2,A38,STOP#,PCI_STOP_N,P12-38,Point to point
+J1 PCI 2.2,A39,PLUS 3V3,3V3_A39,C22 bypass,C22 to GND at A39. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,A40,RSVD,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,A41,RSVD,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,A42,GND,GND,Plane,Common return
+J1 PCI 2.2,A43,PAR,PCI_PAR,P11-43,Point to point
+J1 PCI 2.2,A44,AD15,PCI_AD15,P11-46,Point to point
+J1 PCI 2.2,A45,PLUS 3V3,3V3_A45,C23 bypass,C23 to GND at A45. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,A46,AD13,PCI_AD13,P12-46,Point to point
+J1 PCI 2.2,A47,AD11,PCI_AD11,P11-48,Point to point
+J1 PCI 2.2,A48,GND,GND,Plane,Common return
+J1 PCI 2.2,A49,AD09,PCI_AD09,P11-49,Point to point
+J1 PCI 2.2,A50,KEY,KEY,No pad,5 V keyway
+J1 PCI 2.2,A51,KEY,KEY,No pad,5 V keyway
+J1 PCI 2.2,A52,C/BE0#,PCI_CBE0_N,P11-52,Point to point
+J1 PCI 2.2,A53,PLUS 3V3,3V3_A53,C24 bypass,C24 to GND at A53. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,A54,AD06,PCI_AD06,P11-53,Point to point
+J1 PCI 2.2,A55,AD04,PCI_AD04,P11-55,Point to point
+J1 PCI 2.2,A56,GND,GND,Plane,Common return
+J1 PCI 2.2,A57,AD02,PCI_AD02,P11-59,Point to point
+J1 PCI 2.2,A58,AD00,PCI_AD00,P11-61,Point to point
+J1 PCI 2.2,A59,VIO,VIO_SLOT,P11-19/31/45/57 C9,"Slot signalling reference, 3.3 V or 5 V. Bypass at A59 with C9. Keep isolated from fixed rails."
+J1 PCI 2.2,A60,REQ64#,PCI_REQ64_N,P11-64,32-bit slot. Verify host deassertion at reset. No P13.
+J1 PCI 2.2,A61,PLUS 5V,5V_A61,C13 bypass,C13 to GND at A61. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,A62,PLUS 5V,5V_A62,C14 bypass,C14 to GND at A62. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B1,-12V,NC,Open,No slot supply connection here. No backfeed.
+J1 PCI 2.2,B2,TCK,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,B3,GND,GND,Plane,Common return
+J1 PCI 2.2,B4,TDO,JTAG_BYP,A4,No host boundary scan. Bypass on edge.
+J1 PCI 2.2,B5,PLUS 5V,5V_B5,C15 bypass,C15 to GND at B5. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B6,PLUS 5V,5V_B6,C16 bypass,C16 to GND at B6. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B7,INTB#,PCI_INTB_N,P11-5,Point to point
+J1 PCI 2.2,B8,INTD#,PCI_INTD_N,P11-9,Point to point
+J1 PCI 2.2,B9,PRSNT1#,GND,Plane,"PRSNT1# low, PRSNT2# open. 25 W class, total system estimate."
+J1 PCI 2.2,B10,RSVD,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,B11,PRSNT2#,NC,Open,"PRSNT2# open, B9 low"
+J1 PCI 2.2,B12,KEY,KEY,No pad,3.3 V keyway
+J1 PCI 2.2,B13,KEY,KEY,No pad,3.3 V keyway
+J1 PCI 2.2,B14,RSVD,NC,Open,Reserved or unused in PCI 2.2 profile
+J1 PCI 2.2,B15,GND,GND,Plane,Common return
+J1 PCI 2.2,B16,CLK,CLK,P11-13,"Direct copper from B16 to P11-13. Requires a verified 3.3 V clock."
+J1 PCI 2.2,B17,GND,GND,Plane,Common return
+J1 PCI 2.2,B18,REQ#,PCI_REQ_N,P11-17,Point to point
+J1 PCI 2.2,B19,VIO,VIO_SLOT,P11-19/31/45/57 C8,"Slot signalling reference, 3.3 V or 5 V. Bypass at B19 with C8. Keep isolated from fixed rails."
+J1 PCI 2.2,B20,AD31,PCI_AD31,P11-20,Point to point
+J1 PCI 2.2,B21,AD29,PCI_AD29,P12-20,Point to point
+J1 PCI 2.2,B22,GND,GND,Plane,Common return
+J1 PCI 2.2,B23,AD27,PCI_AD27,P11-22,Point to point
+J1 PCI 2.2,B24,AD25,PCI_AD25,P11-23,Point to point
+J1 PCI 2.2,B25,PLUS 3V3,3V3_B25,C25 bypass,C25 to GND at B25. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B26,C/BE3#,PCI_CBE3_N,P11-26,Point to point
+J1 PCI 2.2,B27,AD23,PCI_AD23,P12-26,Point to point
+J1 PCI 2.2,B28,GND,GND,Plane,Common return
+J1 PCI 2.2,B29,AD21,PCI_AD21,P11-28,Point to point
+J1 PCI 2.2,B30,AD19,PCI_AD19,P11-29,Point to point
+J1 PCI 2.2,B31,PLUS 3V3,3V3_B31,C26 bypass,C26 to GND at B31. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B32,AD17,PCI_AD17,P11-32,Point to point
+J1 PCI 2.2,B33,C/BE2#,PCI_CBE2_N,P12-32,Point to point
+J1 PCI 2.2,B34,GND,GND,Plane,Common return
+J1 PCI 2.2,B35,IRDY#,PCI_IRDY_N,P11-36,Point to point
+J1 PCI 2.2,B36,PLUS 3V3,3V3_B36,C27 bypass,C27 to GND at B36. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B37,DEVSEL#,PCI_DEVSEL_N,P11-37,Point to point
+J1 PCI 2.2,B38,GND,GND,Plane,Common return
+J1 PCI 2.2,B39,LOCK#,PCI_LOCK_N,P11-40,Point to point
+J1 PCI 2.2,B40,PERR#,PCI_PERR_N,P12-39,Point to point
+J1 PCI 2.2,B41,PLUS 3V3,3V3_B41,C28 bypass,C28 to GND at B41. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B42,SERR#,PCI_SERR_N,P12-42,Point to point
+J1 PCI 2.2,B43,PLUS 3V3,3V3_B43,C29 bypass,C29 to GND at B43. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B44,C/BE1#,PCI_CBE1_N,P12-43,Point to point
+J1 PCI 2.2,B45,AD14,PCI_AD14,P12-45,Point to point
+J1 PCI 2.2,B46,GND,GND,Plane,Common return
+J1 PCI 2.2,B47,AD12,PCI_AD12,P11-47,Point to point
+J1 PCI 2.2,B48,AD10,PCI_AD10,P12-48,Point to point
+J1 PCI 2.2,B49,M66EN,GND,Plane,33 MHz only. Bond B49 directly to ground.
+J1 PCI 2.2,B50,KEY,KEY,No pad,5 V keyway
+J1 PCI 2.2,B51,KEY,KEY,No pad,5 V keyway
+J1 PCI 2.2,B52,AD08,PCI_AD08,P12-49,Point to point
+J1 PCI 2.2,B53,AD07,PCI_AD07,P12-51,Point to point
+J1 PCI 2.2,B54,PLUS 3V3,3V3_B54,C30 bypass,C30 to GND at B54. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B55,AD05,PCI_AD05,P11-54,Point to point
+J1 PCI 2.2,B56,AD03,PCI_AD03,P11-58,Point to point
+J1 PCI 2.2,B57,GND,GND,Plane,Common return
+J1 PCI 2.2,B58,AD01,PCI_AD01,P11-60,Point to point
+J1 PCI 2.2,B59,VIO,VIO_SLOT,P11-19/31/45/57 C10,"Slot signalling reference, 3.3 V or 5 V. Bypass at B59 with C10. Keep isolated from fixed rails."
+J1 PCI 2.2,B60,ACK64#,PCI_ACK64_N,P12-61,32-bit slot. Verify host deassertion at reset. No P13.
+J1 PCI 2.2,B61,PLUS 5V,5V_B61,C17 bypass,C17 to GND at B61. Individual slot contact only. No connection to local or auxiliary power.
+J1 PCI 2.2,B62,PLUS 5V,5V_B62,C18 bypass,C18 to GND at B62. Individual slot contact only. No connection to local or auxiliary power.
+J11 / J12 PMC,P11-1,TCK,TAP_TCK,R4,Local 4.7k bias to GND. Check module bias.
+J11 / J12 PMC,P11-2,NC(-12V),NC,Open,NC per Motorola module table
+J11 / J12 PMC,P11-3,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-4,INTA#,PCI_INTA_N,A6,Point to point
+J11 / J12 PMC,P11-5,INTB#,PCI_INTB_N,B7,Point to point
+J11 / J12 PMC,P11-6,INTC#,PCI_INTC_N,A7,Point to point
+J11 / J12 PMC,P11-7,PRESENT#,NC,Open,Grounded on module. Do not drive PCI power coding.
+J11 / J12 PMC,P11-8,NC(+5V),NC,Open,NC per Motorola module table
+J11 / J12 PMC,P11-9,INTD#,PCI_INTD_N,B8,Point to point
+J11 / J12 PMC,P11-10,NC,NC,Open,NC per Motorola module table
+J11 / J12 PMC,P11-11,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-12,NC,NC,Open,NC per Motorola module table
+J11 / J12 PMC,P11-13,CLK,CLK,B16,"Direct copper from B16 to P11-13. Requires a verified 3.3 V clock."
+J11 / J12 PMC,P11-14,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-15,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-16,GNT#,PCI_GNT_N,A17,Point to point
+J11 / J12 PMC,P11-17,REQ#,PCI_REQ_N,B18,Point to point
+J11 / J12 PMC,P11-18,NC(+5V),NC,Open,NC per Motorola module table
+J11 / J12 PMC,P11-19,VIO,VIO_SLOT,A10/A16/B19/A59/B59,Slot signalling reference only. Verify host.
+J11 / J12 PMC,P11-20,AD31,PCI_AD31,B20,Point to point
+J11 / J12 PMC,P11-21,AD28,PCI_AD28,A22,Point to point
+J11 / J12 PMC,P11-22,AD27,PCI_AD27,B23,Point to point
+J11 / J12 PMC,P11-23,AD25,PCI_AD25,B24,Point to point
+J11 / J12 PMC,P11-24,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-25,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-26,C/BE3#,PCI_CBE3_N,B26,Point to point
+J11 / J12 PMC,P11-27,AD22,PCI_AD22,A28,Point to point
+J11 / J12 PMC,P11-28,AD21,PCI_AD21,B29,Point to point
+J11 / J12 PMC,P11-29,AD19,PCI_AD19,B30,Point to point
+J11 / J12 PMC,P11-30,NC(+5V),NC,Open,NC per Motorola module table
+J11 / J12 PMC,P11-31,VIO,VIO_SLOT,A10/A16/B19/A59/B59,Slot signalling reference only. Verify host.
+J11 / J12 PMC,P11-32,AD17,PCI_AD17,B32,Point to point
+J11 / J12 PMC,P11-33,FRAME#,PCI_FRAME_N,A34,Point to point
+J11 / J12 PMC,P11-34,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-35,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-36,IRDY#,PCI_IRDY_N,B35,Point to point
+J11 / J12 PMC,P11-37,DEVSEL#,PCI_DEVSEL_N,B37,Point to point
+J11 / J12 PMC,P11-38,NC(+5V),NC,Open,NC per Motorola module table
+J11 / J12 PMC,P11-39,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-40,LOCK#,PCI_LOCK_N,B39,Point to point
+J11 / J12 PMC,P11-41,SDONE#,NC,Open,Legacy cache control. No connection to reserved PCI A40.
+J11 / J12 PMC,P11-42,SBO#,NC,Open,Legacy cache control. No connection to reserved PCI A41.
+J11 / J12 PMC,P11-43,PAR,PCI_PAR,A43,Point to point
+J11 / J12 PMC,P11-44,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-45,VIO,VIO_SLOT,A10/A16/B19/A59/B59,Slot signalling reference only. Verify host.
+J11 / J12 PMC,P11-46,AD15,PCI_AD15,A44,Point to point
+J11 / J12 PMC,P11-47,AD12,PCI_AD12,B47,Point to point
+J11 / J12 PMC,P11-48,AD11,PCI_AD11,A47,Point to point
+J11 / J12 PMC,P11-49,AD09,PCI_AD09,A49,Point to point
+J11 / J12 PMC,P11-50,NC(+5V),NC,Open,NC per Motorola module table
+J11 / J12 PMC,P11-51,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-52,C/BE0#,PCI_CBE0_N,A52,Point to point
+J11 / J12 PMC,P11-53,AD06,PCI_AD06,A54,Point to point
+J11 / J12 PMC,P11-54,AD05,PCI_AD05,B55,Point to point
+J11 / J12 PMC,P11-55,AD04,PCI_AD04,A55,Point to point
+J11 / J12 PMC,P11-56,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-57,VIO,VIO_SLOT,A10/A16/B19/A59/B59,Slot signalling reference only. Verify host.
+J11 / J12 PMC,P11-58,AD03,PCI_AD03,B56,Point to point
+J11 / J12 PMC,P11-59,AD02,PCI_AD02,A57,Point to point
+J11 / J12 PMC,P11-60,AD01,PCI_AD01,B58,Point to point
+J11 / J12 PMC,P11-61,AD00,PCI_AD00,A58,Point to point
+J11 / J12 PMC,P11-62,NC(+5V),NC,Open,NC per Motorola module table
+J11 / J12 PMC,P11-63,GND,GND,Plane,Common return
+J11 / J12 PMC,P11-64,REQ64#,PCI_REQ64_N,A60,32-bit slot. Verify host deassertion at reset. No P13.
+J11 / J12 PMC,P12-1,NC(+12V),NC,Open,NC per Motorola module table
+J11 / J12 PMC,P12-2,TRST#,TAP_TRST_N,R5,Local 4.7k bias to GND. Check module bias.
+J11 / J12 PMC,P12-3,TMS,TAP_TMS,R2,Local 4.7k bias to PMC_3V3. Check module bias.
+J11 / J12 PMC,P12-4,TDO,NC,Open,Local boundary scan unused
+J11 / J12 PMC,P12-5,TDI,TAP_TDI,R3,Local 4.7k bias to PMC_3V3. Check module bias.
+J11 / J12 PMC,P12-6,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-7,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-8,NC,NC,Open,NC per Motorola module table
+J11 / J12 PMC,P12-9,NC,NC,Open,NC per Motorola module table
+J11 / J12 PMC,P12-10,NC,NC,Open,NC per Motorola module table
+J11 / J12 PMC,P12-11,MOT_RSVD,NC,Open,Manufacturer reserved
+J11 / J12 PMC,P12-12,PLUS 3V3,PMC_3V3,U1-4,Local regulated 3.3 V only. Connect every power contact.
+J11 / J12 PMC,P12-13,RST#,PCI_RST_N,A15,Host reset to P12-13 only. Verify relative to local supply ramp.
+J11 / J12 PMC,P12-14,MOT_RSVD,NC,Open,Manufacturer reserved
+J11 / J12 PMC,P12-15,PLUS 3V3,PMC_3V3,U1-4,Local regulated 3.3 V only. Connect every power contact.
+J11 / J12 PMC,P12-16,MOT_RSVD,NC,Open,Manufacturer reserved
+J11 / J12 PMC,P12-17,NC,NC,Open,NC per Motorola module table
+J11 / J12 PMC,P12-18,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-19,AD30,PCI_AD30,A20,Point to point
+J11 / J12 PMC,P12-20,AD29,PCI_AD29,B21,Point to point
+J11 / J12 PMC,P12-21,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-22,AD26,PCI_AD26,A23,Point to point
+J11 / J12 PMC,P12-23,AD24,PCI_AD24,A25,Point to point
+J11 / J12 PMC,P12-24,PLUS 3V3,PMC_3V3,U1-4,Local regulated 3.3 V only. Connect every power contact.
+J11 / J12 PMC,P12-25,IDSEL,PCI_IDSEL,A26,Point to point
+J11 / J12 PMC,P12-26,AD23,PCI_AD23,B27,Point to point
+J11 / J12 PMC,P12-27,PLUS 3V3,PMC_3V3,U1-4,Local regulated 3.3 V only. Connect every power contact.
+J11 / J12 PMC,P12-28,AD20,PCI_AD20,A29,Point to point
+J11 / J12 PMC,P12-29,AD18,PCI_AD18,A31,Point to point
+J11 / J12 PMC,P12-30,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-31,AD16,PCI_AD16,A32,Point to point
+J11 / J12 PMC,P12-32,C/BE2#,PCI_CBE2_N,B33,Point to point
+J11 / J12 PMC,P12-33,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-34,IDSELB,NC,Open,Secondary Ethernet agent unused. Keep separate from primary.
+J11 / J12 PMC,P12-35,TRDY#,PCI_TRDY_N,A36,Point to point
+J11 / J12 PMC,P12-36,PLUS 3V3,PMC_3V3,U1-4,Local regulated 3.3 V only. Connect every power contact.
+J11 / J12 PMC,P12-37,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-38,STOP#,PCI_STOP_N,A38,Point to point
+J11 / J12 PMC,P12-39,PERR#,PCI_PERR_N,B40,Point to point
+J11 / J12 PMC,P12-40,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-41,PLUS 3V3,PMC_3V3,U1-4,Local regulated 3.3 V only. Connect every power contact.
+J11 / J12 PMC,P12-42,SERR#,PCI_SERR_N,B42,Point to point
+J11 / J12 PMC,P12-43,C/BE1#,PCI_CBE1_N,B44,Point to point
+J11 / J12 PMC,P12-44,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-45,AD14,PCI_AD14,B45,Point to point
+J11 / J12 PMC,P12-46,AD13,PCI_AD13,A46,Point to point
+J11 / J12 PMC,P12-47,M66EN,GND,Plane,33 MHz only. Hold P12-47 low.
+J11 / J12 PMC,P12-48,AD10,PCI_AD10,B48,Point to point
+J11 / J12 PMC,P12-49,AD08,PCI_AD08,B52,Point to point
+J11 / J12 PMC,P12-50,PLUS 3V3,PMC_3V3,U1-4,Local regulated 3.3 V only. Connect every power contact.
+J11 / J12 PMC,P12-51,AD07,PCI_AD07,B53,Point to point
+J11 / J12 PMC,P12-52,REQB_L,NC,Open,Secondary Ethernet agent unused. Keep separate from primary.
+J11 / J12 PMC,P12-53,PLUS 3V3,PMC_3V3,U1-4,Local regulated 3.3 V only. Connect every power contact.
+J11 / J12 PMC,P12-54,GNTB_L,NC,Open,Secondary Ethernet agent unused. Keep separate from primary.
+J11 / J12 PMC,P12-55,MOT_RSVD,NC,Open,Manufacturer reserved
+J11 / J12 PMC,P12-56,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-57,MOT_RSVD,NC,Open,Manufacturer reserved
+J11 / J12 PMC,P12-58,EREADY,NC,Open,Harrier sideband. No host connection.
+J11 / J12 PMC,P12-59,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-60,RESETOUT_L,NC,Open,Module output. Isolate from PCI RST#.
+J11 / J12 PMC,P12-61,ACK64#,PCI_ACK64_N,B60,32-bit slot. Verify host deassertion at reset. No P13.
+J11 / J12 PMC,P12-62,PLUS 3V3,PMC_3V3,U1-4,Local regulated 3.3 V only. Connect every power contact.
+J11 / J12 PMC,P12-63,GND,GND,Plane,Common return
+J11 / J12 PMC,P12-64,MONARCH#,NC,Open,Leave open. Module pull-up selects non-monarch.

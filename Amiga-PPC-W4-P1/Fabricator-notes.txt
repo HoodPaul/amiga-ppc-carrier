@@ -1,0 +1,11 @@
+AMIGA PPC CARRIER   |   REV 1.0   |   0.19-W4-P1   |   PROTOTYPE
+
+Please quote the supplied customer panel, 214.00 x 100.00 mm. Each panel contains ONE 160 x 100 mm carrier and its own detachable 52 x 76.75 mm passive fan plate. Keep attached using the three existing perforated tabs. Please flag separate design fees, process changes or rail requirements before production.
+
+Please use the gerber ZIP and P1-Fabrication-Drawing.pdf together. All files share one absolute origin. Use the .gm1 centreline as the finished profile, including PCI keys, air openings and vent pattern. Do not add V-scores. Retain all 30 tab holes in the NPTH file. Channel 2.00 mm. No holes through panel breaklines to be plated.
+
+4 layers FR-4, 1.60 mm finished. Black solder mask both sides, white silkscreen both sides. ENIG over all exposed copper including the edge contacts, for occasional insertion. No hard-gold substitution without confirmation. No order number or tooling marks on J1, and please omit visible production codes where possible. Tent both sides of all vias. Electrically test every board. Please confirm 35 um copper target on each layer and the proposed stack before cutting. Nominal dielectric thicknesses 0.20 / 1.04 / 0.20 mm. Smallest design track and clearance rules 0.13 mm. Via holes down to 0.25 mm.
+
+J1 ONLY. Apply a selective 45-degree insertion bevel to BOTH faces of the three PCI insertion edges, orange on sheet 1. Measured from upper left as seen from component side, Y100.00 mm, X37.151 to 50.902, X53.518 to 99.162, X101.778 to 115.529 mm. Do not bevel bracket tab, notch walls, fan plate or other edges. Confirm remaining land thickness and bevel depth before machining. The 2D profile corner cuts do not specify a through-thickness bevel.
+
+J11 and J12. Four locating holes NPTH diameter 1.40 +/-0.03 mm. Within each socket 34.40 +/-0.05 mm centre spacing. See Molex 71439-0164 sales drawing. J2 finished holes 0.95 mm target. Please flag any drill or tolerance substitutions. Please return a CAM preview including both masks, all openings, bevel and proposed panel handling before fabrication.

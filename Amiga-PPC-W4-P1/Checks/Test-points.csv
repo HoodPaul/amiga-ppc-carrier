@@ -1,0 +1,7 @@
+﻿Ref,Net,From left mm,From top mm,Measured,Comments
+TP1,/Power and cooling/FUSED_12,97.0,3.75,,
+TP2,/Power and cooling/AUX_5,93.0,3.75,,
+TP3,/PMC_3V3,152.0,11.0,,
+TP4,/GND,148.5,11.0,,
+TP5,/PMC_3V3,156.0,52.0,,
+TP6,/GND,152.0,52.0,,

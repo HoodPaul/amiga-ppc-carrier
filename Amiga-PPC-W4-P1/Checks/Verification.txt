@@ -1,0 +1,13 @@
+Amiga PPC Carrier | Rev 1.0 | W4-P1 | 28 December 2026
+W4 baseline archive SHA-256 0c30623ead7a286458d8995b9a314918b049ece22ccb562ff00548ab910b949e
+KiCad 10.0.8. Configured DRC including schematic parity, DRC with zone refill, and ERC passed. See the three reports for ignored categories.
+The PCI connector alone permits a shared mask opening on each side. General mask bridging remains disabled.
+Independent exports of stored W4 and P1 fills match on all four copper layers, both pastes and profile after ignoring revision and creation headers. No routed changes.
+All placement rows identical. IPC-D-356 data match excluding breakaway holes MB1 to MB30.
+211 Excellon hits match KiCad independently in plating and diameter, positions within 0.0005 mm (one via rounded to 0.001 mm precision). 177 PTH include 149 vias. 34 NPTH include four PMC locators and thirty mouse bites. All PTH match W4.
+Tabs have five 0.50 mm holes in each row on 0.86 mm centres. Three pairs of rows, 0.36 mm webs, no score line.
+Profile check from the Gerber centreline. 214 × 100 mm envelope, 404 segments in 34 closed contours. Vent joins checked to 0.00003 mm for plotted arc rounding. All other endpoints pair exactly. 29 hex vents, fan window, air opening and two enclosed tab slots.
+PCI connector has 58 physical fingers per face. Confirmed common contact mask window Y93.015 through Y100.000 on both sides. Silks are clipped to mask openings. A through-thickness bevel is a separate fabrication operation.
+220 paste flashes match CAD at pad centres. 194 front and 26 back. SMT placement has 30 top and 13 bottom components including J11 and J12 on top. 3 through-hole headers are separate.
+14 BOM lines, 46 references, each present once in the positions and on the PCB. Supplier IDs inherited from W4. Prices, availability, feeder rotations and fit remain to be confirmed.
+CAM checks do not validate electrical or thermal performance, stack-up, part tolerances, PCI timing, bevel or final physical fit.

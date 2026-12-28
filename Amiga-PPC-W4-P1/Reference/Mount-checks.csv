@@ -1,0 +1,9 @@
+﻿Carrier ID,Drawing ID,X mm,Y mm,Keepout radius mm,Gap to keepout mm,Gap to copper ring mm,Nearest net,Layer
+FM1,P1,42.25,29.5,2.8,15.4998,15.6998,Power and cooling/FAN_12,F.Cu
+FM1,P1,42.25,29.5,2.8,12.9250,13.1250,Power and cooling/FUSED_12,B.Cu
+FM2,G1,113.0,29.5,2.8,1.5471,1.7471,PCI_INTB_N,F.Cu
+FM2,G1,113.0,29.5,2.8,1.3173,1.5173,PCI_INTA_N,B.Cu
+FM3,P2,42.25,75.5,2.8,5.9665,6.1665,PCI_INTB_N,F.Cu
+FM3,P2,42.25,75.5,2.8,5.0685,5.2685,PCI_INTA_N,B.Cu
+FM4,G2,113.0,75.5,2.8,1.3250,1.5250,PCI_ACK64_N,F.Cu
+FM4,G2,113.0,75.5,2.8,1.3250,1.5250,PCI_REQ64_N,B.Cu

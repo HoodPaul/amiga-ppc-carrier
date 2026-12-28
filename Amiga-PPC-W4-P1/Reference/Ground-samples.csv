@@ -1,0 +1,3 @@
+﻿Track layer,Ground layer,New or reshaped segments,Centreline sample count,Samples outside fill,Notes
+F.Cu,In1.Cu,37,10296,0,Centreline samples at max 0.05 mm intervals within X <= 120 and 25 <= Y <= 86 mm only
+B.Cu,In2.Cu,18,3559,0,Centreline samples at max 0.05 mm intervals within X <= 120 and 25 <= Y <= 86 mm only
