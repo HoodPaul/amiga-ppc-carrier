@@ -1,9 +1,0 @@
-P1 assembly | one carrier per panel
-
-BOM-upload.csv has 14 lines covering all 46 parts per carrier. Use BOM.csv for manufacturer, order numbers, supplier links and counts. No unapproved substitutions. The two supplier CSVs describe the same two carriers and are alternatives. Price and stock are unverified. Hardware-for-two.csv is separate.
-
-SMT-placement.csv contains 43 placements. Top has 30 including both J11 and J12. Bottom has 13. KiCad-positions.csv is the master for all 46 references including the through-hole headers. Use one list for each purpose, never combine the two as separate jobs. Through-hole-headers.csv locates pin 1 on J2, J5 and J6. Fit those three from the front with mating openings towards +X.
-
-All position coordinates in mm, same absolute origin as Gerbers. Upper left is X40, Y-45. Y increases up. No bottom X mirroring applied. Rotations follow KiCad. Confirm centroid, rotations, tooling, fiducials, bottom convention and placement preview before production. J11 and J12 are SMT, despite their NPTH locating pegs. Confirm pick-up or manual placement for Molex 71439-0164 before reflow. Confirm actual peg fit and resulting mated height. Check U1 pin 1 and D1 cathode against the pad map. The unpopulated plate has no components.
-
-Stencil artwork is in Paste. No paste on PCI contacts or through-hole headers. Check stencil and reflow profile with the assembler, especially U1. Inspect the converter's pads, the two socket rows, polarity and all power inputs before applying power. Supply the carrier unpowered. No PrPMC module to be fitted by the PCB assembler.

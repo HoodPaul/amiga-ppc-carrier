@@ -6,5 +6,5 @@ BOM/imports/*.csv -text
 *.png binary
 *.xlsx binary
 *.zip binary
-# Preserve the line endings and bytes covered by the frozen P1 manifest.
-Amiga-PPC-W4-P1/** -text
+# Keep the checksummed v1.0 files byte-identical on all platforms.
+Amiga-PPC-v1.0/** -text
