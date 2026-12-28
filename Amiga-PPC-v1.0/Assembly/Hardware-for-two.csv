@@ -1,0 +1,14 @@
+﻿Item,Candidate or requirement,For two,Review point,DigiKey URL
+5 V fan,Sunon MF40060V2-1000U-A99,2,"40 × 40 × 6.5 mm. Use J5 only. Check blade, wire and screw clearances.",https://www.digikey.co.uk/en/products/detail/sunon-fans/MF40060V2-1000U-A99/10273626
+Fan housing,JST XHP-2,2,One per fan if fitting a plug to the two wire leads.,https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/XHP-2/555485
+Crimp terminals,JST SXH-001T-P0.6,4,Check lead and insulation diameter. Allow spares for crimping.,https://www.digikey.co.uk/en/products/detail/jst-sales-america-inc/SXH-001T-P0-6/527371
+Power lead,4-pin floppy / Berg,2,"Same switched PSU as the host. Check polarity, offset and wire size.",
+Bracket,Full-height LSI 9300-16i,2,"Verify the provisional 85 mm pitch, offsets, threads and fit before release.",
+Bracket screws,Match donor threads,4,Two per carrier. Both fixing rings are grounded.,
+Fan screws,M3 flat head with matching nut,8,3.4 mm fan holes. Check seating and module clearance. Nuts face outwards.,
+Plate spacers,0.8 mm insulating,8,Between the detached plate and the rear of the carrier.,
+Plate fixings,To suit 2.8 mm bores,8 sets,Four per carrier. Fit the fan opening at the bracket end. Verify screw length.,
+PMC fixings,Standoff and screw set,8 sets,"Ø2.7 mm holes. Match the measured stack. MH1/2 isolated, MH3/4 grounded.",
+VIO post,One selected key per board,2,KP1 for 3.3 V or KP2 for 5 V. Mechanical keying only.,
+PCB panel,"Four layers, including fan plate",2,"Black mask, white silk, ENIG. Confirm 45° PCI bevel, contact wear and breakaway tabs.",
+Processor module,PRPMC8005E-1259,2,One per completed system. Check the exact board identification.,

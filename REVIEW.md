@@ -1,73 +1,74 @@
-# Engineering review 0.19
+# Amiga PPC Carrier v1.0 review
 
-[Project overview](README.md) · [Layout PDF](Amiga-PPC-Rev0.19-Layout.pdf) · [Schematic](9300-16i-study/Amiga-PPC-Rev0.19-Schematic.pdf) · [BOM](BOM/README.md)
+The approved PCB is **W4-P1-S1**, marked **Rev 1.0**. The PCB order remains on hold for the physical module and bracket. Record any finding by reference, pin or net. Distinguish PCB changes from measurements and bench checks.
 
-**Review goal**
+[Overview](README.md) · [Silkscreen](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-S1-Silkscreen.pdf) · [46 labelled parts](Amiga-PPC-v1.0/Assembly/Silkscreen.csv) · [Electrical review](Amiga-PPC-v1.0/Amiga-PPC-Rev0.19-W4-Electrical-Review.pdf) · [P1 fit plan](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf) · [Schematic](Amiga-PPC-v1.0/Assembly/Schematic.pdf) · [v1.0 plots](Amiga-PPC-v1.0/Checks/Plot-review.pdf)
 
-Identify any change needed to the passive PCI interface, power circuit or mechanical layout before a prototype can be considered. Record the reference or net, the evidence and the proposed change in the pull request. Leave any item that needs physical measurements open.
+## Artwork and files
 
-> [!WARNING]
-> Do not fabricate, assemble or power the carrier. The review drawings omit the actual module, bracket, cables and fasteners. A clean KiCad report cannot establish timing or fit.
+- [x] Check the 33 front and 13 rear BOM references against the plotted legends. Verify D1 cathode marking, J5 and J6 polarity, R6 tolerance and the fuse markings.
+- [x] Compare the [v1.0 outputs with P1](Amiga-PPC-v1.0/Checks/Comparison.txt). Only the two silkscreen layers changed after excluding header metadata.
+- [ ] Check the fabricator’s production preview for clipped lettering and the PCI contact windows. The P1 plan and drawing remain applicable to the mechanics.
 
-## 1. Electrical review from the drawings
+## Electrical checks
 
-| Check | Evidence in this revision | Decision needed |
-| --- | --- | --- |
-| Clock | J1 B16 to J11 pin 13 is a continuous 114.225 mm front trace. There is no R1, buffer or level conversion. | Can the exact host provide the required 3.3 V clock? Identify evidence for voltage, overshoot and loading. The 3V busboard label alone is insufficient. |
-| PCI timing | The project compares the clock against 60.96 to 66.04 mm and the 48 ordinary interface paths against 38.10 mm. Those 48 routes measure 60.28 to 125.08 mm on the carrier alone. | Decide if this topology needs to change. Even the straight line between the clock endpoints is about 101.14 mm. A different fan opening alone cannot bring the clock within the reference range. |
-| Signal returns | The VIO reroute eliminated 22 crossings near J11. There are still 25 by the edge fingers. Total rear signal length without adjacent ground dropped from 100.02 to 63.86 mm across the board. | Review the remaining gaps, via returns, VIO bypassing and the longer VIO feed. The sampled lengths are a geometric comparison only. |
-| Interface mapping | Both variants use 56 direct signal pairs. P12-64 is open for non-monarch mode and P12-47 is grounded for 33 MHz. | Check pin numbering, arbitration, interrupts, reset, IDSEL, REQ64# and ACK64#. Review the R2 to R5 test-input bias against the module. |
-| 3.3 V output | J2 pin 4 feeds F1, then U1. R6 sets the output. The slot's fixed supply rails do not feed U1. | Check the P-suffix converter footprint, trim and sense routing, input capacitance after DC bias, fuse ratings, inrush, heat and the voltage drop to J12. |
-| Reset | PCI reset runs directly to P12-13. U1 power-good is unused. | Decide whether reset needs additional supervision. Establish how supply rise, loss of auxiliary power and a warm reset affect the module. |
-
-The clock exceeds the upper reference by about **48.19 mm** before the connector and module. The measurements start at the top of each PCI finger and end at the PMC pad centre. They exclude via barrels, connector bodies and module tracks. The conventional PCI figures are the project's design references. No host-specific exception has been established.
-
-[Pin map](9300-16i-study/Amiga-PPC-PinMap.csv) · [Signal pairs](9300-16i-study/SignalPairs.csv) · [Individual lengths](9300-16i-study/Route-lengths.csv) · [0.16 to 0.19 route changes](Route-comparison.csv) · [Ground coverage](Ground-coverage.csv)
-
-## 2. Mechanical checks when parts arrive
-
-Use the component side with the PCI fingers down. Measure from the top-left corner, X to the right and Y down. Record measurements in millimetres. For the bracket, confirm the printed gauge's 100 mm bar first.
-
-| Item | Design assumption | Record from the actual part |
-| --- | --- | --- |
-| LSI bracket | 9300-16i at 85.00 mm pitch or 9361-8i at 53.90 mm | Bracket ID, both hole centres, tab side and depth, thread, bend, tongue and case alignment. Check the 85.40 mm reference on the 9300 gauge. |
-| J11 and J12 | Two Molex 71439-0164 receptacles with a nominal 10 mm mated stack | Mating orientation, pegs, stack height, four standoff positions and clearance at U1 and the heatsink. |
-| KP1 and KP2 | One mechanical post selected for the actual signalling voltage | Host VIO and module clearance holes. KP1 is 3.3 V and KP2 is 5 V. Neither post changes the voltage. |
-| Fan and plate | 40 × 40 × 6.5 mm fan, 42 mm opening and 0.8 mm spacers | Frame thickness, blade clearance, heatsink gap and outer nut height. The estimated 0.09 mm front margin needs a physical check. |
-| Fixings | Four M3 screws through 3.4 mm fan bores. Separate 2.8 mm plate bores. MH1 and MH2 isolated, MH3 and MH4 grounded on the bare board. | Head seating, clearance to the next card, screw lengths, standoff contact and any additional ground paths through the module. |
-| Headers | Right-facing Berg input and two identical right-angle JST XH headers | J5 plug beside BR1, J2 keying, pin 1, lead colours, cable bends, fuse access and solder-tail clearance. |
-
-[9300 gauge](9300-16i-study/Amiga-PPC-Rev0.13-9300-Fit.pdf) · [9361 gauge](Amiga-PPC/Mechanical/Amiga-PPC-Rev0.13-LSI-Fit.pdf) · [9300 mounting clearances](9300-16i-study/Mount-checks.csv) · [9361 mounting clearances](Amiga-PPC/Mount-checks.csv)
-
-## 3. Purchasing and production review
-
-- [ ] Confirm the 14 proposed order lines against the [assembly groups](9300-16i-study/Assembly-groups.csv). Check U1 reflow, the two PMC footprints, D1 orientation and the 0.1% R6 value.
-- [ ] Resolve DigiKey UK pricing and availability for R6. Check minimum quantities, substitutions and whether the assembler can fit both sides and the three through-hole headers.
-- [ ] Confirm the 1.6 mm four-layer stack, thin trace clearances, panel tabs, keyways, ENIG wear limits and the requested 45° contact bevel. The bevel is absent from the 3D model.
-- [ ] Record which bracket layout is supported by measurements. Use that variant's CAD, header location and drawings together.
-
-## 4. Evidence still needed before hardware use
-
-| Evidence | What to review |
+| Review | Evidence and decision |
 | --- | --- |
-| Host clock and PCI interface | Actual slot revision, B16 voltage and waveform, timing margin and bus loading including the module. |
-| Power and reset | Independent load test results up to the project's 4 A review point, voltage at J12, startup and shutdown behaviour, reset timing and absence of supply backfeed. U1's 6 A rating alone does not qualify the carrier. |
-| Thermal and system behaviour | Cooling and connector temperatures under load, cold starts, warm resets and transfer integrity with the BFG9060 and Radeon 9250 installed. |
+| Clock and timing | W4 pp. 5, 9–10. B16 reaches J11-13 directly. The 113.873 mm carrier trace exceeds the 66.04 mm reference by 47.833 mm. The 48 ordinary bus paths are 59.997–124.506 mm against 38.10 mm. These lengths omit connectors, via barrels and module tracks. Assess the impact on this Mediator and how to verify 3.3 V clock levels, overshoot and timing at the receiver. |
+| Bus and returns | W4 pp. 2, 11–14 and 18–21. Check ACK64# and REQ64# inside G2, the VIO crossing area at the PCI edge, JTAG bias R2–R5, non-monarch mode at P12-64 and the direct reset path. [Ground samples](Amiga-PPC-v1.0/Reference/Ground-samples.csv) cover only the changed area. |
+| Power and reset | W4 pp. 6 and 16. Review J2, U1 orientation and trim, C1/C2 under bias, the nine J12 supply contacts and isolation from fixed slot power. U1 PGOOD is unused. Check how A15 to P12-13 behaves during start-up, warm reset or loss of J2. |
+| Protection | F1 is a 2.5 A fast fuse. The [Murata data sheet](https://www.murata.com/-/media/webrenewal/products/power/datasheet/okl-t6-w12.ashx?cvid=20200224053011000000&la=en-sg) lists 10 A input protection. Review inrush, cable, Berg contacts, PCB current capacity and the shared J6 load together. The v1.0 fuse ratings are unchanged. |
+| Parts | [BOM](Amiga-PPC-v1.0/Assembly/BOM.csv) and [placements](Amiga-PPC-v1.0/Assembly/KiCad-positions.csv). Check the 2.18 kΩ R6, D1 polarity, the P-suffix module and the 0805 and 0603 packages. C6–C30 use 47 nF, 50 V parts for the 47 nF, 16 V schematic callout. |
 
-## Reproduce the CAD checks
+[Signal pairs](Amiga-PPC-v1.0/Reference/SignalPairs.csv) · [Route lengths](Amiga-PPC-v1.0/Reference/Route-lengths.csv) · [Connector map](Amiga-PPC-v1.0/Reference/Amiga-PPC-PinMap.csv) · [Motorola manual](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf) · [PCI 2.2 §4.4.3.1](https://ics.uci.edu/~iharris/ics216/pci/PCI_22.pdf#page=171)
 
-KiCad 10.0.9 reported zero ERC violations, DRC violations, unconnected items and schematic parity issues for both projects. The stored and refilled copper zones were checked separately. Run the following in each project directory with the KiCad standard libraries available.
+## Mechanical checks before the PCB order
+
+Use page 2 of the P1 plan. View the component side with the fingers down. Measure from the carrier's upper left, X right and Y down. These are nominal millimetres. Record actual dimensions and any interference before changing the frozen files.
+
+- [ ] **LSI 9300-16i bracket.** BR1 and BR2 are at X3.50, Y10.17 and Y95.17. Confirm the provisional 85.00 mm pitch, tab offset, screw threads, card seating depth and J5 cable clearance.
+- [ ] **PRPMC8005E-1259.** Check J11/J12 orientation, locating pegs, mated height and all four standoffs. Check U1, L3, L5, debug header, heatsink and cable clearance. MH1/MH2 are isolated on the bare carrier. MH3/MH4 are grounded.
+- [ ] **Slot key.** Verify the actual VIO and module keying before fitting one post, KP1 for 3.3 V or KP2 for 5 V. These posts are mechanical. They cannot change the signalling voltage.
+- [ ] **Fan mount.** Check all four 2.8 mm plate bores against the 70.75 × 46 mm pattern. Pair FM1 with FM6, FM2 with FM8, FM3 with FM5 and FM4 with FM7. The separate 3.4 mm fan holes take M3 screws on 32 mm centres. Keep the nuts on the outside.
+
+[Fixing coordinates](Amiga-PPC-v1.0/Reference/Hardware-pads.csv) · [Track clearances](Amiga-PPC-v1.0/Reference/Mount-checks.csv) · [Aperture clearances](Amiga-PPC-v1.0/Reference/Clearances.csv)
+
+### Fan options
+
+The P1 plate suits a 40 mm square frame. Measure the installed thickness, including any pads. To retain the Sunon's nominal front position, increase the **total spacer height between plate and carrier** by the difference in fan thickness.
+
+| Option | Header | Installed thickness | Trial spacer height |
+| --- | --- | ---: | ---: |
+| Sunon MF40060V2-1000U-A99, baseline | J5, 5 V | 6.5 mm | 0.8 mm |
+| Noctua NF-A4x10 FLX, without pads | J6, 12 V | 11 mm | 5.3 mm |
+| Noctua NF-A4x10 FLX, with pads | J6, 12 V | 12 mm | 6.3 mm |
+
+The [Noctua specifications](https://www.noctua.at/en/products/nf-a4x10-flx/specifications) list a two-pin JST XHP-2 adaptor. Check the plug polarity against the [pad map](Amiga-PPC-v1.0/Assembly/Pad-map.csv) before use. The top-slot option needs a dry fit with the lid closed. Check nuts, screw ends, fan cable, blade clearance, neighbouring cards and the air path through the heatsink. The spacer figures are estimates.
+
+## Fabrication points to resolve
+
+| Item | v1.0 drawing | Confirm before accepting the production files |
+| --- | --- | --- |
+| Copper | 1.6 mm FR-4, 35 µm nominal on each layer. Dielectric gaps 0.20 / 1.04 / 0.20 mm. | A 1 oz outer and 0.5 oz inner stack was also quoted. The main 12 V and 3.3 V runs are on the outside. Review ground, VIO and actual layer spacing before accepting a change. Reconcile the drawing and order notes with the selected stack. |
+| Vias | Tented both sides. 130 drills at 0.25 mm and 19 at 0.30 mm. | The quote shows plugged vias and a 0.30 mm minimum. Retain the actual drills. Confirm mask treatment at the via adjacent to TP3, where the gap from hole edge to pad is 0.30 mm. Keep TP3 accessible. |
+| Socket pegs | Four unplated Ø1.40 ±0.03 mm holes on 34.40 ±0.05 mm centres within each socket. | Confirm drill diameter and pitch separately from the outline tolerance. |
+| Panel and edge | 214 × 100 mm, three perforated tabs and 30 unplated breakaway holes. Black mask, white legends and ENIG for occasional insertion. | Confirm panel classification and cost. Retain the attached plate without V-scoring. Check both PCI keys and the 45° bevel on both faces of the three J1 insertion edges only. Keep the bracket foot square. |
+
+Request the fabricator's production preview. Compare it with the [P1 drawing](Amiga-PPC-v1.0/P1-Fabrication-Drawing.pdf) and [drill report](Amiga-PPC-v1.0/Checks/Drills.txt) before authorising manufacture.
+
+## Bench checks after fabrication
+
+Build one carrier first. Follow P1 page 5 and record the [test point readings](Amiga-PPC-v1.0/Checks/Test-points.csv). Keep the processor module off during the supply checks. Load at J12 through a suitable fixture and sense at TP5/TP6. Compare with TP3/TP4 up to the 4 A review point. Check the 3.135–3.465 V range, ripple, temperature, reset and supply ramp. Establish clock compatibility before fitting the processor. Never connect or remove J2 or the module with power applied.
+
+## Reproduce the file checks
+
+From a clean checkout, use KiCad 10 and its standard libraries. The reports were generated with 10.0.8. Check the [schematic](Amiga-PPC-v1.0/Checks/ERC.txt), [stored zones](Amiga-PPC-v1.0/Checks/DRC.txt) and [refilled zones](Amiga-PPC-v1.0/Checks/DRC-refill.txt) for ignored rules. These checks cannot establish electrical performance or mechanical fit.
 
 ```sh
-kicad-cli sch erc --exit-code-violations -o review-erc.txt Amiga-PPC.kicad_sch
-kicad-cli pcb drc --schematic-parity --exit-code-violations -o review-saved.txt Amiga-PPC.kicad_pcb
-kicad-cli pcb drc --schematic-parity --refill-zones --exit-code-violations -o review-refilled.txt Amiga-PPC.kicad_pcb
+cd Amiga-PPC-v1.0
+sha256sum -c SHA256SUMS.txt
+cd KiCad
+kicad-cli sch erc --exit-code-violations -o ../../review-erc.txt Amiga-PPC.kicad_sch
+kicad-cli pcb drc --schematic-parity --all-track-errors --exit-code-violations -o ../../review-drc.txt Amiga-PPC.kicad_pcb
+kicad-cli pcb drc --schematic-parity --refill-zones --all-track-errors --exit-code-violations -o ../../review-refill.txt Amiga-PPC.kicad_pcb
 ```
-
-See the ignored rules at the end of the [schematic report](9300-16i-study/ERC.txt) and [board report](9300-16i-study/Board-check.txt). Check the custom footprints and mechanical envelopes independently.
-
-### Design references
-
-- [Motorola PrPMC8005E manual](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf#page=45) for signalling, pin assignments and power.
-- [PCI Local Bus Specification 2.2](https://ics.uci.edu/~iharris/ics216/pci/PCI_22.pdf#page=171) for the trace-length comparison in section 4.4.3.1 and reset requirements in Table 4-6.
-- [Project references](Amiga-PPC/README.md#references) for the Murata converter, Molex receptacles, Berg connector, fan and mechanical drawings.

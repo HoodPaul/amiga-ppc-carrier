@@ -1,0 +1,19 @@
+#VRML V2.0 utf8
+# TE 171826-4 simplified from TE C-171826 R4, 2.50 pitch, 10 x 13.5 x 6.7 mm. Verify physical fit.
+Group { children [
+Transform { translation 1.4763780 1.0039370 1.3188976 children [ Shape { appearance Appearance { material Material { diffuseColor 0.96 0.942 0.88 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 3.9370079 0.9842520 2.6377953 } } ] }
+Transform { translation -0.4094488 -0.1771654 1.0236220 children [ Shape { appearance Appearance { material Material { diffuseColor 0.96 0.942 0.88 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.1653543 1.3779528 2.0472441 } } ] }
+Transform { translation 3.3622047 -0.1771654 1.0236220 children [ Shape { appearance Appearance { material Material { diffuseColor 0.96 0.942 0.88 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.1653543 1.3779528 2.0472441 } } ] }
+Transform { translation 0.0000000 2.1614173 2.0472441 children [ Shape { appearance Appearance { material Material { diffuseColor 0.76 0.73 0.65 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.2519685 4.5748031 0.2519685 } } ] }
+Transform { translation 0.0000000 0.0000000 0.3149606 children [ Shape { appearance Appearance { material Material { diffuseColor 0.76 0.73 0.65 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.2519685 0.2519685 3.4645669 } } ] }
+Transform { translation 0.9842520 2.1614173 2.0472441 children [ Shape { appearance Appearance { material Material { diffuseColor 0.76 0.73 0.65 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.2519685 4.5748031 0.2519685 } } ] }
+Transform { translation 0.9842520 0.0000000 0.3149606 children [ Shape { appearance Appearance { material Material { diffuseColor 0.76 0.73 0.65 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.2519685 0.2519685 3.4645669 } } ] }
+Transform { translation 1.9685039 2.1614173 2.0472441 children [ Shape { appearance Appearance { material Material { diffuseColor 0.76 0.73 0.65 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.2519685 4.5748031 0.2519685 } } ] }
+Transform { translation 1.9685039 0.0000000 0.3149606 children [ Shape { appearance Appearance { material Material { diffuseColor 0.76 0.73 0.65 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.2519685 0.2519685 3.4645669 } } ] }
+Transform { translation 2.9527559 2.1614173 2.0472441 children [ Shape { appearance Appearance { material Material { diffuseColor 0.76 0.73 0.65 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.2519685 4.5748031 0.2519685 } } ] }
+Transform { translation 2.9527559 0.0000000 0.3149606 children [ Shape { appearance Appearance { material Material { diffuseColor 0.76 0.73 0.65 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.2519685 0.2519685 3.4645669 } } ] }
+Transform { translation 0.7480315 2.9724409 0.8622047 children [ Shape { appearance Appearance { material Material { diffuseColor 0.96 0.942 0.88 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.5118110 2.9527559 0.3543307 } } ] }
+Transform { translation 2.2047244 2.9724409 0.8622047 children [ Shape { appearance Appearance { material Material { diffuseColor 0.96 0.942 0.88 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.5118110 2.9527559 0.3543307 } } ] }
+Transform { translation 1.4763780 2.4212598 0.8622047 children [ Shape { appearance Appearance { material Material { diffuseColor 0.96 0.942 0.88 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.9448819 1.8503937 0.3543307 } } ] }
+Transform { translation 1.4763780 4.2716535 0.8622047 children [ Shape { appearance Appearance { material Material { diffuseColor 0.96 0.942 0.88 specularColor 0.25 0.25 0.23 shininess 0.22 } } geometry Box { size 0.9448819 0.3543307 0.3543307 } } ] }
+] }

@@ -1,0 +1,4 @@
+﻿Ref,Package,Pin 1 X mm,Pin 1 Y mm,Side,Rotation deg,Mating direction,Top to bottom
+J2,TE_171826-4_FDD_1x04_P2.50mm_Horizontal,100.500000,-48.750000,Top,-90.000000,+X,+5 V / GND / GND / +12 V
+J5,JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,51.000000,-53.750000,Top,90.000000,+X,+5 V / GND
+J6,JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,75.500000,-53.750000,Top,90.000000,+X,+12 V / GND

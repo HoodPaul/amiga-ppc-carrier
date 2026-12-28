@@ -6,3 +6,5 @@ BOM/imports/*.csv -text
 *.png binary
 *.xlsx binary
 *.zip binary
+# Keep the checksummed v1.0 files byte-identical on all platforms.
+Amiga-PPC-v1.0/** -text
