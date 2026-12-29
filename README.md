@@ -65,7 +65,7 @@ Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and A
 ## Related projects
 
 - [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · Add two IDE headers and retain the floppy connection in the same desktop build.
-- [A7 memory modules](https://github.com/HoodPaul/amiga-72pin-fpm-simm) · Compare 4 MB and 8 MB SIMMs for the A4000 motherboard.
+- [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16) · Compare 4 MB and 8 MB SIMMs for the A4000 motherboard.
 - [Amiga case fittings](https://github.com/HoodPaul/amiga-3d-prints) · Find drive trays, port brackets and mounting parts for the A4000D.
 
 [Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)

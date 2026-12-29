@@ -21,7 +21,7 @@ Please retain the project credits and any applicable original template or source
 
 This is a request from the collaborators. It leaves existing licence terms unchanged. Please ask the respective company before using either logo outside this project.
 
-The related [72-pin FPM SIMM project](https://github.com/HoodPaul/amiga-72pin-fpm-simm/blob/main/NOTICE.md) records its own template credits and artwork request.
+The related [72-pin FPM SIMM project](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16/blob/main/NOTICE.md) records its own template credits and artwork request.
 
 ## Permission to reproduce
 
