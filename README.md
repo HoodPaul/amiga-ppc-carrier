@@ -2,6 +2,13 @@
 
 A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259**. The target system is an Amiga 4000D with a BFG9060, Elbox Mediator PCI 4000 MK-IV interface, 4000Di 3V busboard and Radeon 9250.
 
+> [!WARNING]
+> **Hobbyist project. Build and use at your own risk.**
+>
+> Developed with AI assistance under human guidance. Designs may contain errors or untested revisions. Always independently verify before manufacturing, assembling or connecting to valuable hardware.
+>
+> Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
+
 > [!IMPORTANT]
 > **Rev 1.0 · 28 December 2026 · Prototype design.** The S1 silkscreen is approved. Check the physical PRPMC8005E-1259 and LSI 9300-16i bracket before ordering. The board has yet to be built and tested.
 
@@ -47,10 +54,10 @@ The [v1.0 file guide](Amiga-PPC-v1.0/README.md) explains the W4, P1 and S1 engin
 
 The [W4 engineering archive](history/Amiga-PPC-Rev0.19-W4-9300-16i-KiCad.zip) and [earlier 0.19 studies](https://github.com/HoodPaul/amiga-ppc-carrier/tree/b6154aec726773396c563c783a5b8781399996a4) are historical references. Use the **Amiga-PPC-v1.0** folder for this build.
 
+## Reproduction
+
+You may make this board or have it made for **personal and non-commercial use only**. We charge no licence fee. Please [contact us](https://ukcomputing.co.uk/contact-us/) for permission before selling boards or kits or making any other commercial use of the design. See the [reproduction terms](NOTICE.md#permission-to-reproduce).
+
 ## Attribution
 
-**Paul of UK Computing Limited** and **Jon of JMC Electronics** collaborated on the Amiga PPC Carrier with **AI assistance through Codex**.
-
-The collaborators ask that anyone sharing or adapting this design keeps the UK Computing and JMC logos in their existing positions on both sides of the PCB, including on manufactured boards. Please retain the project credits and any applicable template credits in the accompanying documentation.
-
-See [Attribution and supplied artwork](NOTICE.md).
+Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and AI assistance through Codex**. The collaborators ask that the UK Computing and JMC artwork remains in its existing positions on shared versions and manufactured boards derived from this design, with the project and template credits retained. See [attribution and supplied artwork](NOTICE.md).
