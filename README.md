@@ -3,16 +3,17 @@
 A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** PowerPC module. The target system is an Amiga 4000D with a BFG9060, Elbox Mediator PCI 4000 MK-IV interface, 4000Di 3V busboard and Radeon 9250.
 
 > [!WARNING]
-> **Hobbyist project. Build and use at your own risk.**
+> **Active development · Rev 1.0 is an untested prototype**
 >
-> Developed with AI assistance under human guidance. Designs may contain errors or untested revisions. Always independently verify before manufacturing, assembling or connecting to valuable hardware.
+> We are still working on this carrier. We have yet to build it, check the module and bracket fit, or test power, cooling and PCI timing in the A4000D. The design and parts list may change.
 >
-> Please read the full [Disclaimer and Safety Notice](DISCLAIMER.md) before proceeding.
+> **Use these files for review and quotations only.** Please wait for hardware test results before ordering boards or connecting hardware. See the [review checklist](REVIEW.md) and [safety notice](DISCLAIMER.md).
 
-> [!IMPORTANT]
-> **Rev 1.0 · 28 December 2026 · Prototype design.** The S1 silkscreen is approved. Check the physical PRPMC8005E-1259 and LSI 9300-16i bracket before ordering. The board has yet to be built and tested.
+**Hobbyist project. Build and use at your own risk.** We developed the design with AI assistance under human guidance. Check the files independently before manufacturing or assembly.
 
-[Download v1.0](Amiga-PPC-v1.0.zip) · [Silkscreen proof](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-S1-Silkscreen.pdf) · [Review checklist](REVIEW.md) · [Electrical review](Amiga-PPC-v1.0/Amiga-PPC-Rev0.19-W4-Electrical-Review.pdf) · [Fit template](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf)
+**28 December 2026** · We approved the S1 silkscreen for the first prototype. The next step is to check the PRPMC8005E-1259 and LSI 9300-16i bracket against the full-size template.
+
+[Download the Rev 1.0 review files](Amiga-PPC-v1.0.zip) · [Silkscreen proof](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-S1-Silkscreen.pdf) · [Review checklist](REVIEW.md) · [Electrical review](Amiga-PPC-v1.0/Amiga-PPC-Rev0.19-W4-Electrical-Review.pdf) · [Fit template](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf)
 
 ![Front silkscreen of the Rev 1.0 carrier and detachable plate](Amiga-PPC-v1.0/Reference/Front.png)
 
@@ -64,6 +65,7 @@ Project collaboration: **Paul, UK Computing Limited; Jon, JMC Electronics; and A
 
 ## Related projects
 
+- [A4000D build diary](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) · Follow the Mediator build this carrier is intended for.
 - [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) · Add two IDE headers and retain the floppy connection in the same desktop build.
 - [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16) · Compare 4 MB and 8 MB SIMMs for the A4000 motherboard.
 - [Amiga case fittings](https://github.com/HoodPaul/amiga-3d-prints) · Find drive trays, port brackets and mounting parts for the A4000D.

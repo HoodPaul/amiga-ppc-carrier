@@ -1,6 +1,9 @@
 # Amiga PPC Carrier v1.0 review
 
-The approved PCB is **W4-P1-S1**, marked **Rev 1.0**. The PCB order remains on hold for the physical module and bracket. Record any finding by reference, pin or net. Distinguish PCB changes from measurements and bench checks.
+> [!WARNING]
+> **Active development.** Rev 1.0 (W4-P1-S1) is an untested prototype. The PCB order is on hold until we check the actual module and bracket. See the [safety notice](DISCLAIMER.md).
+
+Record each finding by reference, pin or net. Distinguish design changes from measurements and bench tests.
 
 [Overview](README.md) · [Silkscreen](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-S1-Silkscreen.pdf) · [46 labelled parts](Amiga-PPC-v1.0/Assembly/Silkscreen.csv) · [Electrical review](Amiga-PPC-v1.0/Amiga-PPC-Rev0.19-W4-Electrical-Review.pdf) · [P1 fit plan](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf) · [Schematic](Amiga-PPC-v1.0/Assembly/Schematic.pdf) · [v1.0 plots](Amiga-PPC-v1.0/Checks/Plot-review.pdf)
 

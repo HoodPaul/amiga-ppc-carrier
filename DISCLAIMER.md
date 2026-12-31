@@ -1,5 +1,10 @@
 # ⚠️ Disclaimer and Safety Notice
 
+> [!WARNING]
+> **The Amiga PPC Carrier is under active development.** Rev 1.0 has yet to be built or tested. The design may change. Please use the files for review and quotations only.
+
+We still need to check the physical module and bracket, PCI clock levels and timing, the power supply under load and cooling. See the [review checklist](REVIEW.md) for outstanding work.
+
 **This is a hobbyist project, developed by enthusiasts for enthusiasts.**
 
 This project has been created with the assistance of artificial intelligence (AI), under human guidance and oversight. Whilst every reasonable effort has been made to ensure accuracy and functionality, errors, omissions and unforeseen issues may still exist.
