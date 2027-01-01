@@ -1,10 +1,16 @@
 Amiga PPC Carrier   |   Rev 1.0   |   LK1   |   1 January 2027
 Prototype review only
 
-Current Rev 1.0 compared with the first LK1 commit b067fef
-Only the rear silkscreen changed. The labels 3V3, GND and P12 beside TP5 and
-TP6 have been removed. The six TP references, pad positions and nets remain.
-The electrical netlist (IPC-D-356) and placement data match b067fef.
+Rev 1.0 power warning (option B)
+Only the front silkscreen changed in the fabrication files since 430a461.
+The two lines now sit beside the PrPMC / 32-bit PCI label below U1.
+Their centres are at X102.00, Y24.95 and X102.00, Y28.05 mm from the top
+left of the carrier. The installed module covers the warning.
+
+Compared with the first LK1 commit b067fef, the rear silkscreen also changed.
+The labels 3V3, GND and P12 beside TP5 and TP6 were removed. All six TP
+references, pad positions and nets remain. The electrical netlist (IPC-D-356)
+and placement data match b067fef.
 
 Source board SHA-256 from the W4-P1-S1 file manifest
 11da8612cda547603b264eedaca34d8137336e3d74dfbef14bafb85fabf9f1cb
@@ -19,24 +25,24 @@ ticks were checked against the new Gerbers. Both pads are on /CLK. The original
 track joins them. No resistor, jumper, solder paste or extra placement is needed.
 All six test points are unchanged. The reset path is unchanged.
 
-KiCad 10.0.9 exports, current files compared with two earlier versions.
+KiCad 10.0.9 exports compared with three earlier versions
 For S1, ignore the Gerber creation and project headers and drill dates.
-For the first LK1 commit (b067fef), compare the published files byte for byte.
+For b067fef and 430a461, compare the published files byte for byte.
 
-vs S1      vs b067fef  File
-Same       Same        Amiga-PPC-B_Cu.gbl
-Same       Same        Amiga-PPC-B_Mask.gbs
-Same       Same        Amiga-PPC-B_Paste.gbp
-CHANGED    CHANGED     Amiga-PPC-B_Silkscreen.gbo
-Same       Same        Amiga-PPC-Edge_Cuts.gm1
-CHANGED    Same        Amiga-PPC-F_Cu.gtl
-CHANGED    Same        Amiga-PPC-F_Mask.gts
-Same       Same        Amiga-PPC-F_Paste.gtp
-CHANGED    Same        Amiga-PPC-F_Silkscreen.gto
-Same       Same        Amiga-PPC-In1_Cu.g1
-Same       Same        Amiga-PPC-In2_Cu.g2
-Same       Same        Amiga-PPC-NPTH.drl
-Same       Same        Amiga-PPC-PTH.drl
+vs S1        vs b067fef   vs 430a461   File
+Same         Same         Same         Amiga-PPC-B_Cu.gbl
+Same         Same         Same         Amiga-PPC-B_Mask.gbs
+Same         Same         Same         Amiga-PPC-B_Paste.gbp
+CHANGED      CHANGED      Same         Amiga-PPC-B_Silkscreen.gbo
+Same         Same         Same         Amiga-PPC-Edge_Cuts.gm1
+CHANGED      Same         Same         Amiga-PPC-F_Cu.gtl
+CHANGED      Same         Same         Amiga-PPC-F_Mask.gts
+Same         Same         Same         Amiga-PPC-F_Paste.gtp
+CHANGED      CHANGED      CHANGED      Amiga-PPC-F_Silkscreen.gto
+Same         Same         Same         Amiga-PPC-In1_Cu.g1
+Same         Same         Same         Amiga-PPC-In2_Cu.g2
+Same         Same         Same         Amiga-PPC-NPTH.drl
+Same         Same         Same         Amiga-PPC-PTH.drl
 
 With standard line endings all placement rows match both the S1 export and
 the project assembly list. The original BOM matches the file manifest. All 46

@@ -4,7 +4,7 @@
 
 ## First checks
 
-1. Print pages 1–4 of the [1:1 fit check](Amiga-PPC-Rev1.0-Fit-Check.pdf) on landscape A4 at 100%. Check both 50 mm bars on each page. Compare the LSI 9300-16i bracket, module and fan plate with the templates and [hole coordinates](Reference/Hardware-pads.csv). Use page 3 for the module with its connectors facing up. Page 5 compares the published silkscreen with two proposed alternatives.
+1. Print pages 1–4 of the [1:1 fit check](Amiga-PPC-Rev1.0-Fit-Check.pdf) on landscape A4 at 100%. Check both 50 mm bars on each page. Compare the LSI 9300-16i bracket, module and fan plate with the templates and [hole coordinates](Reference/Hardware-pads.csv). Use page 3 for the module with its connectors facing up. Page 5 shows the selected Rev 1.0 warning position (option B).
 2. Open [the KiCad project](KiCad/Amiga-PPC.kicad_pro) in KiCad 10 with its standard libraries. Keep the project libraries and models together. The rectangular component frames are board graphics. Move them with the parts if editing.
 3. Review [the clock link](Amiga-PPC-Rev1.0-LK1.pdf), [the schematic](Assembly/Schematic.pdf), [the connector map](Reference/Amiga-PPC-PinMap.csv) and [the route lengths](Reference/Route-lengths.csv). Check the clock voltage, waveform and timing on the intended hardware before fitting the module.
 
