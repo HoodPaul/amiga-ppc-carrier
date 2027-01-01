@@ -9,3 +9,5 @@ All position coordinates in mm, same absolute origin as Gerbers. Upper left is X
 Stencil artwork is in Paste. No paste on PCI contacts or through-hole headers. Check stencil and reflow profile with the assembler, especially U1. Inspect the converter's pads, the two socket rows, polarity and all power inputs before applying power. Supply the carrier unpowered. No PrPMC module to be fitted by the PCB assembler.
 
 Silkscreen.csv matches the 46 fitted parts to the white markings on their assembly side. J1 is the PCB edge. TP1 to TP6 are test pads. The three close pairs C13/C14, C15/C16 and C17/C18 each share an outline. Fit one part at each reference. The 25 positions C6 to C30 all use the same 47 nF capacitor. Consult the BOM for the full ordering codes and ratings.
+
+LK1 sits on the front face above B16. It is a normally closed copper link. Leave intact. No fitted part and no paste. It is excluded from all 46 placements.

@@ -1,0 +1,50 @@
+Amiga PPC Carrier   |   Rev 1.0   |   LK1   |   1 January 2027
+Prototype review only
+
+Source board SHA-256 from the W4-P1-S1 file manifest
+11da8612cda547603b264eedaca34d8137336e3d74dfbef14bafb85fabf9f1cb
+
+LK1 is the only new reference. All existing footprints, tracks, vias and zones
+match the source. The direct B16 to J11-13 clock path has seven 0.18 mm segments
+on F.Cu and no vias. Its length is 113.873 mm from the top of B16 to the centre
+of pin 13, using the existing project convention.
+
+The CLK flash pair, centre mask opening, continuous copper segment and silk
+ticks were checked against the new Gerbers. Both pads are on /CLK. The original
+track joins them. No resistor, jumper, solder paste or extra placement is needed.
+All six test points are unchanged. The reset path is unchanged.
+
+Both S1 and LK1 were exported locally with KiCad 10.0.9 using the same options.
+Comparison ignores only the Gerber project and creation headers and drill dates.
+
+Same       Amiga-PPC-B_Cu.gbl
+Same       Amiga-PPC-B_Mask.gbs
+Same       Amiga-PPC-B_Paste.gbp
+Same       Amiga-PPC-B_Silkscreen.gbo
+Same       Amiga-PPC-Edge_Cuts.gm1
+CHANGED    Amiga-PPC-F_Cu.gtl
+CHANGED    Amiga-PPC-F_Mask.gts
+Same       Amiga-PPC-F_Paste.gtp
+CHANGED    Amiga-PPC-F_Silkscreen.gto
+Same       Amiga-PPC-In1_Cu.g1
+Same       Amiga-PPC-In2_Cu.g2
+Same       Amiga-PPC-NPTH.drl
+Same       Amiga-PPC-PTH.drl
+
+With standard line endings all placement rows match both the S1 export and
+the project assembly list. The original BOM matches the file manifest. All 46
+placements match its references, with 33 on the front and 13 on the back.
+
+See DRC.txt, DRC-refill.txt and ERC.txt for configured checks and ignored rules.
+These checks do not confirm hardware clearances, signal levels, waveform
+quality, PCI timing or electrical operation.
+
+GitHub package, Rev 1.0
+The board and three schematic title blocks use revision 1.0. No other edits
+were made to the approved LK1 KiCad source. All 13 fresh plots were compared
+with the supplied LK1 Gerbers, drills and stencil layers after ignoring only
+timestamps and project headers. All 13 match. The dry fit and bench checks
+remain outstanding.
+
+Original LK1 review archive SHA-256
+2f3867b489b7c5e492eaafce6548fbc8d68a6a495f7485f9369b95c115ca264c

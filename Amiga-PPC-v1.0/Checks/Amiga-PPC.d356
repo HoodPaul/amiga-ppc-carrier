@@ -60,6 +60,8 @@ P  NNAMEM001G unconnected-(U1-NC-Pad8)
 P  NNAMEM001H unconnected-(U1-NC_(no_SEQ)-Pad9)                                 
 P  NNAMEM001I unconnected-(U1-ON_{slash}_OFF-Pad1)                              
 P  NNAMEM001J unconnected-(U1-PGOOD-Pad10)                                      
+327/CLK             LK1   -1          A01X+038053Y-051781X0374Y0315R000 S2      
+327/CLK             LK1   -2          A01X+038053Y-052431X0374Y0315R000 S2      
 327/CLK             J1    -B16        A01X+038053Y-055236X0402Y1799R000 S2      
 327/CLK             J1    -B16        A01X+038053Y-056283X0201Y0299R000 S2      
 327/CLK             J11   -13         A01X+067343Y-027362X0827Y0236R000 S2      

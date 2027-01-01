@@ -13,7 +13,7 @@ When sharing the design or manufacturing boards based on it, please keep the UK 
 | [UK Computing monitor and cogs](Amiga-PPC-v1.0/KiCad/Artwork.pretty/UKC_Cogs_17mm.kicad_mod) | LOGO1 | LOGO3 |
 | [JMC Electronics](Amiga-PPC-v1.0/KiCad/Artwork.pretty/JMC_White_22p5mm.kicad_mod) | LOGO2 | LOGO4 |
 
-The [Rev 1.0 silkscreen proof](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-S1-Silkscreen.pdf) shows the front on page 1 and the rear on page 3.
+The [Rev 1.0 silkscreen proof](Amiga-PPC-v1.0/Reference/Silkscreen.pdf) shows the front on page 1 and the rear on page 2.
 
 ## Project and source credits
 

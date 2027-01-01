@@ -21,6 +21,7 @@ F3,0.5 A T,Review,Fuse:Fuse_1206_3216Metric,Confirm fan start current and DC int
 J6,12 V  /  XH 2P 90deg,Review,Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,Fit both headers. JST S2B-XH-A. Pin 1 ground. Same key on 5 V and 12 V. Verify voltage. 12 V fan only.
 R7,1k5,Review,Resistor_SMD:R_0603_1608Metric,Check LED brightness.
 D1,Green,Review,LED_SMD:LED_0805_2012Metric,"Status only, not a voltage monitor."
+LK1,PCI clock link,PCB only,Artwork:CLK_Link_0603_Cut,Keep the copper bridge intact. No paste or part.
 TP1,FUSED_12,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check
 TP2,AUX_5,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check
 TP3,PMC_3V3,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check

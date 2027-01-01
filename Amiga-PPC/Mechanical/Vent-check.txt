@@ -1,9 +1,0 @@
-Vent checks from the exported profile, front view. Dimensions in mm.
-29 rounded hexagons, 10 / 9 / 10. Middle column X 17.00. Midpoint Y 52.50.
-Within-column web 1.70. Neighbouring column centres also 6.00 apart across parallel flats.
-Minimum distances sampled on the routed outlines at 80 subdivisions per entity, rounded to 0.001 mm.
-BR1    3.304 mm ring to vent    4.717 mm drilled edge to vent
-BR2    12.376 mm ring to vent    13.789 mm drilled edge to vent
-MH1    3.976 mm ring to vent    5.626 mm drilled edge to vent
-MH2    3.976 mm ring to vent    5.626 mm drilled edge to vent
-Geometry only. This does not qualify mechanical strength or bracket fit.

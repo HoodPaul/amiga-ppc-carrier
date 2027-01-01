@@ -1,6 +1,6 @@
 (kicad_sch (version 20231120) (generator "eeschema")
         (uuid f1c50a72-2c77-5065-aa02-88cc76a06b15) (paper "A3")
-        (title_block (title "03   /   PCI edge bypass and returns") (date "2026-12-28") (rev "0.19-W4-P1")
+        (title_block (title "03   /   PCI edge bypass and returns") (date "2026-12-28") (rev "1.0")
         (company "UK Computing  /  Amiga PPC Carrier – Rev 1.0") (comment 1 "PRPMC8005E-1259   |   P1 PROTOTYPE   |   VERIFY ON BENCH"))
         (lib_symbols (symbol "UKC:C" (pin_numbers hide) (pin_names (offset 0.8) hide) (in_bom yes) (on_board yes)
     (property "Reference" "C" (at 0 -7.62 0) (effects (font (size 1.27 1.27) (bold yes)) )) (property "Value" "C" (at 0 -5.08 0) (effects (font (size 1.27 1.27) ) )) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27) )  (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27) )  (hide yes)))

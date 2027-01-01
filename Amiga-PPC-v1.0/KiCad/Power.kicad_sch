@@ -1,6 +1,6 @@
 (kicad_sch (version 20231120) (generator "eeschema")
         (uuid 0427e6cc-5c57-502d-9b7d-c4ca4a8b0d4f) (paper "A3")
-        (title_block (title "02   /   Local supply and fan headers") (date "2026-12-28") (rev "0.19-W4-P1")
+        (title_block (title "02   /   Local supply and fan headers") (date "2026-12-28") (rev "1.0")
         (company "UK Computing  /  Amiga PPC Carrier – Rev 1.0") (comment 1 "PRPMC8005E-1259   |   P1 PROTOTYPE   |   VERIFY ON BENCH"))
         (lib_symbols (symbol "UKC:DC_IN" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 -7.62 0) (effects (font (size 1.27 1.27) (bold yes)) )) (property "Value" "DC_IN" (at 0 -5.08 0) (effects (font (size 1.27 1.27) ) )) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27) )  (hide yes))) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27) )  (hide yes)))

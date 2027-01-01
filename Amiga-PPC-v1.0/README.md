@@ -1,27 +1,25 @@
-# Amiga PPC Carrier v1.0
+# Amiga PPC Carrier · Rev 1.0
 
-UK Computing Ltd and JMC · 28 December 2026 · Rev 1.0
+**LK1 · 1 January 2027 · Untested prototype.** This package is for review and quotation only. Read the [hardware checklist](https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/REVIEW.md) and [safety notice](https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/DISCLAIMER.md) before use.
 
-This is the approved W4-P1-S1 artwork for the first prototype. Check the actual PRPMC8005E-1259 and LSI 9300-16i bracket before ordering. The carrier has yet to be built and tested.
+## First checks
 
-## Files to use
+1. Print page 2 of the [mechanical drawing](Amiga-PPC-W4-P1-Prototype-Plan.pdf#page=2) at actual size. Verify both 50 mm scales, then compare the module, LSI 9300-16i bracket and fan plate with the template and [hole coordinates](Reference/Hardware-pads.csv). The drawing keeps its earlier filename so existing links still open the current template.
+2. Open [the KiCad project](KiCad/Amiga-PPC.kicad_pro) in KiCad 10 with its standard libraries. Keep the project libraries and models together. The rectangular component frames are board graphics. Move them with the parts if editing.
+3. Review [the clock link](Amiga-PPC-Rev1.0-LK1.pdf), [the schematic](Assembly/Schematic.pdf), [the connector map](Reference/Amiga-PPC-PinMap.csv) and [the route lengths](Reference/Route-lengths.csv). Check the clock voltage, waveform and timing on the intended hardware before fitting the module.
 
-| Task | File |
-| --- | --- |
-| Check the lettering | [Silkscreen proof](Amiga-PPC-W4-P1-S1-Silkscreen.pdf). Print pages 1 and 3 at 100% on A4 landscape. Compare the 50 mm scale with a ruler. Page 2 enlarges the power and socket areas. |
-| Identify a part | [All 46 references](Assembly/Silkscreen.csv), [bill of materials](Assembly/BOM.csv) and [placement notes](Assembly/Assembly-notes.txt). The front has 33 parts and the rear has 13. |
-| Edit the board | Open [Amiga-PPC.kicad_pro](KiCad/Amiga-PPC.kicad_pro) in KiCad 10 with the standard libraries installed. Keep the local libraries and models alongside the project. The added rectangular frames are board graphics. Move them with the associated parts when editing. |
-| Confirm physical fit | Print page 2 of the [prototype plan](Amiga-PPC-W4-P1-Prototype-Plan.pdf) at actual size. Check the [fixing positions](Reference/Hardware-pads.csv), connector pegs and standoffs against the hardware. |
-| Review the circuit | [Electrical review](Amiga-PPC-Rev0.19-W4-Electrical-Review.pdf), [schematic](Assembly/Schematic.pdf), [pin map](Reference/Amiga-PPC-PinMap.csv) and [current layer plots](Checks/Plot-review.pdf). |
-| Request a bare-board quote | Use [Amiga-PPC-v1.0-Gerbers.zip](Amiga-PPC-v1.0-Gerbers.zip) with the [drawing](P1-Fabrication-Drawing.pdf) and [fabricator notes](Fabricator-notes.txt). The 11 files are also unpacked in Fabrication. Paste layers are separate in Assembly/Paste. |
-| Check the first build | Follow page 5 of the prototype plan and keep [test readings](Checks/Test-points.csv). Confirm the supplies and PCI clock before fitting the module. |
+## LK1
 
-## How to read the revision numbers
+Leave LK1 intact and unpopulated. The existing vertical 0.18 mm front track connects B16 to J11 pin 13 and forms the bridge. The [local footprint](KiCad/Artwork.pretty/CLK_Link_0603_Cut.kicad_mod) adds two lands on the same CLK net, a mask opening and two white cut marks. Keep the track through both pads if editing. The footprint alone does not provide continuity.
 
-The board says **Rev 1.0**. The KiCad board and Gerbers retain the approved engineering identifier **0.19-W4-P1-S1**. The schematic retains **0.19-W4-P1**. This preserves the checked source files and artwork exactly.
+The link centre is 56.655 mm from the left and 87.350 mm down from the top of the carrier. It lies just under the nominal module edge. Disconnect power and remove the carrier and PrPMC before rework. Cutting the link interrupts the PCI clock. A 0603 zero-ohm resistor can restore continuity after a cut. LK1 provides no voltage conversion.
 
-W4 documents the circuit and routing. P1 sets the profile, mask and perforations. S1 supplies the final component references, values, outlines and polarity markings. Use the S1 proof for lettering wherever an earlier illustration differs.
+## Assembly and fabrication
 
-The [comparison report](Checks/Comparison.txt) records the change from P1. All four copper layers, both solder masks, both paste layers, the profile and both drill files match P1 apart from export headers. The IPC-D-356 netlist and placement list match byte for byte. [P1 verification](Checks/P1-verification.txt) records the earlier mechanical checks. These checks cover the files. Physical fit, PCI timing, power under load and thermal performance still require hardware.
+- [Silkscreen](Reference/Silkscreen.pdf) shows the front on page 1 and rear on page 2. Check the [46 positions](Assembly/KiCad-positions.csv) against the [BOM](Assembly/BOM.csv), [pad map](Assembly/Pad-map.csv) and [assembly notes](Assembly/Assembly-notes.txt). LK1 has no fitted part or paste. Reset and [TP1 to TP6](Checks/Test-points.csv) are unchanged.
+- For a quote, supply the [Gerber ZIP](Amiga-PPC-v1.0-Gerbers.zip), [fabricator notes](Fabricator-notes.txt) and [drawing on page 1](Amiga-PPC-W4-P1-Prototype-Plan.pdf#page=1). The eleven files in [Fabrication](Fabrication/) match the ZIP. Stencil layers are separate in [Assembly/Paste](Assembly/Paste/).
+- [Comparison](Checks/LK1-comparison.txt) records the differences. Inspect the [layer plots](Checks/Plot-review.pdf), [profile DXF](Checks/Panel-outline.dxf) and [drill report](Checks/Drills.txt) together. The DXF contains profile centrelines only. Use both drill files for the holes.
+- The physical board, KiCad title blocks and Gerber project headers all use **Rev 1.0**. W4, P1 and S1 identify earlier routing, panel and silkscreen work. LK1 identifies the clock link.
+- Run `sha256sum -c SHA256SUMS.txt` from this folder to verify the package. Check [DRC](Checks/DRC.txt), [refilled DRC](Checks/DRC-refill.txt) and [ERC](Checks/ERC.txt) for ignored rules. These reports cannot establish electrical operation or mechanical fit.
 
-Use `sha256sum -c SHA256SUMS.txt` from this directory to check the files after downloading.
+Paul of UK Computing Limited and Jon of JMC Electronics developed this carrier with AI assistance through Codex. Please retain the UK Computing and JMC artwork and credits. See the [attribution and reproduction terms](https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/NOTICE.md).

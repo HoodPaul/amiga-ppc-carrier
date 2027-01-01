@@ -1,10 +1,6 @@
-# Preserve the exact PCB bytes identified in each Revision-checks.txt.
-*.kicad_pcb -text
-# Keep the supplier import files identical to the copies in the ZIP.
-BOM/imports/*.csv -text
 *.pdf binary
 *.png binary
-*.xlsx binary
 *.zip binary
-# Keep the checksummed v1.0 files byte-identical on all platforms.
+
+# Preserve SHA-256 checksums for design, plot and supplier files on every platform.
 Amiga-PPC-v1.0/** -text
