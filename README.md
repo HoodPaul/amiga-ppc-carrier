@@ -17,7 +17,7 @@ A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** 
 
 [Download the Rev 1.0 project](Amiga-PPC-v1.0.zip) · [LK1 close-up](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-LK1.pdf) · [Mechanical drawing and fit template](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf) · [Review checklist](REVIEW.md)
 
-![Front of the Rev 1.0 panel with the LK1 rework pads and detachable fan plate](Amiga-PPC-v1.0/Reference/Front.png?v=lk1-f59eb7e67e)
+![Front of the Rev 1.0 panel with the LK1 rework pads and detachable fan plate](https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/932c4c45e43d03829af5f4dc96ec9ff29648b9b4/Amiga-PPC-v1.0/Reference/Front.png)
 
 ## Current files
 
@@ -59,7 +59,7 @@ All six pads carry just their TP numbers. Use the [test point sheet](Amiga-PPC-v
 
 Fit both headers. Use the one matching the fan voltage. Both accept a two-pin JST XH plug at 2.50 mm pitch. Pin 1 is ground and pin 2 is positive. Verify the actual lead polarity. See the [fan fit checks](REVIEW.md#fan-options) before changing the spacers.
 
-![Rear of the Rev 1.0 panel before separating the fan plate](Amiga-PPC-v1.0/Reference/Rear.png?v=lk1-e41cf63f12)
+![Rear of the Rev 1.0 panel before separating the fan plate](https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/932c4c45e43d03829af5f4dc96ec9ff29648b9b4/Amiga-PPC-v1.0/Reference/Rear.png)
 
 ## Earlier studies
 
