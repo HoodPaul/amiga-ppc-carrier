@@ -12,11 +12,13 @@
 
 Leave LK1 intact and unpopulated. The existing vertical 0.18 mm front track connects B16 to J11 pin 13 and forms the bridge. The [local footprint](KiCad/Artwork.pretty/CLK_Link_0603_Cut.kicad_mod) adds two lands on the same CLK net, a mask opening and two white cut marks. Keep the track through both pads if editing. The footprint alone does not provide continuity.
 
-The link centre is 56.655 mm from the left and 87.350 mm down from the top of the carrier. It lies just under the nominal module edge. Disconnect power and remove the carrier and PrPMC before rework. Cutting the link interrupts the PCI clock. A 0603 zero-ohm resistor can restore continuity after a cut. LK1 provides no voltage conversion.
+The link centre is 56.655 mm from the left and 87.350 mm down from the top of the carrier. It lies just under the nominal module edge. Cutting the link interrupts the PCI clock. LK1 provides no voltage conversion.
+
+**Restoring LK1.** To restore the clock after a cut, disconnect power and remove the carrier and PrPMC. Solder one 0 Ω 0603 (1608 metric) resistor across the two LK1 pads. Check continuity from PCI B16 to J11 pin 13 and check for shorts to adjacent contacts before reconnecting power.
 
 ## Assembly and fabrication
 
-- [Silkscreen](Reference/Silkscreen.pdf) shows the front on page 1 and rear on page 2. Check the [46 positions](Assembly/KiCad-positions.csv) against the [BOM](Assembly/BOM.csv), [pad map](Assembly/Pad-map.csv) and [assembly notes](Assembly/Assembly-notes.txt). LK1 has no fitted part or paste. Reset and [TP1 to TP6](Checks/Test-points.csv) are unchanged.
+- [Silkscreen](Reference/Silkscreen.pdf) shows the front on page 1 and rear on page 2. Check the [46 positions](Assembly/KiCad-positions.csv) against the [BOM](Assembly/BOM.csv), [pad map](Assembly/Pad-map.csv) and [assembly notes](Assembly/Assembly-notes.txt). LK1 has no fitted part or paste. Reset and all six [test point connections](Checks/Test-points.csv) are unchanged. The rear now shows just TP5 (local 3.3 V at J12) and TP6 (ground) beside those two pads.
 - For a quote, supply the [Gerber ZIP](Amiga-PPC-v1.0-Gerbers.zip), [fabricator notes](Fabricator-notes.txt) and [drawing on page 1](Amiga-PPC-W4-P1-Prototype-Plan.pdf#page=1). The eleven files in [Fabrication](Fabrication/) match the ZIP. Stencil layers are separate in [Assembly/Paste](Assembly/Paste/).
 - [Comparison](Checks/LK1-comparison.txt) records the differences. Inspect the [layer plots](Checks/Plot-review.pdf), [profile DXF](Checks/Panel-outline.dxf) and [drill report](Checks/Drills.txt) together. The DXF contains profile centrelines only. Use both drill files for the holes.
 - The physical board, KiCad title blocks and Gerber project headers all use **Rev 1.0**. W4, P1 and S1 identify earlier routing, panel and silkscreen work. LK1 identifies the clock link.

@@ -9,7 +9,7 @@ Record findings by reference, pin or net. Keep calculated values separate from m
 
 ## Artwork and files
 
-- [x] Compare the [LK1 outputs](Amiga-PPC-v1.0/Checks/LK1-comparison.txt) with the previous Rev 1.0 layout. Only the front copper, front mask and front silkscreen changed after excluding file headers.
+- [x] Check the [layer comparison](Amiga-PPC-v1.0/Checks/LK1-comparison.txt). Adding LK1 changed front copper, mask and silkscreen. The subsequent TP5 and TP6 label change affects only the rear silkscreen. All six pad numbers remain visible.
 - [x] Match all 33 front and 13 rear positions to the existing BOM. The two stencil layers and both drill files are unchanged apart from headers.
 - [ ] Inspect the [silkscreen](Amiga-PPC-v1.0/Reference/Silkscreen.pdf) against the [component list](Amiga-PPC-v1.0/Assembly/Silkscreen.csv). Check D1, J5, J6, R6 and the fuse markings.
 - [ ] Inspect the fabricator’s preview. Check the PCI contact windows, the exposed 0.18 mm copper bridge at LK1 and the absence of solder paste at LK1. Leave both pads connected on the first build.
@@ -65,6 +65,8 @@ Request the fabricator's production preview. Compare it with the [fabrication dr
 ## Bench checks after fabrication
 
 Build one carrier first. Keep LK1 intact. Record the [test point readings](Amiga-PPC-v1.0/Checks/Test-points.csv). Keep the processor module off during the supply checks. Load at J12 through a suitable fixture and sense at TP5/TP6. Compare with TP3/TP4 up to the 4 A review point. Check the 3.135–3.465 V range, ripple, temperature, reset and supply ramp. Establish clock compatibility before fitting the processor. Never connect or remove J2 or the module with power applied.
+
+**LK1 repair.** To restore the clock after a cut, disconnect power and remove the carrier and PrPMC. Solder one 0 Ω 0603 (1608 metric) resistor across the two LK1 pads. Check continuity from PCI B16 to J11 pin 13 and check for shorts to adjacent contacts before reconnecting power.
 
 ## Reproduce the file checks
 

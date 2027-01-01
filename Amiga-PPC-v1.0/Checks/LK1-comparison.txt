@@ -1,6 +1,11 @@
 Amiga PPC Carrier   |   Rev 1.0   |   LK1   |   1 January 2027
 Prototype review only
 
+Current Rev 1.0 compared with the first LK1 commit b067fef
+Only the rear silkscreen changed. The labels 3V3, GND and P12 beside TP5 and
+TP6 have been removed. The six TP references, pad positions and nets remain.
+The electrical netlist (IPC-D-356) and placement data match b067fef.
+
 Source board SHA-256 from the W4-P1-S1 file manifest
 11da8612cda547603b264eedaca34d8137336e3d74dfbef14bafb85fabf9f1cb
 
@@ -14,22 +19,24 @@ ticks were checked against the new Gerbers. Both pads are on /CLK. The original
 track joins them. No resistor, jumper, solder paste or extra placement is needed.
 All six test points are unchanged. The reset path is unchanged.
 
-Both S1 and LK1 were exported locally with KiCad 10.0.9 using the same options.
-Comparison ignores only the Gerber project and creation headers and drill dates.
+KiCad 10.0.9 exports, current files compared with two earlier versions.
+For S1, ignore the Gerber creation and project headers and drill dates.
+For the first LK1 commit (b067fef), compare the published files byte for byte.
 
-Same       Amiga-PPC-B_Cu.gbl
-Same       Amiga-PPC-B_Mask.gbs
-Same       Amiga-PPC-B_Paste.gbp
-Same       Amiga-PPC-B_Silkscreen.gbo
-Same       Amiga-PPC-Edge_Cuts.gm1
-CHANGED    Amiga-PPC-F_Cu.gtl
-CHANGED    Amiga-PPC-F_Mask.gts
-Same       Amiga-PPC-F_Paste.gtp
-CHANGED    Amiga-PPC-F_Silkscreen.gto
-Same       Amiga-PPC-In1_Cu.g1
-Same       Amiga-PPC-In2_Cu.g2
-Same       Amiga-PPC-NPTH.drl
-Same       Amiga-PPC-PTH.drl
+vs S1      vs b067fef  File
+Same       Same        Amiga-PPC-B_Cu.gbl
+Same       Same        Amiga-PPC-B_Mask.gbs
+Same       Same        Amiga-PPC-B_Paste.gbp
+CHANGED    CHANGED     Amiga-PPC-B_Silkscreen.gbo
+Same       Same        Amiga-PPC-Edge_Cuts.gm1
+CHANGED    Same        Amiga-PPC-F_Cu.gtl
+CHANGED    Same        Amiga-PPC-F_Mask.gts
+Same       Same        Amiga-PPC-F_Paste.gtp
+CHANGED    Same        Amiga-PPC-F_Silkscreen.gto
+Same       Same        Amiga-PPC-In1_Cu.g1
+Same       Same        Amiga-PPC-In2_Cu.g2
+Same       Same        Amiga-PPC-NPTH.drl
+Same       Same        Amiga-PPC-PTH.drl
 
 With standard line endings all placement rows match both the S1 export and
 the project assembly list. The original BOM matches the file manifest. All 46
@@ -39,12 +46,8 @@ See DRC.txt, DRC-refill.txt and ERC.txt for configured checks and ignored rules.
 These checks do not confirm hardware clearances, signal levels, waveform
 quality, PCI timing or electrical operation.
 
-GitHub package, Rev 1.0
-The board and three schematic title blocks use revision 1.0. No other edits
-were made to the approved LK1 KiCad source. All 13 fresh plots were compared
-with the supplied LK1 Gerbers, drills and stencil layers after ignoring only
-timestamps and project headers. All 13 match. The dry fit and bench checks
-remain outstanding.
+The board and three schematic title blocks use Rev 1.0.
+The dry fit and bench checks remain outstanding.
 
 Original LK1 review archive SHA-256
 2f3867b489b7c5e492eaafce6548fbc8d68a6a495f7485f9369b95c115ca264c

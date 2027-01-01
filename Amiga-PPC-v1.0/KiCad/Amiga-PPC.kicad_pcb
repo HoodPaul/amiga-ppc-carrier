@@ -42356,42 +42356,6 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "GND"
-		(at 192 94.6 0)
-		(layer "B.SilkS")
-		(uuid "184e2b6a-fa52-5fd3-8428-afef50db5874")
-		(effects
-			(font
-				(size 1.2 1.2)
-				(thickness 0.2)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P12"
-		(at 194 102.1 0)
-		(layer "B.SilkS")
-		(uuid "e659bc07-1dde-5858-9b41-b712b61cbff1")
-		(effects
-			(font
-				(size 1.2 1.2)
-				(thickness 0.2)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "3V3"
-		(at 196 94.6 0)
-		(layer "B.SilkS")
-		(uuid "72559c0e-fa34-5bec-b198-031afbc92c33")
-		(effects
-			(font
-				(size 1.2 1.2)
-				(thickness 0.2)
-			)
-			(justify mirror)
-		)
-	)
 	(gr_text "Rev 1.0"
 		(at 47.4 133 0)
 		(layer "B.SilkS")

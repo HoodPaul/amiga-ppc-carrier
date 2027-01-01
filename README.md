@@ -11,11 +11,13 @@ A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** 
 
 **Hobbyist project. Build and use at your own risk.** We developed the design with AI assistance under human guidance. Check the files independently before manufacturing or assembly.
 
-**1 January 2027 · LK1 clock link.** Leave LK1 intact and unpopulated. The existing clock track joins two exposed pads above PCI contact B16. This gives a rework point without adding a component. TP1–TP6, reset and the 46 fitted parts are unchanged.
+**LK1 on a new board.** Leave the copper bridge above PCI contact B16 intact. Fit no component and apply no paste. The bridge carries the PCI clock directly to J11 pin 13.
+
+**If LK1 has been cut**, disconnect power and remove the carrier and PrPMC. To restore the original clock path, solder **one 0 Ω 0603 (1608 metric) resistor** across the two LK1 pads. Check continuity from B16 to J11 pin 13 and check for shorts before reconnecting power. The resistor is for repair only. The 46-part BOM is unchanged.
 
 [Download the Rev 1.0 project](Amiga-PPC-v1.0.zip) · [LK1 close-up](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-LK1.pdf) · [Mechanical drawing and fit template](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf) · [Review checklist](REVIEW.md)
 
-![Front of the Rev 1.0 panel with the LK1 rework pads and detachable fan plate](Amiga-PPC-v1.0/Reference/Front.png)
+![Front of the Rev 1.0 panel with the LK1 rework pads and detachable fan plate](Amiga-PPC-v1.0/Reference/Front.png?v=lk1-f59eb7e67e)
 
 ## Current files
 
@@ -42,6 +44,14 @@ The [Amiga-PPC-v1.0](Amiga-PPC-v1.0/) folder contains the current design. The pr
 
 J2 supplies the module from the host PSU. The **12 V** lead feeds F1 and the Murata U1 converter. Its **3.3 V** output feeds J12. The slot provides PCI signalling voltage (VIO). The fixed slot 3.3 V rail remains separate from the module supply. Ground is common.
 
+All six pads carry just their TP numbers. Use the [test point sheet](Amiga-PPC-v1.0/Checks/Test-points.csv) to record readings.
+
+| Side | Test points |
+| --- | --- |
+| Front, near F1 | TP1 is the fused +12 V rail. TP2 is the auxiliary +5 V input. |
+| Front, near the converter | TP3 is the local +3.3 V rail. TP4 is ground. |
+| Rear, near J12 | TP5 is the same +3.3 V rail at the module connector. TP6 is ground. |
+
 | Header | Feed | Fan option |
 | --- | --- | --- |
 | J5 | J2 pin 1, +5 V via F2 | Sunon MF40060V2-1000U-A99, 6.5 mm thick, with 0.8 mm plate spacers |
@@ -49,7 +59,7 @@ J2 supplies the module from the host PSU. The **12 V** lead feeds F1 and the Mur
 
 Fit both headers. Use the one matching the fan voltage. Both accept a two-pin JST XH plug at 2.50 mm pitch. Pin 1 is ground and pin 2 is positive. Verify the actual lead polarity. See the [fan fit checks](REVIEW.md#fan-options) before changing the spacers.
 
-![Rear of the Rev 1.0 panel before separating the fan plate](Amiga-PPC-v1.0/Reference/Rear.png)
+![Rear of the Rev 1.0 panel before separating the fan plate](Amiga-PPC-v1.0/Reference/Rear.png?v=lk1-e41cf63f12)
 
 ## Earlier studies
 
