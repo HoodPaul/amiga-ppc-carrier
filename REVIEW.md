@@ -30,7 +30,7 @@ Use the [current pin map](Amiga-PPC-v1.0/Reference/Amiga-PPC-PinMap.csv) and [sc
 
 ## Mechanical checks before the PCB order
 
-Print [page 2 of the fit template](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf#page=2) at actual size on A4 landscape. Measure the horizontal and vertical 50 mm scales. View the component side with the fingers down. Measure from the carrier's upper left, X right and Y down. These are nominal millimetres. Record actual dimensions and any interference before changing the layout.
+Print pages 1–4 of the [1:1 fit check](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-Fit-Check.pdf) on landscape A4 at 100%. Verify both 50 mm scales on each sheet. Pages 1 and 2 use the carrier’s top left as the origin, X right and Y down. Page 3 shows the module with the plugs facing up and uses the module’s own top left as the origin. Record clearances on page 4. Page 5 compares the published silkscreen with two proposed alternatives.
 
 - [ ] **LSI 9300-16i bracket.** BR1 and BR2 are at X3.50, Y10.17 and Y95.17. Confirm the provisional 85.00 mm pitch, tab offset, screw threads, card seating depth and J5 cable clearance.
 - [ ] **PRPMC8005E-1259.** Check J11/J12 orientation, locating pegs, mated height and all four standoffs. Check U1, L3, L5, debug header, heatsink and cable clearance. MH1/MH2 are isolated on the bare carrier. MH3/MH4 are grounded.

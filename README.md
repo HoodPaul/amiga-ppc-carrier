@@ -15,7 +15,7 @@ A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** 
 
 **If LK1 has been cut**, disconnect power and remove the carrier and PrPMC. To restore the original clock path, solder **one 0 Ω 0603 (1608 metric) resistor** across the two LK1 pads. Check continuity from B16 to J11 pin 13 and check for shorts before reconnecting power. The resistor is for repair only. The 46-part BOM is unchanged.
 
-[Download the Rev 1.0 project](Amiga-PPC-v1.0.zip) · [LK1 close-up](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-LK1.pdf) · [Mechanical drawing and fit template](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf) · [Review checklist](REVIEW.md)
+[**1:1 bracket and PrPMC fit check (PDF)**](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-Fit-Check.pdf) · [Download the Rev 1.0 project](Amiga-PPC-v1.0.zip) · [LK1 close-up](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-LK1.pdf) · [Fabrication drawing](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf) · [Review checklist](REVIEW.md)
 
 ![Front of the Rev 1.0 panel with the LK1 rework pads and detachable fan plate](https://raw.githubusercontent.com/HoodPaul/amiga-ppc-carrier/932c4c45e43d03829af5f4dc96ec9ff29648b9b4/Amiga-PPC-v1.0/Reference/Front.png)
 
@@ -25,7 +25,7 @@ The [Amiga-PPC-v1.0](Amiga-PPC-v1.0/) folder contains the current design. The pr
 
 | Task | Files |
 | --- | --- |
-| Check the bracket and PrPMC | Print **page 2** of the [mechanical drawing](Amiga-PPC-v1.0/Amiga-PPC-W4-P1-Prototype-Plan.pdf#page=2) on landscape A4 at 100%. Measure both 50 mm scales. Check the [fixings](Amiga-PPC-v1.0/Reference/Hardware-pads.csv) against the actual hardware. |
+| Check the bracket and PrPMC | Print pages 1–4 of the [fit check](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-Fit-Check.pdf) on landscape A4 at 100%. Check both 50 mm bars on each sheet. Enter the measurements in the PDF or on paper. Page 5 compares the published silkscreen with two proposed alternatives. See [fixing coordinates](Amiga-PPC-v1.0/Reference/Hardware-pads.csv). |
 | Edit the design | Extract the project and open [Amiga-PPC.kicad_pro](Amiga-PPC-v1.0/KiCad/Amiga-PPC.kicad_pro) in KiCad 10. Keep the local footprints, symbols and models together. |
 | Review the circuit | [Schematic](Amiga-PPC-v1.0/Assembly/Schematic.pdf) · [Pin map](Amiga-PPC-v1.0/Reference/Amiga-PPC-PinMap.csv) · [Track lengths](Amiga-PPC-v1.0/Reference/Route-lengths.csv) · [Layer plots](Amiga-PPC-v1.0/Checks/Plot-review.pdf) |
 | Assemble a prototype | [BOM](Amiga-PPC-v1.0/Assembly/BOM.csv) · [Silkscreen](Amiga-PPC-v1.0/Reference/Silkscreen.pdf) · [Placement notes](Amiga-PPC-v1.0/Assembly/Assembly-notes.txt) · [Hardware](Amiga-PPC-v1.0/Assembly/Hardware-for-two.csv) |
