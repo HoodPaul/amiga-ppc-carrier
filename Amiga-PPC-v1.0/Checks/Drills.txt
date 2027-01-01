@@ -1,5 +1,5 @@
 Drill report for Amiga-PPC.kicad_pcb
-Created on 2027-01-01T20:45:10
+Created on 2027-01-01T23:48:53
 
 Copper Layer Stackup:
     =============================================================
@@ -13,7 +13,7 @@ Drill file 'Amiga-PPC-PTH.drl' contains
     plated through holes:
     =============================================================
     T1  0.250mm  0.0098"  (130 holes))
-    T2  0.300mm  0.0118"  (19 holes))
+    T2  0.300mm  0.0118"  (24 holes))
     T3  0.950mm  0.0374"  (4 holes))
     T4  1.000mm  0.0394"  (4 holes))
     T5  2.700mm  0.1063"  (6 holes))
@@ -21,7 +21,7 @@ Drill file 'Amiga-PPC-PTH.drl' contains
     T7  3.175mm  0.1250"  (2 holes))
     T8  3.400mm  0.1339"  (4 holes))
 
-    Total plated holes count 177
+    Total plated holes count 182
 
 
 Drill file 'Amiga-PPC-NPTH.drl' contains

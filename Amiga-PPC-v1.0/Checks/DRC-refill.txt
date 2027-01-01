@@ -1,6 +1,6 @@
 ** Drc report for Amiga-PPC.kicad_pcb **
-** Created on 2027-01-01T21:32:54 **
-** Report includes: Errors, Warnings **
+** Created on 2027-01-01T23:48:52 **
+** Report includes: Errors, Warnings, Exclusions **
 
 ** Found 0 DRC violations **
 

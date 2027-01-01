@@ -7,7 +7,7 @@ Carrier aperture to nearest track on B.Cu,1.3600,PCI_INTA_N
 Bottom straight on B.Cu,1.3600,PCI_INTA_N
 Right straight on B.Cu,1.3600,PCI_INTA_N
 Corner diagonal on B.Cu,1.3627,PCI_INTA_N
-Window to clock,2.7628,CLK
+Window to clock,2.6956,CLK_IN
 MH4 ring to VIO,2.0600,0.88 mm front run
 FM4 ring to VIO,6.9430,0.88 mm front run
 FM1 ring to corner,0.8002,Bare copper to milled opening

@@ -1,27 +1,86 @@
 # Amiga PPC Carrier · Rev 1.0
 
-**LK1 · 1 January 2027 · Untested prototype.** This package is for review and quotation only. Read the [hardware checklist](https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/REVIEW.md) and [safety notice](https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/DISCLAIMER.md) before use.
+A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** PowerPC module. The target system is an Amiga 4000D with a BFG9060, Elbox Mediator PCI 4000 MK-IV interface, 4000Di 3V busboard and Radeon 9250.
 
-## First checks
+> [!WARNING]
+> **Rev 1.0 is an unbuilt prototype. Use these files for review and quotations only.** The bracket, module fit, supply under load, cooling and PCI timing still need hardware checks. Please wait for those results before ordering boards or connecting hardware.
+>
+> **The PrPMC needs a 3.3 V PCI clock.** Neither the Mediator's 3V marking nor the slot key establishes the clock voltage. Verify the waveform before fitting the processor. See the [review checklist](REVIEW.md) and [safety notice](DISCLAIMER.md).
 
-1. Print pages 1–4 of the [1:1 fit check](Amiga-PPC-Rev1.0-Fit-Check.pdf) on landscape A4 at 100%. Check both 50 mm bars on each page. Compare the LSI 9300-16i bracket, module and fan plate with the templates and [hole coordinates](Reference/Hardware-pads.csv). Use page 3 for the module with its connectors facing up. Page 5 shows the selected Rev 1.0 warning position (option B).
-2. Open [the KiCad project](KiCad/Amiga-PPC.kicad_pro) in KiCad 10 with its standard libraries. Keep the project libraries and models together. The rectangular component frames are board graphics. Move them with the parts if editing.
-3. Review [the clock link](Amiga-PPC-Rev1.0-LK1.pdf), [the schematic](Assembly/Schematic.pdf), [the connector map](Reference/Amiga-PPC-PinMap.csv) and [the route lengths](Reference/Route-lengths.csv). Check the clock voltage, waveform and timing on the intended hardware before fitting the module.
+[Clock options](Amiga-PPC-Rev1.0-Clock-Options.pdf) · [1:1 fit check](Amiga-PPC-Rev1.0-Fit-Check.pdf) · [Schematic](Assembly/Schematic.pdf) · [Review checklist](REVIEW.md)
 
-## LK1
+![Front of the Rev 1.0 carrier with the passive link fitted beside the fan window and the fan plate attached](Reference/Front.png)
 
-Leave LK1 intact and unpopulated. The existing vertical 0.18 mm front track connects B16 to J11 pin 13 and forms the bridge. The [local footprint](KiCad/Artwork.pretty/CLK_Link_0603_Cut.kicad_mod) adds two lands on the same CLK net, a mask opening and two white cut marks. Keep the track through both pads if editing. The footprint alone does not provide continuity.
+## One board, two clock options
 
-The link centre is 56.655 mm from the left and 87.350 mm down from the top of the carrier. It lies just under the nominal module edge. Cutting the link interrupts the PCI clock. LK1 provides no voltage conversion.
+This **dual-mode Rev 1.0** has a 45° footprint for U2 beside the fan opening. Look for **FIT ONE ONLY** next to the LK1 and R8 legend. Earlier Rev 1.0 files used a different link. Keep the PCB, Gerbers, parts and assembly files from this version together.
 
-**Restoring LK1.** To restore the clock after a cut, disconnect power and remove the carrier and PrPMC. Solder one 0 Ω 0603 (1608 metric) resistor across the two LK1 pads. Check continuity from PCI B16 to J11 pin 13 and check for shorts to adjacent contacts before reconnecting power.
+| Build | Fit | Leave empty | Clock path |
+| --- | --- | --- | --- |
+| [Passive](Reference/LK1-passive.png), default assembly | LK1, 0 Ω 0603 | U2, R8 and C31 to C35 | PCI B16 through LK1 to J11 pin 13. The slot voltage passes straight through. |
+| [Buffered](Reference/LK1-buffered.png), for bench evaluation | U2 Renesas 2305-1DCG, C31 100 nF X7R 0603 and R8 0 Ω 0603 | LK1 and C32 to C35 | PCI B16 feeds U2 pin 1. CLK4 on pin 7 drives J11 pin 13 through R8. |
 
-## Assembly and fabrication
+**Fit exactly one of LK1 and R8.** Both have separate pads. There is no copper link to cut. Leaving both resistors out disconnects the module clock. Disconnect all power and remove the carrier and PrPMC before changing modes. Use the [assembly notes](Assembly/Assembly-notes.txt).
 
-- [Silkscreen](Reference/Silkscreen.pdf) shows the front on page 1 and rear on page 2. Check the [46 positions](Assembly/KiCad-positions.csv) against the [BOM](Assembly/BOM.csv), [pad map](Assembly/Pad-map.csv) and [assembly notes](Assembly/Assembly-notes.txt). LK1 has no fitted part or paste. Reset and all six [test point connections](Checks/Test-points.csv) are unchanged. The rear now shows just TP5 (local 3.3 V at J12) and TP6 (ground) beside those two pads.
-- For a quote, supply the [Gerber ZIP](Amiga-PPC-v1.0-Gerbers.zip), [fabricator notes](Fabricator-notes.txt) and [drawing on page 1](Amiga-PPC-W4-P1-Prototype-Plan.pdf#page=1). The eleven files in [Fabrication](Fabrication/) match the ZIP. Stencil layers are separate in [Assembly/Paste](Assembly/Paste/).
-- [Comparison](Checks/LK1-comparison.txt) records the differences. Inspect the [layer plots](Checks/Plot-review.pdf), [profile DXF](Checks/Panel-outline.dxf) and [drill report](Checks/Drills.txt) together. The DXF contains profile centrelines only. Use both drill files for the holes.
-- The physical board, KiCad title blocks and Gerber project headers all use **Rev 1.0**. W4, P1 and S1 identify earlier routing, panel and silkscreen work. LK1 identifies the clock link.
-- Run `sha256sum -c SHA256SUMS.txt` from this folder to verify the package. Check [DRC](Checks/DRC.txt), [refilled DRC](Checks/DRC-refill.txt) and [ERC](Checks/ERC.txt) for ignored rules. These reports cannot establish electrical operation or mechanical fit.
+**C35 stays empty in both builds.** It connects CLKOUT on U2 pin 8 to ground through a future capacitor. The PLL takes feedback at this pin. Choose a value only if measurements show that the phase needs adjusting. The unpopulated footprint allows that work on the same board.
 
-Paul of UK Computing Limited and Jon of JMC Electronics developed this carrier with AI assistance through Codex. Please retain the UK Computing and JMC artwork and credits. See the [attribution and reproduction terms](https://github.com/HoodPaul/amiga-ppc-carrier/blob/main/NOTICE.md).
+The [clock routes](Reference/Clock-lengths.csv) stay on the front layer with no vias. The passive route measures **119.196 mm**. The buffered route has **65.983 mm** from B16 to REF and **46.290 mm** from CLK4 through R8 to J11. These lengths describe PCB geometry. Neither option has verified timing. See [electrical checks](REVIEW.md#electrical-checks) for the PCI limits and test conditions.
+
+## Project files
+
+| Task | Files |
+| --- | --- |
+| Check the bracket and PrPMC | Print the [four-page fit check](Amiga-PPC-Rev1.0-Fit-Check.pdf) on landscape A4 at 100%. Verify both 50 mm scales on each page. Use the [fixing coordinates](Reference/Hardware-pads.csv) alongside it. |
+| Edit the design | Extract the project and open [Amiga-PPC.kicad_pro](KiCad/Amiga-PPC.kicad_pro) in KiCad 10. Keep the local symbols, footprints and models together. Sheet 4 covers the clock. Crosses mark parts omitted from the passive build. |
+| Review the circuit | [Schematic](Assembly/Schematic.pdf) · [Pin map](Reference/Amiga-PPC-PinMap.csv) · [Signal pairs](Reference/SignalPairs.csv) · [Track lengths](Reference/Route-lengths.csv) · [Layer plots](Checks/Plot-review.pdf) |
+| Check the parts | [Passive BOM](Assembly/BOM.csv) · [Clock option differences](Assembly/PLL-option-BOM.csv) · [Silkscreen](Reference/Silkscreen.pdf) · [Hardware for two](Assembly/Hardware-for-two.csv) |
+| Check the passive assembly | [Passive stencil](Assembly/Paste/) · [44 surface-mount placements](Assembly/SMT-placement.csv) · [Three through-hole headers](Assembly/Through-hole-headers.csv) |
+| Check the buffered assembly | [Buffered stencil](Assembly/Buffered/Paste/) · [46 surface-mount placements](Assembly/Buffered/SMT-placement-PLL.csv) · [The same three headers](Assembly/Through-hole-headers.csv) |
+| Obtain a bare-board quotation | Send the [Gerbers and drills](Amiga-PPC-Rev1.0-PLL-option-Gerbers.zip) with the [fabricator notes](Fabricator-notes.txt). The same bare board serves both options. The ZIP excludes paste and placement files. |
+| Verify the files | [Clock checks](Checks/Clock-review.txt) · [ERC](Checks/ERC.txt) · [DRC after zone refill](Checks/DRC-refill.txt) · [Buffered assembly DRC](Checks/DRC-buffered-model.txt) · [SHA-256 checksums](SHA256SUMS.txt) |
+
+The [Mouser](Assembly/Mouser-two-carriers.csv) and [DigiKey](Assembly/DigiKey-two-carriers.csv) lists are alternatives for two passive carriers. If you already have the earlier 46 parts per board, add one **Yageo RC0603JR-070RL** per carrier. The buffered build moves that resistor to R8 and adds U2 and C31. Keep the two stencil and placement sets separate. Raw KiCad paste plots can include unpopulated sites.
+
+## Power and cooling
+
+Use the same switched PSU as the host. The Berg connector J2 supplies 12 V through F1 to the Murata U1 converter. Its local 3.3 V output feeds J12 and the optional U2. The PCI slot supplies the signalling voltage (VIO). The fixed slot 3.3 V rail stays separate from the local supply. Ground is common.
+
+| Probe pads | Location | What to measure |
+| --- | --- | --- |
+| TP1, TP2 | Front, near F1 | Fused 12 V and auxiliary 5 V respectively |
+| TP3, TP4 | Front, near U1 | Local 3.3 V and ground |
+| TP5, TP6 | Rear, near J12 | Module 3.3 V and ground |
+
+Fit both right-angle, two-pin JST XH headers (2.50 mm pitch). Use only the header matching the fan voltage. Pin 1 is ground and pin 2 is positive. Verify the lead polarity.
+
+| Header | Feed | Fan option |
+| --- | --- | --- |
+| J5 | J2 pin 1, 5 V through F2 | Sunon MF40060V2-1000U-A99 with 0.8 mm spacers |
+| J6 | J2 pin 4, 12 V through F1 and F3 | Noctua NF-A4x10 FLX for the top slot, subject to [clearance checks](REVIEW.md#fan-options) |
+
+The 214 × 100 mm panel includes a 52 × 76.75 mm detachable plate. Viewed from the front, turn the detached plate 90° anticlockwise and fit it behind the carrier with the opening towards the bracket. The fan centre is X65, Y52.5 mm from the top left of the carrier.
+
+![Rear of the carrier before separating the fan plate](Reference/Rear.png)
+
+## Earlier studies
+
+The [earlier Rev 1.0](https://github.com/HoodPaul/amiga-ppc-carrier/tree/39f89f51e273b512aafb8abd5adfd725a869a88e) predates the dual-mode clock. The [pre-LK1 snapshot](https://github.com/HoodPaul/amiga-ppc-carrier/tree/9b9804771e92d74042eca8a6a73c97bfe7717a22) retains the original layouts, LSI bracket studies and electrical review. Use those files for background only.
+
+## Reproduction
+
+**Hobbyist project. Build and use at your own risk.** We developed the design with AI assistance under human guidance. Check the files independently before manufacturing or assembly.
+
+You may make this board or have it made for **personal and non-commercial use only**. We charge no licence fee. Please [contact us](https://ukcomputing.co.uk/contact-us/) for permission before selling boards or kits or making any other commercial use of the design. See the [reproduction terms](NOTICE.md#permission-to-reproduce).
+
+## Attribution
+
+**Paul of UK Computing Limited** and **Jon of JMC Electronics** collaborated on this project with **AI assistance through Codex**. The collaborators ask that the UK Computing and JMC artwork remains in its existing positions on shared versions and manufactured boards derived from this design, with the project and template credits retained. See [attribution and supplied artwork](NOTICE.md).
+
+## Related projects
+
+- [A4000D build diary](https://hoodpaul.github.io/amiga-builds/builds/a4000d.html) follows the Mediator build this carrier is intended for.
+- [Amiga 4000D IDE expansion](https://github.com/HoodPaul/amiga-4000d-ide-expansion) adds two IDE headers and retains the floppy connection in the same desktop build.
+- [Amiga 72-pin FPM SIMM (1M×16)](https://github.com/HoodPaul/amiga-72pin-fpm-simm-1mx16) covers 4 MB and 8 MB SIMMs for the A4000 motherboard.
+- [Amiga case fittings](https://github.com/HoodPaul/amiga-3d-prints) includes drive trays, port brackets and mounting parts for the A4000D.
+
+[Browse all our public Amiga projects on GitHub](https://github.com/search?q=user%3AHoodPaul+topic%3Aamiga+fork%3Atrue+is%3Apublic&type=repositories)

@@ -45,3 +45,11 @@ C21,Rear,C21,47n,47 nF  50 V  X7R,TDK,CGA3E2X7R1H473K080AA
 C22,Rear,C22,47n,47 nF  50 V  X7R,TDK,CGA3E2X7R1H473K080AA
 C23,Rear,C23,47n,47 nF  50 V  X7R,TDK,CGA3E2X7R1H473K080AA
 C24,Rear,C24,47n,47 nF  50 V  X7R,TDK,CGA3E2X7R1H473K080AA
+LK1,Front,LK1,0R  /  DIRECT,0 ohm 0603,Yageo,RC0603JR-070RL
+U2,Front,U2,Pin 1 triangle,"3.3 V PLL buffer, SOIC-8",Renesas,2305-1DCG
+C31,Front,C31,,100 nF X7R 0603,,
+R8,Front,R8,0R  /  U2 PLL,0 ohm 0603,Yageo,RC0603JR-070RL
+C32,Front,C32,,"C0G 0603, capacitance unassigned",,
+C33,Front,C33,,"C0G 0603, capacitance unassigned",,
+C34,Front,C34,,"C0G 0603, capacitance unassigned",,
+C35,Front,C35,,"C0G 0603, capacitance unassigned",,

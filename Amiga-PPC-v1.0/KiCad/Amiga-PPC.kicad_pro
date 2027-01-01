@@ -68,6 +68,10 @@
     [
       "86771e21-6f4c-5bda-92d6-e0c9f2ec6670",
       "PCI edge bypass"
+    ],
+    [
+      "09f0e440-c97c-5077-bf9a-b05791a0dc87",
+      "Clock"
     ]
   ],
   "text_variables": {}

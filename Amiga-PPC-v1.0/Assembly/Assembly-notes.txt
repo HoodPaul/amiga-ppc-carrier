@@ -1,17 +1,31 @@
-Amiga PPC Carrier v1.0 assembly | one carrier per panel
+Amiga PPC Carrier | Rev 1.0 | One carrier per panel
+Prototype for review and quotation. Electrical operation and fit require bench checks.
 
-BOM-upload.csv has 14 lines covering all 46 parts per carrier. Use BOM.csv for manufacturer, order numbers, supplier links and counts. No unapproved substitutions. The two supplier CSVs describe the same two carriers and are alternatives. Price and stock are unverified. Hardware-for-two.csv is separate.
+PASSIVE BUILD | STANDARD ASSEMBLY
 
-SMT-placement.csv contains 43 placements. Top has 30 including both J11 and J12. Bottom has 13. KiCad-positions.csv is the master for all 46 references including the through-hole headers. Use one list for each purpose, never combine the two as separate jobs. Through-hole-headers.csv locates pin 1 on J2, J5 and J6. Fit those three from the front with mating openings towards +X.
+Fit one 0 ohm 0603 resistor at LK1 on the top at X132.120, Y-95.198. Leave U2, R8 and C31 to C35 empty. The clock path from J1 B16 to J11 pin 13 provides no voltage conversion. The module requires a verified 3.3 V clock. Without either clock path fitted, the module has no clock.
 
-All position coordinates in mm, same absolute origin as Gerbers. Upper left is X40, Y-45. Y increases up. No bottom X mirroring applied. Rotations follow KiCad. Confirm centroid, rotations, tooling, fiducials, bottom convention and placement preview before production. J11 and J12 are SMT, despite their NPTH locating pegs. Confirm pick-up or manual placement for Molex 71439-0164 before reflow. Confirm actual peg fit and resulting mated height. Check U1 pin 1 and D1 cathode against the pad map. The unpopulated plate has no components.
+BOM-upload.csv lists 15 lines covering 47 parts per carrier. BOM.csv includes part numbers and quantities for one and two carriers. Mouser-two-carriers.csv and DigiKey-two-carriers.csv are alternative orders for the same two carriers. Use one supplier list only. Stock and prices are unverified. Agree substitutions before ordering. Hardware-for-two.csv lists the separate mechanical items, fan and module.
 
-Stencil artwork is in Paste. No paste on PCI contacts or through-hole headers. Check stencil and reflow profile with the assembler, especially U1. Inspect the converter's pads, the two socket rows, polarity and all power inputs before applying power. Supply the carrier unpowered. No PrPMC module to be fitted by the PCB assembler.
+SMT-placement.csv contains 44 surface-mount placements, 31 on top and 13 on the bottom. Through-hole-headers.csv gives pin 1 and polarity for J2, J5 and J6. Fit all three from the top with their mating openings towards +X. KiCad-positions.csv includes both lists in one file. Avoid duplicating placements by importing it alongside the other lists.
 
-Silkscreen.csv matches the 46 fitted parts to the white markings on their assembly side. J1 is the PCB edge. TP1 to TP6 are test pads. The three close pairs C13/C14, C15/C16 and C17/C18 each share an outline. Fit one part at each reference. The 25 positions C6 to C30 all use the same 47 nF capacitor. Consult the BOM for the full ordering codes and ratings.
+Coordinates are absolute millimetres using the Gerber origin. The carrier upper left is X40, Y-45. Y increases upwards. Bottom X coordinates are not mirrored. Check KiCad rotations, centres, feeder orientations and the bottom-side convention against the placement preview. Pad-map.csv covers numbered pads of the fitted parts. Clock-pad-map.csv covers LK1 and the optional sites. Neither pad map is a placement file.
 
-LK1 sits on the front face above B16. It is a normally closed copper link. Leave intact. No fitted part and no paste. It is excluded from all 46 placements.
+Use the supplied passive stencil files in Paste for the passive assembly. Both LK1 pads receive paste. U2, R8, C31 to C35, the PCI fingers and the through-hole headers must receive no paste. When regenerating artwork, suppress the optional apertures explicitly. A raw KiCad paste plot can include pads on parts marked DNP (do not populate).
 
-To restore the clock after a cut, disconnect power and remove the carrier and PrPMC. Solder one 0 Ω 0603 (1608 metric) resistor across the two LK1 pads. Check continuity from PCI B16 to J11 pin 13 and check for shorts to adjacent contacts before reconnecting power. This repair part is outside the assembly BOM. A zero-ohm link does not change the clock voltage.
+J11 and J12 are surface-mount sockets with locating pegs. Verify peg fit, pick-up and stack height. Confirm U1 pin 1, the D1 cathode at pad 1 and the converter reflow profile. Fit all 25 bypass capacitors C6 to C30 using the 47 nF parts in BOM.csv. The PCB value states 16 V and the specified ordering code is rated 50 V. J1 is the card edge. TP1 to TP6 are probe pads. Leave the detachable fan plate bare.
 
-TP1 is fused +12 V and TP2 is auxiliary +5 V. Use TP3 and TP4 for local +3.3 V and ground at the converter, and TP5 and TP6 for the same pair on the rear near J12. See Checks/Test-points.csv for the pad coordinates.
+CLOCK OPTION | BUFFERED BUILD
+
+PLL-option-BOM.csv compares both builds. Fit one 0 ohm 0603 resistor per carrier at LK1 or R8. Never fit both. For buffered assembly use Buffered/Paste and Buffered/SMT-placement-PLL.csv together. These omit LK1 and add R8, U2 and C31. Do not combine either file set with the passive stencil or placements. C32 to C35 are empty on both builds.
+
+1. Disconnect all power. Remove the carrier and processor module. Leave LK1 empty or desolder its resistor if converting a passive board. Inspect the gap under magnification and verify isolation across the pads with a meter before fitting any clock parts.
+2. For hand assembly, place the 0 ohm 0603 resistor at R8 on the top at X140.241, Y-91.341. Fit Renesas U2 (2305-1DCG, SOIC-8) and C31 (100 nF X7R 0603). Align the U2 pin 1 mark with the silkscreen triangle. Pin 1 is REF on the top at X131.293, Y-98.493. The KiCad rotation is 45 degrees. U2 uses local PMC_3V3. CLK4 at U2 pin 7 drives J11 pin 13 through R8.
+3. CLKOUT at U2 pin 8 supplies the internal PLL feedback. C35 is an unpopulated feedback tuning position. Do not assume a capacitance or a guaranteed timing advance. C32 to C34 are unpopulated load positions on the three spare outputs. Any later tuning requires bench measurements of clock timing and effective loading, including the module input, tracks, pads and probes. Verify skew and jitter under representative load.
+4. Check power sequencing, including any clock present before local 3.3 V. Verify PLL lock before reset release on cold start and after any stopped clock. Validate B16 and J11 pin 13 levels, overshoot, duty cycle and timing with a representative load before fitting the module.
+
+To restore the passive build, isolate power and remove the carrier and module. Remove R8 first, then U2 and C31 to C35 if fitted. Only then fit the 0 ohm 0603 resistor at LK1. Check continuity from B16 to J11 pin 13 and isolation from adjacent contacts.
+
+INSPECTION AND HANDOVER
+
+Inspect the converter, both socket rows, header polarity, clock selection and supply rails. Supply the carrier unpowered without the PrPMC module. Use the same switched supply as the host and verify the auxiliary lead before testing. TP1 is fused 12 V. TP2 is auxiliary 5 V. TP3 and TP4 are local 3.3 V and ground at the converter. TP5 and TP6 check the same pair near J12.

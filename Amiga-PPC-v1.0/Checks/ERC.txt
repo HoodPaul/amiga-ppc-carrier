@@ -1,11 +1,13 @@
-ERC report (2027-01-01T21:32:57, Encoding UTF8)
-Report includes: Errors, Warnings
+ERC report (2027-01-01T23:48:41, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
 
 ***** Sheet /Power and cooling/
 
 ***** Sheet /PCI edge bypass/
+
+***** Sheet /Clock/
 
  ** ERC messages: 0  Errors 0  Warnings 0
 

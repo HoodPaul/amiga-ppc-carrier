@@ -1,5 +1,5 @@
 ﻿Net,J1 edge,Module,Connection
-CLK,B16,P11-13,"Direct copper from B16 to P11-13 via LK1. Leave intact. Requires a verified 3.3 V clock."
+CLK,B16,P11-13,"Direct clock requires 0 ohm LK1 and verified 3.3 V. For the PLL omit LK1 and fit U2, C31 and R8. See clock sheet."
 PCI_ACK64_N,B60,P12-61,32-bit slot. Verify host deassertion at reset. No P13.
 PCI_AD00,A58,P11-61,Point to point
 PCI_AD01,B58,P11-60,Point to point
