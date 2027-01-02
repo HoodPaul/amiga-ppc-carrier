@@ -58,5 +58,6 @@ C32,C0G TBD,DNP in both builds,Capacitor_SMD:C_0603_1608Metric,Unpopulated tunin
 C33,C0G TBD,DNP in both builds,Capacitor_SMD:C_0603_1608Metric,Unpopulated tuning position on CLK1. Value to be determined by measurement.
 C34,C0G TBD,DNP in both builds,Capacitor_SMD:C_0603_1608Metric,Unpopulated tuning position on CLK3. Value to be determined by measurement.
 C35,15p,Buffered default only,Capacitor_SMD:C_0603_1608Metric,"15 pF C0G 0603 at pin 8, provisional feedback load. Confirm timing on hardware."
+C36,100u / 6.3V,DNP in both builds,Artwork:CP_3528_B_Optional,Leave empty. Polarised polymer B case. Pad 1 (+) is local 3.3 V. Pad 2 is ground. No paste.
 R8,0R,Buffered default only,Resistor_SMD:R_0603_1608Metric,0 ohm 0603 link from CLK4 at U2 pin 7 to J11.13. Omit LK1.
 U2,2305-1DCG,Buffered default only,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Renesas 2305-1DCG. Verify pin 1 orientation and PLL lock before reset release.

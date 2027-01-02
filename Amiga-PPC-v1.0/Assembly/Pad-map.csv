@@ -63,6 +63,8 @@ C31,1,/PMC_3V3,138.074026,-95.304,top,Yes
 C31,2,/GND,139.170042,-94.207984,top,Yes
 C35,1,/Clock/LOAD_FB,136.277975,-93.507948,top,Yes
 C35,2,/GND,137.373991,-92.411932,top,Yes
+C36,1,/PMC_3V3,171,-49.95,top,No
+C36,2,/GND,174.255,-49.95,top,No
 D1,1,/GND,196.4375,-50.1,top,Yes
 D1,2,/Power and cooling/LED_A,194.5625,-50.1,top,Yes
 F1,1,/Power and cooling/AUX_12,135.6,-56.25,top,Yes

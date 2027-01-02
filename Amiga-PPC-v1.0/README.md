@@ -17,14 +17,14 @@ A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** 
 
 | Build | Fit | Leave empty | Clock path |
 | --- | --- | --- | --- |
-| [**Buffered**](Reference/LK1-buffered.png) (default) | U2 Renesas 2305-1DCG, R8 0 Ω, C31 100 nF X7R, C35 15 pF C0G | LK1 and C32–C34 | PCI B16 feeds U2 pin 1. CLK4 on pin 7 drives J11 pin 13 through R8. |
-| [Unbuffered](Reference/LK1-passive.png) (passive alternative) | LK1 0 Ω | U2, R8 and C31–C35 | PCI B16 feeds J11 pin 13 directly through LK1. |
+| [**Buffered**](Reference/LK1-buffered.png) (default) | U2 Renesas 2305-1DCG, R8 0 Ω, C31 100 nF X7R, C35 15 pF C0G | LK1, C32–C34 and C36 | PCI B16 feeds U2 pin 1. CLK4 on pin 7 drives J11 pin 13 through R8. |
+| [Unbuffered](Reference/LK1-passive.png) (passive alternative) | LK1 0 Ω | U2, R8, C31–C35 and C36 | PCI B16 feeds J11 pin 13 directly through LK1. |
 
 **FIT ONE ONLY** refers to the two clock paths. Use one 0603 zero-ohm resistor at R8 or LK1. The [assembly notes](Assembly/Assembly-notes.txt) also cover a manual solder bridge at the selected position. Never close both links. With both open there is no module clock. Disconnect power and remove the carrier and module before changing options.
 
 **C35 is a provisional 15 pF C0G capacitor** at the CLKOUT feedback pin (U2 pin 8) on the buffered assembly. Validate the phase under load before considering a different value. Leave C32, C33 and C34 empty in both assemblies.
 
-**Match the front stencil to the board.** Several layouts carry the Rev 1.0 marking. In this download C1 and C2 sit vertically, with both centres 8.05 mm below the top edge. The [12 V feed from C2 to U1](Reference/Top-Routing.pdf) is a single 45° trace. Earlier front stencils and placement files will misalign the capacitors. Use the files in this download for your chosen clock option.
+**Match the front stencil to the board.** Several layouts carry the Rev 1.0 marking. In this download C1 and C2 sit vertically, with both centres 8.05 mm below the top edge. The [12 V feed from C2 to U1](Reference/Top-Routing.pdf) is a single 45° trace. Front stencils and placement files from layouts with different C1 and C2 positions will misalign the capacitors. Use the files in this download for your chosen clock option.
 
 The [clock routes](Reference/Clock-lengths.csv) stay on the front layer with no vias. The buffered input measures **65.983 mm** to REF and the output **46.290 mm** from CLK4 to J11. The direct route measures **119.196 mm**. Neither path has been timed on the hardware. See [electrical checks](REVIEW.md#electrical-checks) for test conditions.
 
@@ -50,6 +50,8 @@ The [Mouser](Assembly/Mouser-two-carriers.csv) and [DigiKey](Assembly/DigiKey-tw
 **Connect the four-pin floppy power lead to J2 before switching on.** Without it, the PCI bus can drive an unpowered module or clock buffer. Disconnect mains power before changing the lead. See the [power checks](REVIEW.md#bus-power-and-parts).
 
 Use the same switched PSU as the host. The Berg connector J2 supplies 12 V through F1 to the Murata U1 converter. Its local 3.3 V output feeds J12 and the optional U2. The PCI slot supplies the signalling voltage (VIO). The fixed slot 3.3 V rail stays separate from the local supply. Ground is common.
+
+**Fit C3 and leave C36 empty on both builds.** The [front pads](Reference/C36.png) marked `C36` and `100u OPT` to the right of C3 allow extra filtering on the local 3.3 V supply if [bench tests](REVIEW.md#bench-checks-after-fabrication) show a need. Both builds omit C36 from the stencils, placement files and supplier lists.
 
 | Probe pads | Location | What to measure |
 | --- | --- | --- |

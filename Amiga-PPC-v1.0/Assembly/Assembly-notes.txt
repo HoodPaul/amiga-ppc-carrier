@@ -17,6 +17,12 @@ FIT ONE CLOCK PATH ONLY
 
 Both variants use the same bare PCB. During assembly, keep each board with its own parts, placements and stencil. Identify the variant on the packaging before handover. Never fit both R8 and LK1. Fitting both can connect two active drivers together. Omitting both leaves the PrPMC without a clock.
 
+C36 OPTIONAL OUTPUT CAPACITOR
+
+Fit C3 and leave C36 empty on both builds. Look for 100u OPT on the front to the right of C3. The BOMs, supplier lists, placements and stencils omit it.
+
+Only consider hand-fitting C36 if bench tests show the local 3.3 V output needs extra filtering. Use a low-profile, polarised 6.3 V polymer capacitor in an EIA 3528 B case. Try 47 µF before 100 µF. Disconnect all power, remove the carrier and separate the PrPMC before soldering. Connect the positive terminal to pad 1 (+, PMC_3V3) and the negative terminal to pad 2 (GND). Keep C3 fitted. Inspect for shorts, then repeat the supply, start-up and load checks in REVIEW.md before fitting the module.
+
 BUFFERED ASSEMBLY
 
 U2   Renesas 2305-1DCG, SOIC-8, oriented 45 degrees. Match the pin 1 dot to the triangle. Pin 1 (REF) is at X131.293, Y-98.493 on the front. Do not substitute another manufacturer's 2305 without an electrical review.
@@ -43,13 +49,13 @@ Mouser-two-carriers.csv and DigiKey-two-carriers.csv are alternative shopping li
 C31 in the main BOM and Mouser list is Samsung CL10B104JB8NNND. The DigiKey list uses the cut-tape alternative Walsin 0603B104J500CT (1292-1391-1-ND) because the Samsung ordering code there is reel-only. Both are 100 nF, 50 V, 5%, X7R, 0603. Use one part only. Agree any substitution with the assembler.
 https://www.digikey.co.uk/en/products/detail/walsin-technology-corporation/0603B104J500CT/9354888
 
-KiCad-positions.csv combines SMT and header positions for buffered assembly only. Do not import it together with the split files. Pad-map.csv covers numbered pads of the buffered assembly. Clock-pad-map.csv covers both stencil options. Neither pad map is a placement list. Locations are absolute millimetres from the Gerber origin, with the carrier upper left at X40, Y-45. Positive Y points upwards. Bottom X positions are not mirrored. Check rotations, pick-up centres and underside convention against the assembler preview.
+KiCad-positions.csv combines SMT and header positions for buffered assembly only. Do not import it together with the split files. Pad-map.csv covers numbered pads of the buffered assembly and the two unpasted C36 pads. Clock-pad-map.csv covers both stencil options. Neither pad map is a placement list. Locations are absolute millimetres from the Gerber origin, with the carrier upper left at X40, Y-45. Positive Y points upwards. Bottom X positions are not mirrored. Check rotations, pick-up centres and underside convention against the assembler preview.
 
-Paste must be absent from the unused clock parts, PCI fingers, test points and through-hole headers. Suppress the unfitted parts explicitly if regenerating stencils. A raw KiCad plot can include apertures for parts marked DNP (do not populate).
+Paste must be absent from C36, the unused clock parts, PCI fingers, test points and through-hole headers. Suppress the unfitted parts explicitly if regenerating stencils. A raw KiCad plot can include apertures for parts marked DNP (do not populate).
 
 BOARD HANDLING AND ALIGNMENT
 
-Use the new front stencil and placement file for the chosen build. Older Rev 1.0 front stencils will misalign C1 and C2. Check for two vertical 1210 parts with their ground pads at the top and fused 12 V pads at the bottom. Both centres are 8.05 mm below the top edge. The nearest pads are 5.90 mm inboard. Both builds use the same TDK 22 uF capacitors with 1.10 x 2.40 mm lands and a 2.10 mm gap.
+Use the new front stencil and placement file for the chosen build. Some older Rev 1.0 front stencils will misalign C1 and C2. Check for two vertical 1210 parts with their ground pads at the top and fused 12 V pads at the bottom. Both centres are 8.05 mm below the top edge. The nearest pads are 5.90 mm inboard. Both builds use the same TDK 22 uF capacitors with 1.10 x 2.40 mm lands and a 2.10 mm gap.
 
 In the placement files, C1 is at X 141.500 mm and C2 at X 145.299 mm, both at Y -53.050 mm and 90 degrees. U1 and C3 remain 7.95 mm and 4.00 mm from the top edge respectively (placement Y -52.950 and -49.000 mm). See Reference/Top-Routing.pdf for the change from the horizontal layout.
 

@@ -53,3 +53,4 @@ LK1,Front,LK1,,0 ohm 0603 clock link,Yageo,RC0603JR-070RL
 C32,Front,C32,,C0G 0603 (unassigned),,
 C33,Front,C33,,C0G 0603 (unassigned),,
 C34,Front,C34,,C0G 0603 (unassigned),,
+C36,Front,C36,100u OPT (+ pad 1),100 µF 6.3 V polymer 3528 B (DNP both builds),,
