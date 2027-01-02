@@ -43,6 +43,8 @@ The [Mouser](Amiga-PPC-v1.0/Assembly/Mouser-two-carriers.csv) and [DigiKey](Amig
 
 ## Power and cooling
 
+**Connect the four-pin floppy power lead to J2 before switching on.** Without it, the PCI bus can drive an unpowered module or clock buffer. Disconnect mains power before changing the lead. See the [power checks](REVIEW.md#bus-power-and-parts).
+
 Use the same switched PSU as the host. The Berg connector J2 supplies 12 V through F1 to the Murata U1 converter. Its local 3.3 V output feeds J12 and the optional U2. The PCI slot supplies the signalling voltage (VIO). The fixed slot 3.3 V rail stays separate from the local supply. Ground is common.
 
 | Probe pads | Location | What to measure |
