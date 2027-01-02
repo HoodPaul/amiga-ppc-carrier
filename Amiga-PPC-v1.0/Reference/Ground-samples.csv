@@ -1,5 +1,5 @@
 ﻿Net,Signal,Ground,Step limit mm,Samples,Outside ground,Outside fill region (board editor coordinates)
-/CLK_IN,F.Cu,In1.Cu,0.025,2901,76,At PCI edge Y136.125 to Y138.000 mm
+/CLK_IN,F.Cu,In1.Cu,0.025,2927,76,At PCI edge Y136.125 to Y138.000 mm
 /CLK_PMC,F.Cu,In1.Cu,0.025,2013,0,None
 /Clock/CLK_PLL,F.Cu,In1.Cu,0.025,224,0,None
 /PCI_INTB_N,F.Cu,In1.Cu,0.025,5303,76,At PCI edge Y136.125 to Y138.000 mm

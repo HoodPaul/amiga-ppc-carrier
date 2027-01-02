@@ -7,9 +7,11 @@ B16 and J11.13 are the only original pin assignments changed from the published 
 
 The PCI routes and mechanical outline match the previous dual-mode layout. C1 and C2 are vertical, 8.05 mm inboard. The 1.32 mm wide fused 12 V trace runs at 45 degrees from C2 to U1. U1 and C3 retain their positions. The ground pads of J2, J5 and J6 now have thermal reliefs on both inner planes. The recommended population is buffered.
 
+The B16 trace continues vertically to the 45-degree turn into LK1 pad 1. U2 pin 1 branches diagonally at X129.295 mm, Y100.490923 mm in KiCad. Both through lengths match the preceding layout. The unused input branch is 0.622 mm longer in each build.
+
 Bare PCB   J1 B16 and J11.13 are isolated.
-Passive    Fit LK1 only in the clock group. Direct B16 to J11.13 measures 119.196 mm. The unfitted U2.1 branch is 2.203 mm.
-Buffered   Leave LK1 open. Fit U2, R8, C31 and C35. REF at pin 1 is 65.983 mm from B16. CLK4 at pin 7 drives J11.13 through R8 over 46.290 mm. The open branches to the LK1 pads are 5.016 and 9.719 mm. CLKOUT on pin 8 has a dedicated C35 position to ground. Fit a provisional 15 pF C0G capacitor here for buffered operation. Leave C32 to C34 empty on both builds. Never fit both links.
+Passive    Fit LK1 only in the clock group. Direct B16 to J11.13 measures 119.196 mm. The unfitted U2.1 branch is 2.825 mm.
+Buffered   Leave LK1 open. Fit U2, R8, C31 and C35. REF at pin 1 is 65.983 mm from B16. CLK4 at pin 7 drives J11.13 through R8 over 46.290 mm. The open branches to the LK1 pads are 5.638 and 9.719 mm. CLKOUT on pin 8 has a dedicated C35 position to ground. Fit a provisional 15 pF C0G capacitor here for buffered operation. Leave C32 to C34 empty on both builds. Never fit both links.
 
 Lengths use front copper centrelines from the upper edge of the B16 contact to the relevant pad centres, including 1.65 mm between the fitted resistor pad centres. They exclude the chip, connector, mezzanine tracks and open branches. The closest window-to-clock clearance is 2.696 mm. In1.Cu ground samples at intervals up to 0.025 mm on the changed front routes found gaps only within the existing PCI edge setback. This check does not model impedance, return current or timing.
 

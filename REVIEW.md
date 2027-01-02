@@ -24,12 +24,12 @@ The [PrPMC800 manual, PDF page 45](https://www.artisantg.com/info/Emerson_Motoro
 
 ### Timing and feedback
 
-The [clock measurements](Amiga-PPC-v1.0/Reference/Clock-lengths.csv) start at the top of the PCI contact where applicable. Each route is on F.Cu with zero vias. Lengths include the fitted resistor's pad spacing and exclude the open branches, device delay, connectors and module tracks.
+The [clock measurements](Amiga-PPC-v1.0/Reference/Clock-lengths.csv) start at the top of the PCI contact where applicable. See the [clock input detail](Amiga-PPC-v1.0/Reference/Clock-input.png) for the split at U2 and LK1. Each route is on F.Cu with zero vias. Lengths include the fitted resistor's pad spacing and exclude the open branches, device delay, connectors and module tracks.
 
 | Path | Length | Open branch to include in signal checks |
 | --- | ---: | --- |
-| B16 through LK1 to J11 pin 13 | 119.196 mm | 2.203 mm to U2 pin 1 |
-| B16 to U2 pin 1, REF | 65.983 mm | 5.016 mm to LK1 pad 1 |
+| B16 through LK1 to J11 pin 13 | 119.196 mm | 2.825 mm to U2 pin 1 |
+| B16 to U2 pin 1, REF | 65.983 mm | 5.638 mm to LK1 pad 1 |
 | U2 pin 7, CLK4, through R8 to J11 pin 13 | 46.290 mm | 9.719 mm to LK1 pad 2 |
 
 - [ ] Compare the [ordinary PCI routes](Amiga-PPC-v1.0/Reference/Route-lengths.csv) and clock with [PCI 2.2 §4.4.3.1](https://ics.uci.edu/~iharris/ics216/pci/PCI_22.pdf#page=171). The 48 ordinary paths span 59.997 to 124.506 mm against a 38.10 mm reference. The passive clock exceeds the 66.04 mm upper reference by **53.156 mm**. The buffered input ends at REF. Assess its loading and the independently driven output. Adding their lengths cannot predict PLL phase or prove compliance.

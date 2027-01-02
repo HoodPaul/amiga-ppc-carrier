@@ -1,4 +1,4 @@
 ﻿Option,From,To,Planar mm,Vias,Notes
-Passive,J1 B16,J11.13,119.196,0,Includes LK1 pad spacing. Open U2.1 branch 2.203 mm.
-PLL,J1 B16,U2.1 REF,65.983,0,Excludes 5.016 mm open branch to LK1.1.
+Passive,J1 B16,J11.13,119.196,0,Includes LK1 pad spacing. Open U2.1 branch 2.825 mm.
+PLL,J1 B16,U2.1 REF,65.983,0,Excludes 5.638 mm open branch to LK1.1.
 PLL,U2.7 CLK4,J11.13,46.290,0,Includes R8 pad spacing. Excludes 9.719 mm open branch to LK1.2. No device delay included.
