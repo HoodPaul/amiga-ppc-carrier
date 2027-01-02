@@ -1,31 +1,56 @@
-Amiga PPC Carrier | Rev 1.0 | One carrier per panel
-Prototype for review and quotation. Electrical operation and fit require bench checks.
+Amiga PPC Carrier  |  Rev 1.0  |  Dual-mode prototype
+One carrier and detachable fan plate per panel. Mechanical fit and electrical performance require verification.
 
-PASSIVE BUILD | STANDARD ASSEMBLY
+FIT ONE CLOCK PATH ONLY
 
-Fit one 0 ohm 0603 resistor at LK1 on the top at X132.120, Y-95.198. Leave U2, R8 and C31 to C35 empty. The clock path from J1 B16 to J11 pin 13 provides no voltage conversion. The module requires a verified 3.3 V clock. Without either clock path fitted, the module has no clock.
+1. Buffered (recommended)
+   Fit U2, R8, C31 and C35. Leave LK1 and C32 to C34 empty.
+   Use BOM-upload.csv, SMT-placement.csv and both stencil files in Paste/.
+   There are 18 BOM lines, 47 surface-mount parts (34 top, 13 bottom) and three through-hole headers.
+2. Unbuffered (passive alternative)
+   Fit LK1 only in the clock group. Omit U2, R8 and C31 to C35.
+   Use Passive/BOM-upload-Passive.csv, Passive/SMT-placement-Passive.csv and both files in Passive/Paste/.
+   There are 15 BOM lines, 44 surface-mount parts (31 top, 13 bottom) and the same three headers.
+   Use this assembly only with a verified 3.3 V slot clock. LK1 passes the PCI clock directly to J11 pin 13.
 
-BOM-upload.csv lists 15 lines covering 47 parts per carrier. BOM.csv includes part numbers and quantities for one and two carriers. Mouser-two-carriers.csv and DigiKey-two-carriers.csv are alternative orders for the same two carriers. Use one supplier list only. Stock and prices are unverified. Agree substitutions before ordering. Hardware-for-two.csv lists the separate mechanical items, fan and module.
+Both variants use the same bare PCB. During assembly, keep each board with its own parts, placements and stencil. Identify the variant on the packaging before handover. Never fit both R8 and LK1. Fitting both can connect two active drivers together. Omitting both leaves the PrPMC without a clock.
 
-SMT-placement.csv contains 44 surface-mount placements, 31 on top and 13 on the bottom. Through-hole-headers.csv gives pin 1 and polarity for J2, J5 and J6. Fit all three from the top with their mating openings towards +X. KiCad-positions.csv includes both lists in one file. Avoid duplicating placements by importing it alongside the other lists.
+BUFFERED ASSEMBLY
 
-Coordinates are absolute millimetres using the Gerber origin. The carrier upper left is X40, Y-45. Y increases upwards. Bottom X coordinates are not mirrored. Check KiCad rotations, centres, feeder orientations and the bottom-side convention against the placement preview. Pad-map.csv covers numbered pads of the fitted parts. Clock-pad-map.csv covers LK1 and the optional sites. Neither pad map is a placement file.
+U2   Renesas 2305-1DCG, SOIC-8, oriented 45 degrees. Match the pin 1 dot to the triangle. Pin 1 (REF) is at X131.293, Y-98.493 on the front. Do not substitute another manufacturer's 2305 without an electrical review.
+R8   0 ohm 0603, front, X140.241, Y-91.341. Connects CLK4 at U2 pin 7 to J11 pin 13.
+C31  100 nF X7R 0603 at X138.622, Y-94.756. Bypasses U2 pin 6 to ground. The supply is local PMC_3V3.
+C35  15 pF C0G/NP0 0603 at X136.826, Y-92.960. Loads CLKOUT, U2 pin 8, for PLL feedback. This is a provisional starting value. It does not guarantee zero delay or a specific phase adjustment. Confirm the timing with a representative module load and low-capacitance probes.
+C32, C33 and C34 are spare load positions on CLK2, CLK1 and CLK3. Leave all three empty on both assemblies.
 
-Use the supplied passive stencil files in Paste for the passive assembly. Both LK1 pads receive paste. U2, R8, C31 to C35, the PCI fingers and the through-hole headers must receive no paste. When regenerating artwork, suppress the optional apertures explicitly. A raw KiCad paste plot can include pads on parts marked DNP (do not populate).
+The buffered path avoids applying the slot clock directly to the processor module. Its 3.3 V output depends on the correct part, local supply and operating conditions. It only affects CLK. Confirm the REF input limits, including power sequencing. Verify PLL lock before reset release on cold start and after clock interruption. The slot key and the busboard's 3V marking do not establish the actual clock voltage.
 
-J11 and J12 are surface-mount sockets with locating pegs. Verify peg fit, pick-up and stack height. Confirm U1 pin 1, the D1 cathode at pad 1 and the converter reflow profile. Fit all 25 bypass capacitors C6 to C30 using the 47 nF parts in BOM.csv. The PCB value states 16 V and the specified ordering code is rated 50 V. J1 is the card edge. TP1 to TP6 are probe pads. Leave the detachable fan plate bare.
+LINKS AND REWORK
 
-CLOCK OPTION | BUFFERED BUILD
+The specified link is a Yageo RC0603JR-070RL resistor at R8 for buffered or LK1 for passive. LK1 is on the front at X132.120, Y-95.198. Both sites use separate resistor pads. There is no track to cut.
 
-PLL-option-BOM.csv compares both builds. Fit one 0 ohm 0603 resistor per carrier at LK1 or R8. Never fit both. For buffered assembly use Buffered/Paste and Buffered/SMT-placement-PLL.csv together. These omit LK1 and add R8, U2 and C31. Do not combine either file set with the passive stencil or placements. C32 to C35 are empty on both builds.
+For hand assembly only, a solder bridge across the two pads of the selected link is an alternative if it can be formed reliably. Omit the corresponding resistor. These are 0603 resistor lands, so use the resistor if the gap will not bridge cleanly. Never bridge the other site. The supplied BOMs and stencils assume a resistor and will not create a bridge automatically. Inspect under magnification and check continuity across the selected link and isolation from adjacent conductors before power-up.
 
-1. Disconnect all power. Remove the carrier and processor module. Leave LK1 empty or desolder its resistor if converting a passive board. Inspect the gap under magnification and verify isolation across the pads with a meter before fitting any clock parts.
-2. For hand assembly, place the 0 ohm 0603 resistor at R8 on the top at X140.241, Y-91.341. Fit Renesas U2 (2305-1DCG, SOIC-8) and C31 (100 nF X7R 0603). Align the U2 pin 1 mark with the silkscreen triangle. Pin 1 is REF on the top at X131.293, Y-98.493. The KiCad rotation is 45 degrees. U2 uses local PMC_3V3. CLK4 at U2 pin 7 drives J11 pin 13 through R8.
-3. CLKOUT at U2 pin 8 supplies the internal PLL feedback. C35 is an unpopulated feedback tuning position. Do not assume a capacitance or a guaranteed timing advance. C32 to C34 are unpopulated load positions on the three spare outputs. Any later tuning requires bench measurements of clock timing and effective loading, including the module input, tracks, pads and probes. Verify skew and jitter under representative load.
-4. Check power sequencing, including any clock present before local 3.3 V. Verify PLL lock before reset release on cold start and after any stopped clock. Validate B16 and J11 pin 13 levels, overshoot, duty cycle and timing with a representative load before fitting the module.
+To change modes, disconnect every supply, remove the carrier and separate the processor module. Desolder the existing resistor or remove the bridge first. Check both gaps for solder and verify that neither link is shorted. For passive operation, remove U2, C31 and C35 before fitting LK1. For buffered operation, verify LK1 is open, then fit U2, C31, C35 and R8. Recheck the clock path and supply rails.
 
-To restore the passive build, isolate power and remove the carrier and module. Remove R8 first, then U2 and C31 to C35 if fitted. Only then fit the 0 ohm 0603 resistor at LK1. Check continuity from B16 to J11 pin 13 and isolation from adjacent contacts.
+PARTS AND PLACEMENTS
 
-INSPECTION AND HANDOVER
+BOM.csv covers the buffered build. Passive/BOM-Passive.csv covers the unbuffered build. Each BOM gives quantities for one or two of that same build. PLL-option-BOM.csv compares the clock groups. Hardware-for-two.csv covers the separate mechanical items, fans and modules.
 
-Inspect the converter, both socket rows, header polarity, clock selection and supply rails. Supply the carrier unpowered without the PrPMC module. Use the same switched supply as the host and verify the auxiliary lead before testing. TP1 is fused 12 V. TP2 is auxiliary 5 V. TP3 and TP4 are local 3.3 V and ground at the converter. TP5 and TP6 check the same pair near J12.
+Mouser-two-carriers.csv and DigiKey-two-carriers.csv are alternative shopping lists for ONE BUFFERED AND ONE PASSIVE board. Select one supplier list only. Each includes a total of two 0 ohm resistors, one U2, one C31 and one C35. Deduct parts already held and check stock, price, packaging and minimum order quantities before purchase.
+C31 in the main BOM and Mouser list is Samsung CL10B104JB8NNND. The DigiKey list uses the cut-tape alternative Walsin 0603B104J500CT (1292-1391-1-ND) because the Samsung ordering code there is reel-only. Both are 100 nF, 50 V, 5%, X7R, 0603. Use one part only. Agree any substitution with the assembler.
+https://www.digikey.co.uk/en/products/detail/walsin-technology-corporation/0603B104J500CT/9354888
+
+KiCad-positions.csv combines SMT and header positions for buffered assembly only. Do not import it together with the split files. Pad-map.csv covers numbered pads of the buffered assembly. Clock-pad-map.csv covers both stencil options. Neither pad map is a placement list. Locations are absolute millimetres from the Gerber origin, with the carrier upper left at X40, Y-45. Positive Y points upwards. Bottom X positions are not mirrored. Check rotations, pick-up centres and underside convention against the assembler preview.
+
+Paste must be absent from the unused clock parts, PCI fingers, test points and through-hole headers. Suppress the unfitted parts explicitly if regenerating stencils. A raw KiCad plot can include apertures for parts marked DNP (do not populate).
+
+COMMON PARTS AND PRE-POWER CHECKS
+
+Fit J2, J5 and J6 from the top with their mating openings towards +X. See Through-hole-headers.csv for pin 1. Viewed from the component side with PCI fingers down, J2 reads +5 V, ground, ground, +12 V from top to bottom. J5 is +5 V and J6 is +12 V, positive above ground on both. Verify polarity independently of lead colours and connect the fan to the correct voltage.
+
+Check the locating pegs and mated height of J11 and J12, U1 pin 1, the D1 cathode at pad 1 and the converter reflow profile. C6 to C30 use the 25 specified 47 nF, 50 V capacitors, exceeding the 16 V nominal PCB marking. J1 is the card edge. TP1 to TP6 are probe pads. Leave the detachable plate bare during assembly.
+
+Supply the board unpowered with the PrPMC removed. Inspect both connector rows and check for shorts. Verify the auxiliary lead and use the same switched supply as the host. TP1 is fused 12 V and TP2 is auxiliary 5 V. TP3 and TP4 are local 3.3 V and ground at U1. TP5 and TP6 check the same pair near J12.
+
+Before fitting the PrPMC, verify loaded supply rails, sequencing, reset and the PCI clock waveform. The PrPMC requires a 3.3 V clock. Check B16 and J11 pin 13 for level, overshoot, duty cycle, jitter and timing under representative load. Recheck on each target host. A different Mediator may produce a different waveform. Leave the module disconnected while these checks are outstanding.

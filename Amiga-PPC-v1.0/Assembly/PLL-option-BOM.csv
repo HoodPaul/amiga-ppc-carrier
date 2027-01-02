@@ -1,9 +1,9 @@
 ﻿Designator,Passive quantity per carrier,PLL quantity per carrier,Specification,Manufacturer,MPN,Footprint,Assembly condition
-LK1,1,0,0 ohm 0603,Yageo,RC0603JR-070RL,R_0603_1608Metric,Passive only. Omit for PLL. Fit exactly one of LK1 and R8 per board.
-U2,0,1,"3.3 V PLL buffer, SOIC-8",Renesas,2305-1DCG,SOIC-8_3.9x4.9mm_P1.27mm,Fit only with LK1 empty and verified open. Pin 1 is REF.
-C31,0,1,100 nF X7R 0603,,,C_0603_1608Metric,Fit with U2. Bypass pin 6 to ground.
-R8,0,1,0 ohm 0603,Yageo,RC0603JR-070RL,R_0603_1608Metric,PLL only. Use the 0 ohm part allocated to LK1 here instead. Connects U2 pin 7 (CLK4) to J11 pin 13.
-C32,0,0,"C0G 0603, capacitance unassigned",,,C_0603_1608Metric,Leave empty on both builds. Reserved for load characterisation on CLK2.
-C33,0,0,"C0G 0603, capacitance unassigned",,,C_0603_1608Metric,Leave empty on both builds. Reserved for load characterisation on CLK1.
-C34,0,0,"C0G 0603, capacitance unassigned",,,C_0603_1608Metric,Leave empty on both builds. Reserved for load characterisation on CLK3.
-C35,0,0,"C0G 0603, capacitance unassigned",,,C_0603_1608Metric,Leave empty on both builds. Reserved for feedback tuning at U2 pin 8 (CLKOUT).
+U2,0,1,"3.3 V PLL clock buffer, SOIC-8",Renesas,2305-1DCG,SOIC-8_3.9x4.9mm_P1.27mm,Buffered only. Align pin 1 (REF) with the triangle. No generic 2305 substitution.
+R8,0,1,0 ohm 0603 clock link,Yageo,RC0603JR-070RL,R_0603_1608Metric,Buffered only. Connects U2 pin 7 (CLK4) to J11 pin 13. Keep LK1 open.
+C31,0,1,100 nF 50 V X7R 0603 5%,Samsung Electro-Mechanics,CL10B104JB8NNND,C_0603_1608Metric,Buffered only. Bypass U2 pin 6 to ground.
+C35,0,1,15 pF 50 V C0G/NP0 0603 5%,Yageo,CC0603JRNPO9BN150,C_0603_1608Metric,Buffered only. Provisional feedback load on U2 pin 8 (CLKOUT). Validate on hardware.
+LK1,1,0,0 ohm 0603 clock link,Yageo,RC0603JR-070RL,R_0603_1608Metric,Passive only. Requires verified 3.3 V clock. Keep R8 open.
+C32,0,0,C0G 0603 (unassigned),,,C_0603_1608Metric,Do not fit on either build. Reserved load position for CLK2.
+C33,0,0,C0G 0603 (unassigned),,,C_0603_1608Metric,Do not fit on either build. Reserved load position for CLK1.
+C34,0,0,C0G 0603 (unassigned),,,C_0603_1608Metric,Do not fit on either build. Reserved load position for CLK3.

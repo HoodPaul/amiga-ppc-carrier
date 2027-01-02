@@ -10,4 +10,4 @@ J1 ONLY. Apply a selective 45-degree insertion bevel to BOTH faces of the three 
 
 J11 and J12. Four locating holes NPTH diameter 1.40 +/-0.03 mm. Within each socket 34.40 +/-0.05 mm centre spacing. See Molex 71439-0164 sales drawing. J2 finished holes 0.95 mm target. Please flag any drill or tolerance substitutions. Please return a CAM preview including both masks, all openings, bevel and proposed panel handling before fabrication.
 
-LK1 and R8 are separate two-pad 0603 resistor positions. Keep the two pads of each footprint electrically separate on the bare board. Do not add links or bridge either gap. C35 is an empty tuning footprint, so retain the copper and mask openings. The BOM and paste plots for assembly are separate from this bare-board quotation. Review and quotation only.
+LK1 and R8 are separate two-pad 0603 resistor positions. Keep the two pads of each footprint electrically separate on the bare board. Do not add links or bridge either gap. Retain the pads and mask openings at C31 to C35 for both assemblies. The BOM and paste plots for assembly are separate from this bare-board quotation. Review and quotation only.

@@ -1,20 +1,22 @@
 Amiga PPC Carrier   /   Rev 1.0   /   Dual-mode prototype
 
 KiCad 10.0.9
-The four-sheet schematic passed ERC. The default PCB, the refilled board and a copy with the buffered assembly fitted passed DRC with schematic parity enabled. See the reports for ignored checks. There are no unconnected pads, no duplicate track segments and no clock vias.
+The four-sheet schematic passed ERC. The default PCB, the refilled board and a copy with the unbuffered assembly fitted passed DRC with schematic parity enabled. See the reports for ignored checks. There are no unconnected pads, no duplicate track segments and no clock vias.
 
 B16 and J11.13 are the only original pin assignments changed from the published copper-link board. The PCB outline, fan and bracket fixings, connector locations and test points are unchanged. Of the 56 PCI routes, only CLK, INTB# and INTD# changed. The length comparison in Reference uses the preceding unrotated PLL draft, counting each physical segment once.
 
+The routing and mechanical geometry match the previous dual-mode layout. The recommended population is now buffered.
+
 Bare PCB   J1 B16 and J11.13 are isolated.
 Passive    Fit LK1 only in the clock group. Direct B16 to J11.13 measures 119.196 mm. The unfitted U2.1 branch is 2.203 mm.
-Buffered   Leave LK1 open. Fit U2, C31 and R8. REF at pin 1 is 65.983 mm from B16. CLK4 at pin 7 drives J11.13 through R8 over 46.290 mm. The open branches to the LK1 pads are 5.016 and 9.719 mm. CLKOUT on pin 8 has a dedicated C35 position to ground. Leave C32 to C35 empty on both builds. Never fit both links.
+Buffered   Leave LK1 open. Fit U2, R8, C31 and C35. REF at pin 1 is 65.983 mm from B16. CLK4 at pin 7 drives J11.13 through R8 over 46.290 mm. The open branches to the LK1 pads are 5.016 and 9.719 mm. CLKOUT on pin 8 has a dedicated C35 position to ground. Fit a provisional 15 pF C0G capacitor here for buffered operation. Leave C32 to C34 empty on both builds. Never fit both links.
 
 Lengths use front copper centrelines from the upper edge of the B16 contact to the relevant pad centres, including 1.65 mm between the fitted resistor pad centres. They exclude the chip, connector, mezzanine tracks and open branches. The closest window-to-clock clearance is 2.696 mm. In1.Cu ground samples at intervals up to 0.025 mm on the changed front routes found gaps only within the existing PCI edge setback. This check does not model impedance, return current or timing.
 
 Assembly and fabrication files
 Passive stencil    44 SMT placements, 196 top apertures and 26 rear.
-Buffered stencil   46 SMT placements, 206 top apertures and 26 rear.
+Buffered stencil   47 SMT placements, 208 top apertures and 26 rear.
 Both use the same three through-hole headers. Checks compare the clock pad nets, variant flags and paste apertures. All 11 files in the shared bare-board ZIP match Fabrication.
 
 Before use
-Confirm the mechanical fit and clearance under the module. Validate power sequence, loaded rails, clock level, timing and reset on hardware. A passive assembly requires a verified 3.3 V clock at the module. The buffered assembly still requires a measured timing and startup check. The U2 load capacitors have no assigned value. No signal-integrity simulation or hardware test is implied.
+Confirm the mechanical fit and clearance under the module. Validate power sequence, loaded rails, clock level, timing and reset on hardware. A passive assembly requires a verified 3.3 V clock at the module. The buffered assembly still requires a measured timing and startup check. C35 must be checked with a representative load. The 15 pF trial value gives no guaranteed phase advance. No signal-integrity simulation or hardware test is implied.

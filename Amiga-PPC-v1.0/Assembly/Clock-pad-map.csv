@@ -1,6 +1,4 @@
 ﻿Ref,Pin,Net,CAD X mm,CAD Y mm,Face,Passive stencil paste,Passive build,Buffered stencil paste,Buffered build
-LK1,1,/CLK_IN,131.536824,-95.781296,top,Yes,Fit 0 ohm 0603,No,Do not fit
-LK1,2,/CLK_PMC,132.70355,-94.61457,top,Yes,Fit 0 ohm 0603,No,Do not fit
 U2,1,/CLK_IN,131.292872,-98.493051,top,No,Do not fit,Yes,Fit 2305-1DCG
 U2,2,/Clock/LOAD_CLK2,132.190898,-99.391076,top,No,Do not fit,Yes,Fit 2305-1DCG
 U2,3,/Clock/LOAD_CLK1,133.088924,-100.289102,top,No,Do not fit,Yes,Fit 2305-1DCG
@@ -9,15 +7,17 @@ U2,5,/Clock/LOAD_CLK3,137.487128,-97.686949,top,No,Do not fit,Yes,Fit 2305-1DCG
 U2,6,/PMC_3V3,136.589102,-96.788924,top,No,Do not fit,Yes,Fit 2305-1DCG
 U2,7,/Clock/CLK_PLL,135.691076,-95.890898,top,No,Do not fit,Yes,Fit 2305-1DCG
 U2,8,/Clock/LOAD_FB,134.793051,-94.992872,top,No,Do not fit,Yes,Fit 2305-1DCG
-C31,1,/PMC_3V3,138.074026,-95.304,top,No,Do not fit,Yes,Fit 100 nF 0603
-C31,2,/GND,139.170042,-94.207984,top,No,Do not fit,Yes,Fit 100 nF 0603
 R8,1,/Clock/CLK_PLL,139.657946,-91.924029,top,No,Do not fit,Yes,Fit 0 ohm 0603
 R8,2,/CLK_PMC,140.824672,-90.757303,top,No,Do not fit,Yes,Fit 0 ohm 0603
+C31,1,/PMC_3V3,138.074026,-95.304,top,No,Do not fit,Yes,Fit 100 nF X7R 0603
+C31,2,/GND,139.170042,-94.207984,top,No,Do not fit,Yes,Fit 100 nF X7R 0603
+C35,1,/Clock/LOAD_FB,136.277975,-93.507948,top,No,Do not fit,Yes,Fit 15 pF C0G 0603
+C35,2,/GND,137.373991,-92.411932,top,No,Do not fit,Yes,Fit 15 pF C0G 0603
+LK1,1,/CLK_IN,131.536824,-95.781296,top,Yes,Fit 0 ohm 0603,No,Do not fit
+LK1,2,/CLK_PMC,132.70355,-94.61457,top,Yes,Fit 0 ohm 0603,No,Do not fit
 C32,1,/Clock/LOAD_CLK2,131.611071,-102.247788,top,No,Do not fit,No,Do not fit
 C32,2,/GND,130.515055,-103.343804,top,No,Do not fit,No,Do not fit
 C33,1,/Clock/LOAD_CLK1,132.947502,-103.584219,top,No,Do not fit,No,Do not fit
 C33,2,/GND,131.851486,-104.680235,top,No,Do not fit,No,Do not fit
 C34,1,/Clock/LOAD_CLK3,139.410458,-96.640431,top,No,Do not fit,No,Do not fit
 C34,2,/GND,140.506474,-95.544415,top,No,Do not fit,No,Do not fit
-C35,1,/Clock/LOAD_FB,136.277975,-93.507948,top,No,Do not fit,No,Do not fit
-C35,2,/GND,137.373991,-92.411932,top,No,Do not fit,No,Do not fit

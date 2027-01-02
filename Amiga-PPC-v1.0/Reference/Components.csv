@@ -21,7 +21,7 @@ F3,0.5 A T,Review,Fuse:Fuse_1206_3216Metric,Confirm fan start current and DC int
 J6,12 V  /  XH 2P 90deg,Review,Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,Fit both headers. JST S2B-XH-A. Pin 1 ground. Same key on 5 V and 12 V. Verify voltage. 12 V fan only.
 R7,1k5,Review,Resistor_SMD:R_0603_1608Metric,Check LED brightness.
 D1,Green,Review,LED_SMD:LED_0805_2012Metric,"Status only, not a voltage monitor."
-LK1,0R,Fitted on passive,Resistor_SMD:R_0603_1608Metric,Fit one 0 ohm 0603 resistor here for passive CLK. Leave LK1 empty for PLL.
+LK1,0R,Unbuffered only,Resistor_SMD:R_0603_1608Metric,"Unbuffered alternative for a verified 3.3 V clock only. Omit R8, U2 and C31 to C35."
 TP1,FUSED_12,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check
 TP2,AUX_5,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check
 TP3,PMC_3V3,PCB only,TestPoint:TestPoint_Pad_D1.5mm,Supply check
@@ -53,10 +53,10 @@ C27,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B36 at 
 C28,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B41 at the edge. Check pad distance and return via.
 C29,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B43 at the edge. Check pad distance and return via.
 C30,47n / 16V,Review,Capacitor_SMD:C_0603_1608Metric,X7R 16 V. Bypass J1-B54 at the edge. Check pad distance and return via.
-C31,100n,DNP on passive,Capacitor_SMD:C_0603_1608Metric,PLL option. Bypass U2 pin 6 to ground directly at the device.
+C31,100n,Buffered default only,Capacitor_SMD:C_0603_1608Metric,100 nF X7R 0603 at U2 pin 6.
 C32,C0G TBD,DNP in both builds,Capacitor_SMD:C_0603_1608Metric,Unpopulated tuning position on CLK2. Value to be determined by measurement.
 C33,C0G TBD,DNP in both builds,Capacitor_SMD:C_0603_1608Metric,Unpopulated tuning position on CLK1. Value to be determined by measurement.
 C34,C0G TBD,DNP in both builds,Capacitor_SMD:C_0603_1608Metric,Unpopulated tuning position on CLK3. Value to be determined by measurement.
-C35,C0G TBD,DNP in both builds,Capacitor_SMD:C_0603_1608Metric,Unpopulated tuning position on CLKOUT feedback at U2 pin 8. Value to be determined by measurement.
-R8,0R,DNP on passive,Resistor_SMD:R_0603_1608Metric,Fit only for buffered operation with LK1 omitted. Routes U2 pin 7 to J11 pin 13.
-U2,2305-1DCG,DNP on passive,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Renesas 2305-1DCG only. CLK4 pin 7 drives R8. CLKOUT pin 8 connects to C35 for possible feedback tuning.
+C35,15p,Buffered default only,Capacitor_SMD:C_0603_1608Metric,"15 pF C0G 0603 at pin 8, provisional feedback load. Confirm timing on hardware."
+R8,0R,Buffered default only,Resistor_SMD:R_0603_1608Metric,0 ohm 0603 link from CLK4 at U2 pin 7 to J11.13. Omit LK1.
+U2,2305-1DCG,Buffered default only,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,Renesas 2305-1DCG. Verify pin 1 orientation and PLL lock before reset release.

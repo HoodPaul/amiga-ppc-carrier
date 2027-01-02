@@ -59,6 +59,10 @@ C29,1,3V3_B43,130.945,-133.325,top,Yes
 C29,2,/GND,130.945,-131.775,top,Yes
 C30,1,3V3_B54,144.915,-133.325,top,Yes
 C30,2,/GND,144.915,-131.775,top,Yes
+C31,1,/PMC_3V3,138.074026,-95.304,top,Yes
+C31,2,/GND,139.170042,-94.207984,top,Yes
+C35,1,/Clock/LOAD_FB,136.277975,-93.507948,top,Yes
+C35,2,/GND,137.373991,-92.411932,top,Yes
 D1,1,/GND,196.4375,-50.1,top,Yes
 D1,2,/Power and cooling/LED_A,194.5625,-50.1,top,Yes
 F1,1,/Power and cooling/AUX_12,135.6,-56.25,top,Yes
@@ -203,8 +207,6 @@ J12,61,/PCI_ACK64_N,185.05,-93.5,top,Yes
 J12,62,/PMC_3V3,188.95,-93.5,top,Yes
 J12,63,/GND,185.05,-94.5,top,Yes
 J12,64,unconnected-(J12-MONARCH#-Pad64),188.95,-94.5,top,Yes
-LK1,1,/CLK_IN,131.536824,-95.781296,top,Yes
-LK1,2,/CLK_PMC,132.70355,-94.61457,top,Yes
 R2,1,/TAP_TMS,194.675,-64.0,top,Yes
 R2,2,/PMC_3V3,196.325,-64.0,top,Yes
 R3,1,/TAP_TDI,194.675,-67.0,top,Yes
@@ -217,6 +219,8 @@ R6,1,/Power and cooling/V_TRIM,162.8,-57.525,top,Yes
 R6,2,/GND,162.8,-55.875,top,Yes
 R7,1,/PMC_3V3,191.175,-50.1,top,Yes
 R7,2,/Power and cooling/LED_A,192.825,-50.1,top,Yes
+R8,1,/Clock/CLK_PLL,139.657946,-91.924029,top,Yes
+R8,2,/CLK_PMC,140.824672,-90.757303,top,Yes
 U1,1,unconnected-(U1-ON_{slash}_OFF-Pad1),150.428,-52.45,top,Yes
 U1,2,/Power and cooling/FUSED_12,151.571,-47.878,top,Yes
 U1,3,/GND,156.143,-47.878,top,Yes
@@ -229,3 +233,11 @@ U1,9,unconnected-(U1-NC_(no_SEQ)-Pad9),150.428,-57.022,top,Yes
 U1,10,unconnected-(U1-PGOOD-Pad10),150.428,-54.736,top,Yes
 U1,11,unconnected-(U1-NC-Pad11),159.572,-54.736,top,Yes
 U1,12,unconnected-(U1-NC-Pad12),157.286,-57.022,top,Yes
+U2,1,/CLK_IN,131.292872,-98.493051,top,Yes
+U2,2,/Clock/LOAD_CLK2,132.190898,-99.391076,top,Yes
+U2,3,/Clock/LOAD_CLK1,133.088924,-100.289102,top,Yes
+U2,4,/GND,133.986949,-101.187128,top,Yes
+U2,5,/Clock/LOAD_CLK3,137.487128,-97.686949,top,Yes
+U2,6,/PMC_3V3,136.589102,-96.788924,top,Yes
+U2,7,/Clock/CLK_PLL,135.691076,-95.890898,top,Yes
+U2,8,/Clock/LOAD_FB,134.793051,-94.992872,top,Yes

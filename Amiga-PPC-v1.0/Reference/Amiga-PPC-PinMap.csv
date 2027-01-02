@@ -76,7 +76,7 @@ J1 PCI 2.2,B12,KEY,KEY,No pad,3.3 V keyway
 J1 PCI 2.2,B13,KEY,KEY,No pad,3.3 V keyway
 J1 PCI 2.2,B14,RSVD,NC,Open,Reserved or unused in PCI 2.2 profile
 J1 PCI 2.2,B15,GND,GND,Plane,Common return
-J1 PCI 2.2,B16,CLK,CLK_IN,P11-13,"Direct clock requires 0 ohm LK1 and verified 3.3 V. For the PLL omit LK1 and fit U2, C31 and R8. See clock sheet."
+J1 PCI 2.2,B16,CLK,CLK_IN,P11-13,"Buffered default uses U2, R8, C31 and C35. Keep LK1 open. Unbuffered uses LK1 only and requires verified 3.3 V CLK."
 J1 PCI 2.2,B17,GND,GND,Plane,Common return
 J1 PCI 2.2,B18,REQ#,PCI_REQ_N,P11-17,Point to point
 J1 PCI 2.2,B19,VIO,VIO_SLOT,P11-19/31/45/57 C8,"Slot signalling reference, 3.3 V or 5 V. Bypass at B19 with C8. Keep isolated from fixed rails."
@@ -135,7 +135,7 @@ J11 / J12 PMC,P11-9,INTD#,PCI_INTD_N,B8,Point to point
 J11 / J12 PMC,P11-10,NC,NC,Open,NC per Motorola module table
 J11 / J12 PMC,P11-11,GND,GND,Plane,Common return
 J11 / J12 PMC,P11-12,NC,NC,Open,NC per Motorola module table
-J11 / J12 PMC,P11-13,CLK,CLK_PMC,B16,"Direct clock requires 0 ohm LK1 and verified 3.3 V. For the PLL omit LK1 and fit U2, C31 and R8. See clock sheet."
+J11 / J12 PMC,P11-13,CLK,CLK_PMC,B16,"Buffered default uses U2, R8, C31 and C35. Keep LK1 open. Unbuffered uses LK1 only and requires verified 3.3 V CLK."
 J11 / J12 PMC,P11-14,GND,GND,Plane,Common return
 J11 / J12 PMC,P11-15,GND,GND,Plane,Common return
 J11 / J12 PMC,P11-16,GNT#,PCI_GNT_N,A17,Point to point

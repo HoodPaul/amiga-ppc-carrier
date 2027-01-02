@@ -9,10 +9,10 @@
 	(paper "A4")
 	(title_block
 		(title "Amiga PPC Carrier  /  Dual mode")
-		(date "2027-01-01")
+		(date "2027-01-02")
 		(rev "1.0")
 		(company "UKC + JMC")
-		(comment 1 "Prototype  /  0R at LK1 or R8  /  C35 DNP")
+		(comment 1 "Prototype  /  Buffered 15p or LK1 only")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -6721,7 +6721,7 @@
 				)
 			)
 		)
-		(property "Review" "PLL option. Bypass U2 pin 6 to ground directly at the device."
+		(property "Review" "Buffered build only. 100 nF X7R 0603 bypass at pin 6."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6734,7 +6734,7 @@
 			)
 		)
 		(path "/09f0e440-c97c-5077-bf9a-b05791a0dc87/3fd2e836-a24d-5537-864f-1f76a3f1341e")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.140581 -0.51)
@@ -7010,7 +7010,7 @@
 			)
 		)
 		(path "/09f0e440-c97c-5077-bf9a-b05791a0dc87/052a83b7-f134-5b34-9f04-b217b9529933")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -2.06 -2.559999)
@@ -7926,7 +7926,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R8"
-			(at 1.1 -1.81 45)
+			(at 4.11 -0.005 45)
 			(layer "F.SilkS")
 			(uuid "b4015c2f-46f6-5b5f-bcc3-98d3af443e2a")
 			(effects
@@ -7972,7 +7972,7 @@
 				)
 			)
 		)
-		(property "Review" "PLL option only. Omit LK1 and verify isolation before fitting R8."
+		(property "Review" "Buffered build only. Verify LK1 is open before fitting R8."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7985,7 +7985,7 @@
 			)
 		)
 		(path "/09f0e440-c97c-5077-bf9a-b05791a0dc87/18e494e3-c823-5238-b7c6-263a6cdfdec3")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -20759,7 +20759,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C35"
-			(at 0 -2.895 45)
+			(at 4.11 -0.625 45)
 			(layer "F.SilkS")
 			(uuid "385391e6-95cb-5c18-947b-1b5a7161ef84")
 			(effects
@@ -20769,7 +20769,7 @@
 				)
 			)
 		)
-		(property "Value" "C0G TBD"
+		(property "Value" "15p"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20805,7 +20805,7 @@
 				)
 			)
 		)
-		(property "Review" "CLKOUT feedback load at U2 pin 8. Leave empty in both builds. Select only after measuring phase and loading."
+		(property "Review" "Buffered build only. Start with 15 pF C0G 0603 on pin 8 and verify timing under load."
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -20818,7 +20818,7 @@
 			)
 		)
 		(path "/09f0e440-c97c-5077-bf9a-b05791a0dc87/c02c9635-78bc-58f5-85a0-50e9085ea492")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.140581 -0.51)
@@ -21085,7 +21085,7 @@
 			)
 		)
 		(path "/09f0e440-c97c-5077-bf9a-b05791a0dc87/5d8f0a1a-87ba-5e25-83c0-2adcb771b8ca")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 -0.5225)
@@ -44648,8 +44648,8 @@
 		(layer "F.Fab")
 		(uuid "10059c81-9b17-5fb0-bc70-b926cfa9f446")
 	)
-	(gr_text "LK1  0R  /  DIRECT"
-		(at 137.65 78.9 0)
+	(gr_text "FIT ONE ONLY"
+		(at 138.15 77.95 0)
 		(layer "F.SilkS")
 		(uuid "4a90393f-d580-5484-b1d2-7ee2c49f58f1")
 		(effects
@@ -44659,8 +44659,8 @@
 			)
 		)
 	)
-	(gr_text "R8   0R  /  U2 PLL"
-		(at 137.65 81.25 0)
+	(gr_text "BUFFERED  U2+R8+C31+C35"
+		(at 138.15 80.18 0)
 		(layer "F.SilkS")
 		(uuid "b8015d8b-8102-5d5f-b265-76176f0636c9")
 		(effects
@@ -44670,10 +44670,21 @@
 			)
 		)
 	)
-	(gr_text "FIT ONE ONLY"
-		(at 137.65 83.6 0)
+	(gr_text "OR"
+		(at 138.15 82.41 0)
 		(layer "F.SilkS")
 		(uuid "624c2a41-0e86-5f4a-b0df-bda55f2d70c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(gr_text "UNBUFFERED  LK1"
+		(at 138.15 84.64 0)
+		(layer "F.SilkS")
+		(uuid "1187ba87-4c0b-5de4-8e9d-58da564ed980")
 		(effects
 			(font
 				(size 1 1)

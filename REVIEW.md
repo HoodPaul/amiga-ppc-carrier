@@ -14,13 +14,13 @@ Record the board revision, assembly option, host, slot, test conditions and resu
 The [PrPMC800 manual, PDF page 45](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf#page=45) specifies a **3.3 V-only PCI clock** at P11 pin 13, which mates with J11 pin 13. The other PCI I/O supports 3.3 V and 5 V signalling. U2 affects CLK only. The slot key, oscillator marking, logic chip supplies and Mediator 3V label do not establish the B16 waveform.
 
 - [ ] Establish the actual slot key and VIO. Arrange an oscilloscope check of B16 and the receiver end at J11 pin 13 using a suitable load and low-capacitance probe. A multimeter cannot establish clock peaks, overshoot, duty cycle or timing. Keep the processor off until the clock and power are verified.
-- [ ] With all power removed and the board disconnected, check that the two LK1 pads are separate on the bare PCB. The [bare-board netlist](Amiga-PPC-v1.0/Checks/Amiga-PPC.d356) must keep CLK_IN and CLK_PMC separate. **Do not cut a trace or bridge the pads with solder.**
-- [ ] Select **one** of the following assemblies. Follow the [assembly notes](Amiga-PPC-v1.0/Assembly/Assembly-notes.txt) when changing modes. Remove the carrier and module first. Never fit both LK1 and R8. With neither resistor fitted the PrPMC receives no clock.
+- [ ] With all power removed, check both link footprints on the bare PCB. The [bare-board netlist](Amiga-PPC-v1.0/Checks/Amiga-PPC.d356) must keep CLK_IN, CLK_PMC and the PLL output separate. The 0603 pads need no track cutting.
+- [ ] Select one assembly. See the [assembly notes](Amiga-PPC-v1.0/Assembly/Assembly-notes.txt) for the hand-solder bridge option. Disconnect power and remove the carrier and PrPMC before rework. Never close both R8 and LK1. Leaving both open disconnects the module clock.
 
 | Assembly | Fit | Unpowered check |
 | --- | --- | --- |
-| Passive | LK1, 0 Ω 0603. Leave U2, R8 and C31 to C35 empty. | Check B16 to J11 pin 13 for continuity and adjacent contacts for shorts. LK1 provides no level conversion. |
-| Buffered | U2 Renesas 2305-1DCG, C31 100 nF X7R 0603 and R8 0 Ω 0603. Leave LK1 and C32 to C35 empty. | Check B16 to U2 pin 1 and U2 pin 7 through R8 to J11 pin 13. Verify that LK1 remains open and that the input and output have no direct short. |
+| **Buffered (recommended)** | U2 Renesas 2305-1DCG, R8 0 Ω, C31 100 nF X7R and C35 15 pF C0G. Leave LK1 and C32–C34 empty. | Check B16 to U2 pin 1 and U2 pin 7 through R8 to J11 pin 13. Confirm that LK1 remains open and the input and output have no direct short. |
+| Unbuffered (secondary) | LK1 0 Ω. Omit U2, R8 and C31–C35. | Check B16 to J11 pin 13 for continuity and adjacent contacts for shorts. LK1 passes the clock directly. Use only with a verified 3.3 V clock. |
 
 ### Timing and feedback
 
@@ -34,8 +34,8 @@ The [clock measurements](Amiga-PPC-v1.0/Reference/Clock-lengths.csv) start at th
 
 - [ ] Compare the [ordinary PCI routes](Amiga-PPC-v1.0/Reference/Route-lengths.csv) and clock with [PCI 2.2 §4.4.3.1](https://ics.uci.edu/~iharris/ics216/pci/PCI_22.pdf#page=171). The 48 ordinary paths span 59.997 to 124.506 mm against a 38.10 mm reference. The passive clock exceeds the 66.04 mm upper reference by **53.156 mm**. The buffered input ends at REF. Assess its loading and the independently driven output. Adding their lengths cannot predict PLL phase or prove compliance.
 - [ ] Verify the [Renesas 2305 data sheet](https://www.renesas.com/en/document/dst/2305-datasheet?language=en#page=3) against the exact fitted part. Pin 1 REF accepts a valid 3.3 V input and is 5 V tolerant when powered. Its +5.5 V absolute maximum is a damage limit. Check transients, the supply ramp and any slot clock present before local power. Do not assume isolation or protection against backfeeding with J2 disconnected. Pin 6 uses local PMC_3V3, pin 4 is ground and C31 provides local bypassing.
-- [ ] Check CLK4 on **pin 7** under representative load. **Pin 8, CLKOUT, provides the PLL feedback.** C35 connects this output to ground when fitted. Leave it unpopulated in both initial builds. C32, C33 and C34 are also empty. They allow loading adjustments on CLK2 (pin 2), CLK1 (pin 3) and CLK3 (pin 5).
-- [ ] Measure phase, jitter, skew and edge quality before assigning any capacitor value. Account for the receiver, tracks, open branches, pads and probe. Renesas specifies equal total output loading for nominal zero I/O delay. A different load on CLKOUT changes phase. Use the manufacturer's load-difference graph and measurements if adjustment is needed. Recheck every affected timing margin after any change.
+- [ ] Check CLK4 on pin 7 under representative load. **C35 at CLKOUT (pin 8) starts at 15 pF C0G on the buffered build.** Leave C32, C33 and C34 empty. These are optional load positions on CLK2, CLK1 and CLK3 respectively.
+- [ ] Measure phase, skew, jitter and edge quality. Account for the receiver, tracks, open branches, pads and probe. Renesas specifies equal total output loading for nominal zero I/O delay. The preliminary capacitor value cannot establish actual skew. Consult the [output load difference graph](https://www.renesas.com/en/document/dst/2305-datasheet?language=en#page=8) and recheck timing after any adjustment.
 - [ ] At the 33 MHz target, allow up to 1 ms for PLL lock after the supply and reference are valid. Check [PCI 2.2 reset timing](https://ics.uci.edu/~iharris/ics216/pci/PCI_22.pdf#page=148), including at least 100 µs of stable clock before reset release. There is no added reset delay or supervisor. Verify cold start, warm reset, clock restart, setup and hold at the receiver. A suitable 3.3 V slot clock needs no level conversion. A fitted PLL still needs to lock.
 
 ### Bus, power and parts
@@ -79,7 +79,7 @@ Request the fabricator's production preview. Compare it with the [fabricator not
 | Panel and edge | 214 × 100 mm, three perforated tabs and 30 unplated breakaway holes. Confirm panel classification and price. Retain the plate without V-scoring. Check both PCI keys, black mask, white legends, ENIG for occasional insertion and a 45° bevel on both faces of the three J1 insertion edges only. Keep the bracket foot square. |
 | Legends and assembly | Inspect the [silkscreen](Amiga-PPC-v1.0/Reference/Silkscreen.pdf) against the [component list](Amiga-PPC-v1.0/Reference/Components.csv). Check D1, J5, J6, R6, fuses, pin 1 of the rotated U2 and the LK1 / R8 legend. Read the power warning below U1 before the module covers it. Check all six TP numbers. |
 | Clock pads | Check the [clock pad map](Amiga-PPC-v1.0/Assembly/Clock-pad-map.csv) and [option BOM](Amiga-PPC-v1.0/Assembly/PLL-option-BOM.csv). LK1 is at X92.120, Y50.198 mm from the carrier top left. Confirm separate copper and mask openings and the correct 45° rotation. |
-| Paste and placement | Use the [passive stencil](Amiga-PPC-v1.0/Assembly/Paste/) with [passive placements](Amiga-PPC-v1.0/Assembly/SMT-placement.csv), or the [buffered stencil](Amiga-PPC-v1.0/Assembly/Buffered/Paste/) with [buffered placements](Amiga-PPC-v1.0/Assembly/Buffered/SMT-placement-PLL.csv). Check paste at LK1 alone for passive or at U2, C31 and R8 for buffered. Omit C32 to C35 in both sets. |
+| Paste and placement | Use the [buffered stencil](Amiga-PPC-v1.0/Assembly/Paste/) with [47 SMT placements](Amiga-PPC-v1.0/Assembly/SMT-placement.csv) or the [unbuffered stencil](Amiga-PPC-v1.0/Assembly/Passive/Paste/) with [44 SMT placements](Amiga-PPC-v1.0/Assembly/Passive/SMT-placement-Passive.csv). Confirm paste at U2, R8, C31 and C35 for buffered or LK1 alone for unbuffered. Omit C32–C34 in both sets. |
 
 ## Bench checks after fabrication
 
@@ -90,7 +90,7 @@ Request the fabricator's production preview. Compare it with the [fabricator not
 
 ## Reproduce the file checks
 
-Start in the GitHub checkout root with KiCad 10 and the standard libraries. The reports use KiCad 10.0.9. Check [ERC](Amiga-PPC-v1.0/Checks/ERC.txt), [stored zones](Amiga-PPC-v1.0/Checks/DRC.txt), [refilled zones](Amiga-PPC-v1.0/Checks/DRC-refill.txt), [buffered assembly DRC](Amiga-PPC-v1.0/Checks/DRC-buffered-model.txt) and the [clock checks](Amiga-PPC-v1.0/Checks/Clock-review.txt). The commands below check the supplied default project. Review ignored rules separately. Design-rule checks cannot establish electrical performance or mechanical fit.
+Start in the GitHub checkout root with KiCad 10 and standard libraries. Reports were produced with KiCad 10.0.9. See [buffered ERC](Amiga-PPC-v1.0/Checks/ERC.txt), [stored zones](Amiga-PPC-v1.0/Checks/DRC.txt), [refilled zones](Amiga-PPC-v1.0/Checks/DRC-refill.txt), [unbuffered ERC](Amiga-PPC-v1.0/Checks/ERC-passive-model.txt), [unbuffered DRC](Amiga-PPC-v1.0/Checks/DRC-passive-model.txt) and [clock checks](Amiga-PPC-v1.0/Checks/Clock-review.txt). These commands check the buffered project. Review the ignored checks separately. Bench verification is still required.
 
 ```sh
 cd Amiga-PPC-v1.0

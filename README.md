@@ -9,37 +9,37 @@ A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** 
 
 [**Download Rev 1.0**](Amiga-PPC-v1.0.zip) · [Browse project files](Amiga-PPC-v1.0/) · [Clock options](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-Clock-Options.pdf) · [1:1 fit check](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-Fit-Check.pdf) · [Schematic](Amiga-PPC-v1.0/Assembly/Schematic.pdf) · [Review checklist](REVIEW.md)
 
-![Front of the Rev 1.0 carrier with the passive link fitted beside the fan window and the fan plate attached](Amiga-PPC-v1.0/Reference/Front.png)
+![Rev 1.0 with the buffered clock fitted next to the fan window and the fan plate attached](Amiga-PPC-v1.0/Reference/Front.png)
 
 ## One board, two clock options
 
-This **dual-mode Rev 1.0** has a 45° footprint for U2 beside the fan opening. Look for **FIT ONE ONLY** next to the LK1 and R8 legend. Earlier Rev 1.0 files used a different link. Keep the PCB, Gerbers, parts and assembly files from this version together.
+**Buffered is the recommended build.** The Renesas 2305-1DCG accepts a 5 V clock at REF when powered and drives a new clock from the local 3.3 V supply. This avoids feeding a possible 5 V slot clock directly into the PrPMC. It affects CLK only. Check power sequencing, PLL lock and timing on the intended host. The secondary direct path requires a verified 3.3 V clock.
 
 | Build | Fit | Leave empty | Clock path |
 | --- | --- | --- | --- |
-| [Passive](Amiga-PPC-v1.0/Reference/LK1-passive.png), default assembly | LK1, 0 Ω 0603 | U2, R8 and C31 to C35 | PCI B16 through LK1 to J11 pin 13. The slot voltage passes straight through. |
-| [Buffered](Amiga-PPC-v1.0/Reference/LK1-buffered.png), for bench evaluation | U2 Renesas 2305-1DCG, C31 100 nF X7R 0603 and R8 0 Ω 0603 | LK1 and C32 to C35 | PCI B16 feeds U2 pin 1. CLK4 on pin 7 drives J11 pin 13 through R8. |
+| [**Buffered**](Amiga-PPC-v1.0/Reference/LK1-buffered.png) (default) | U2 Renesas 2305-1DCG, R8 0 Ω, C31 100 nF X7R, C35 15 pF C0G | LK1 and C32–C34 | PCI B16 feeds U2 pin 1. CLK4 on pin 7 drives J11 pin 13 through R8. |
+| [Unbuffered](Amiga-PPC-v1.0/Reference/LK1-passive.png) (passive alternative) | LK1 0 Ω | U2, R8 and C31–C35 | PCI B16 feeds J11 pin 13 directly through LK1. |
 
-**Fit exactly one of LK1 and R8.** Both have separate pads. There is no copper link to cut. Leaving both resistors out disconnects the module clock. Disconnect all power and remove the carrier and PrPMC before changing modes. Use the [assembly notes](Amiga-PPC-v1.0/Assembly/Assembly-notes.txt).
+**FIT ONE ONLY** refers to the two clock paths. Use one 0603 zero-ohm resistor at R8 or LK1. The [assembly notes](Amiga-PPC-v1.0/Assembly/Assembly-notes.txt) also cover a manual solder bridge at the selected position. Never close both links. With both open there is no module clock. Disconnect power and remove the carrier and module before changing options.
 
-**C35 stays empty in both builds.** It connects CLKOUT on U2 pin 8 to ground through a future capacitor. The PLL takes feedback at this pin. Choose a value only if measurements show that the phase needs adjusting. The unpopulated footprint allows that work on the same board.
+**C35 is a provisional 15 pF C0G capacitor** at the CLKOUT feedback pin (U2 pin 8) on the buffered assembly. Validate the phase under load before considering a different value. Leave C32, C33 and C34 empty in both assemblies. Identify this layout by the four-line legend next to the fan opening. Earlier Rev 1.0 files use different assembly defaults. Keep each release together.
 
-The [clock routes](Amiga-PPC-v1.0/Reference/Clock-lengths.csv) stay on the front layer with no vias. The passive route measures **119.196 mm**. The buffered route has **65.983 mm** from B16 to REF and **46.290 mm** from CLK4 through R8 to J11. These lengths describe PCB geometry. Neither option has verified timing. See [electrical checks](REVIEW.md#electrical-checks) for the PCI limits and test conditions.
+The [clock routes](Amiga-PPC-v1.0/Reference/Clock-lengths.csv) stay on the front layer with no vias. The buffered input measures **65.983 mm** to REF and the output **46.290 mm** from CLK4 to J11. The direct route measures **119.196 mm**. Neither path has been timed on the hardware. See [electrical checks](REVIEW.md#electrical-checks) for test conditions.
 
 ## Project files
 
 | Task | Files |
 | --- | --- |
 | Check the bracket and PrPMC | Print the [four-page fit check](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-Fit-Check.pdf) on landscape A4 at 100%. Verify both 50 mm scales on each page. Use the [fixing coordinates](Amiga-PPC-v1.0/Reference/Hardware-pads.csv) alongside it. |
-| Edit the design | Extract the project and open [Amiga-PPC.kicad_pro](Amiga-PPC-v1.0/KiCad/Amiga-PPC.kicad_pro) in KiCad 10. Keep the local symbols, footprints and models together. Sheet 4 covers the clock. Crosses mark parts omitted from the passive build. |
+| Edit the design | Extract the package and open [Amiga-PPC.kicad_pro](Amiga-PPC-v1.0/KiCad/Amiga-PPC.kicad_pro) in KiCad 10. Keep the local symbols, footprints and models together. Sheet 4 covers the clock. Crosses mark parts omitted from the buffered build. |
 | Review the circuit | [Schematic](Amiga-PPC-v1.0/Assembly/Schematic.pdf) · [Pin map](Amiga-PPC-v1.0/Reference/Amiga-PPC-PinMap.csv) · [Signal pairs](Amiga-PPC-v1.0/Reference/SignalPairs.csv) · [Track lengths](Amiga-PPC-v1.0/Reference/Route-lengths.csv) · [Layer plots](Amiga-PPC-v1.0/Checks/Plot-review.pdf) |
-| Check the parts | [Passive BOM](Amiga-PPC-v1.0/Assembly/BOM.csv) · [Clock option differences](Amiga-PPC-v1.0/Assembly/PLL-option-BOM.csv) · [Silkscreen](Amiga-PPC-v1.0/Reference/Silkscreen.pdf) · [Hardware for two](Amiga-PPC-v1.0/Assembly/Hardware-for-two.csv) |
-| Check the passive assembly | [Passive stencil](Amiga-PPC-v1.0/Assembly/Paste/) · [44 surface-mount placements](Amiga-PPC-v1.0/Assembly/SMT-placement.csv) · [Three through-hole headers](Amiga-PPC-v1.0/Assembly/Through-hole-headers.csv) |
-| Check the buffered assembly | [Buffered stencil](Amiga-PPC-v1.0/Assembly/Buffered/Paste/) · [46 surface-mount placements](Amiga-PPC-v1.0/Assembly/Buffered/SMT-placement-PLL.csv) · [The same three headers](Amiga-PPC-v1.0/Assembly/Through-hole-headers.csv) |
+| Compare the parts | [Clock option differences](Amiga-PPC-v1.0/Assembly/PLL-option-BOM.csv) · [Silkscreen](Amiga-PPC-v1.0/Reference/Silkscreen.pdf) · [Hardware for two](Amiga-PPC-v1.0/Assembly/Hardware-for-two.csv) · [Three through-hole headers](Amiga-PPC-v1.0/Assembly/Through-hole-headers.csv) |
+| **Buffered (recommended)** | [BOM](Amiga-PPC-v1.0/Assembly/BOM.csv) · [Assembly upload](Amiga-PPC-v1.0/Assembly/BOM-upload.csv) · [Stencil](Amiga-PPC-v1.0/Assembly/Paste/) · [47 SMT placements](Amiga-PPC-v1.0/Assembly/SMT-placement.csv) |
+| Unbuffered (secondary) | [BOM](Amiga-PPC-v1.0/Assembly/Passive/BOM-Passive.csv) · [Assembly upload](Amiga-PPC-v1.0/Assembly/Passive/BOM-upload-Passive.csv) · [Stencil](Amiga-PPC-v1.0/Assembly/Passive/Paste/) · [44 SMT placements](Amiga-PPC-v1.0/Assembly/Passive/SMT-placement-Passive.csv) |
 | Obtain a bare-board quotation | Send the [Gerbers and drills](Amiga-PPC-v1.0/Amiga-PPC-Rev1.0-PLL-option-Gerbers.zip) with the [fabricator notes](Amiga-PPC-v1.0/Fabricator-notes.txt). The same bare board serves both options. The ZIP excludes paste and placement files. |
-| Verify the files | [Clock checks](Amiga-PPC-v1.0/Checks/Clock-review.txt) · [ERC](Amiga-PPC-v1.0/Checks/ERC.txt) · [DRC after zone refill](Amiga-PPC-v1.0/Checks/DRC-refill.txt) · [Buffered assembly DRC](Amiga-PPC-v1.0/Checks/DRC-buffered-model.txt) · [SHA-256 checksums](Amiga-PPC-v1.0/SHA256SUMS.txt) |
+| Verify the files | [Clock checks](Amiga-PPC-v1.0/Checks/Clock-review.txt) · [Buffered ERC](Amiga-PPC-v1.0/Checks/ERC.txt) · [Buffered DRC](Amiga-PPC-v1.0/Checks/DRC-refill.txt) · [Unbuffered ERC](Amiga-PPC-v1.0/Checks/ERC-passive-model.txt) · [Unbuffered DRC](Amiga-PPC-v1.0/Checks/DRC-passive-model.txt) · [SHA-256 checksums](Amiga-PPC-v1.0/SHA256SUMS.txt) |
 
-The [Mouser](Amiga-PPC-v1.0/Assembly/Mouser-two-carriers.csv) and [DigiKey](Amiga-PPC-v1.0/Assembly/DigiKey-two-carriers.csv) lists are alternatives for two passive carriers. If you already have the earlier 46 parts per board, add one **Yageo RC0603JR-070RL** per carrier. The buffered build moves that resistor to R8 and adds U2 and C31. Keep the two stencil and placement sets separate. Raw KiCad paste plots can include unpopulated sites.
+The [Mouser](Amiga-PPC-v1.0/Assembly/Mouser-two-carriers.csv) and [DigiKey](Amiga-PPC-v1.0/Assembly/DigiKey-two-carriers.csv) lists each cover **one buffered and one unbuffered prototype**. Use either supplier list for the pair. The two variants share a bare board. Keep each stencil with its own placement file. A raw KiCad paste export can include empty sites.
 
 ## Power and cooling
 
