@@ -49,10 +49,12 @@ COMMON PARTS AND PRE-POWER CHECKS
 
 Fit J2, J5 and J6 from the top with their mating openings towards +X. See Through-hole-headers.csv for pin 1. Viewed from the component side with PCI fingers down, J2 reads +5 V, ground, ground, +12 V from top to bottom. J5 is +5 V and J6 is +12 V, positive above ground on both. Verify polarity independently of lead colours and connect the fan to the correct voltage.
 
-Check the locating pegs and mated height of J11 and J12, U1 pin 1, the D1 cathode at pad 1 and the converter reflow profile. C6 to C30 use the 25 specified 47 nF, 50 V capacitors, exceeding the 16 V nominal PCB marking. J1 is the card edge. TP1 to TP6 are probe pads. Leave the detachable plate bare during assembly.
+In the same view, J11 and J12 have pad 1 at the top left and odd pads towards the bracket. Check both rows against the unpowered module. Check the locating pegs and mated height of J11 and J12, U1 pin 1, the D1 cathode at pad 1 and the converter reflow profile. C6 to C30 use the 25 specified 47 nF, 50 V capacitors, exceeding the 16 V nominal PCB marking. J1 is the card edge. TP1 to TP6 are probe pads. Leave the detachable plate bare during assembly.
 
-Keep the host off and disconnected from the mains while fitting or removing J2. Never power the host with the carrier installed and J2 unplugged. Both clock options leave inputs connected to the live PCI bus without their normal 3.3 V supply.
+AUX POWER REQUIRED appears beside J2. Keep the host off and disconnected from the mains while fitting or removing J2. Never power the host with the carrier installed and J2 unplugged. Both clock options leave inputs connected to the live PCI bus without their normal 3.3 V supply.
 
-With power off and the PrPMC removed, inspect both connector rows and check for shorts. Verify the auxiliary lead and use the same switched supply as the host. TP1 is fused 12 V and TP2 is auxiliary 5 V. TP3 and TP4 are local 3.3 V and ground at U1. TP5 and TP6 check the same pair near J12.
+With power off and the PrPMC removed, inspect both connector rows and check for shorts. Verify the auxiliary lead and use the same switched supply as the host. TP1 is fused 12 V. TP2 is unfused 5 V before F2. A reversed J2 lead would put 12 V on TP2 and the 5 V fan header J5. TP3 and TP4 are local 3.3 V and ground at U1. TP5 and TP6 check the same pair near J12.
+
+Check R6 (2.18 kΩ) for the correct value and solder bridges before applying power. U1 has no output overvoltage protection. For the first test, use a current-limited supply with the carrier out of the PCI slot and the PrPMC removed, preferably before fitting U2. Measure TP5 against TP6 for 3.3 V. Repeat the inspection and measurement after any work on U1 or R6.
 
 Before fitting the PrPMC, verify loaded supply rails, sequencing, reset and the PCI clock waveform. The PrPMC requires a 3.3 V clock. Check B16 and J11 pin 13 for level, overshoot, duty cycle, jitter and timing under representative load. Recheck on each target host. A different Mediator may produce a different waveform. Leave the module disconnected while these checks are outstanding.

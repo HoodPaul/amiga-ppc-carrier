@@ -22,7 +22,7 @@ A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** 
 
 **FIT ONE ONLY** refers to the two clock paths. Use one 0603 zero-ohm resistor at R8 or LK1. The [assembly notes](Amiga-PPC-v1.0/Assembly/Assembly-notes.txt) also cover a manual solder bridge at the selected position. Never close both links. With both open there is no module clock. Disconnect power and remove the carrier and module before changing options.
 
-**C35 is a provisional 15 pF C0G capacitor** at the CLKOUT feedback pin (U2 pin 8) on the buffered assembly. Validate the phase under load before considering a different value. Leave C32, C33 and C34 empty in both assemblies. Identify this layout by the four-line legend next to the fan opening. Earlier Rev 1.0 files use different assembly defaults. Keep each release together.
+**C35 is a provisional 15 pF C0G capacitor** at the CLKOUT feedback pin (U2 pin 8) on the buffered assembly. Validate the phase under load before considering a different value. Leave C32, C33 and C34 empty in both assemblies. Identify this Rev 1.0 artwork by **AUX POWER REQUIRED** beside **J2 / FDD IN** and the four-line clock legend next to the fan opening. Earlier Rev 1.0 files use different assembly defaults. Keep each release together.
 
 The [clock routes](Amiga-PPC-v1.0/Reference/Clock-lengths.csv) stay on the front layer with no vias. The buffered input measures **65.983 mm** to REF and the output **46.290 mm** from CLK4 to J11. The direct route measures **119.196 mm**. Neither path has been timed on the hardware. See [electrical checks](REVIEW.md#electrical-checks) for test conditions.
 
