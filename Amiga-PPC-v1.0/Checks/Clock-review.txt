@@ -5,7 +5,7 @@ The four-sheet schematic passed ERC. The default PCB, the refilled board and a c
 
 B16 and J11.13 are the only original pin assignments changed from the published copper-link board. The PCB outline, fan and bracket fixings, connector locations and test points are unchanged. Of the 56 PCI routes, only CLK, INTB# and INTD# changed. The length comparison in Reference uses the preceding unrotated PLL draft, counting each physical segment once.
 
-The routing and mechanical geometry match the previous dual-mode layout. The recommended population is now buffered.
+The PCI routes and mechanical outline match the previous dual-mode layout. C1 and C2 have moved and rotated, with local changes to the fused 12 V feed and two ground vias. The recommended population is buffered.
 
 Bare PCB   J1 B16 and J11.13 are isolated.
 Passive    Fit LK1 only in the clock group. Direct B16 to J11.13 measures 119.196 mm. The unfitted U2.1 branch is 2.203 mm.
@@ -16,7 +16,7 @@ Lengths use front copper centrelines from the upper edge of the B16 contact to t
 Assembly and fabrication files
 Passive stencil    44 SMT placements, 196 top apertures and 26 rear.
 Buffered stencil   47 SMT placements, 208 top apertures and 26 rear.
-Both use the same three through-hole headers. Checks compare the clock pad nets, variant flags and paste apertures. All 11 files in the shared bare-board ZIP match Fabrication.
+Both use the same three through-hole headers. Checks compare the clock pad nets, variant flags and paste apertures. All 11 files in the shared bare-board ZIP match Fabrication. Each combined 13-file ZIP adds its own two paste plots. Both sets were checked against the component placements and pad maps.
 
 Before use
 Confirm the mechanical fit and clearance under the module. Validate power sequence, loaded rails, clock level, timing and reset on hardware. A passive assembly requires a verified 3.3 V clock at the module. The buffered assembly still requires a measured timing and startup check. C35 must be checked with a representative load. The 15 pF trial value gives no guaranteed phase advance. No signal-integrity simulation or hardware test is implied.

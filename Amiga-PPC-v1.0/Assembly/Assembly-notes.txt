@@ -5,10 +5,12 @@ FIT ONE CLOCK PATH ONLY
 
 1. Buffered (recommended)
    Fit U2, R8, C31 and C35. Leave LK1 and C32 to C34 empty.
+   For a combined set of Gerbers, drills and paste use Amiga-PPC-Rev1.0-Buffered-Gerbers-Paste.zip.
    Use BOM-upload.csv, SMT-placement.csv and both stencil files in Paste/.
    There are 18 BOM lines, 47 surface-mount parts (34 top, 13 bottom) and three through-hole headers.
 2. Unbuffered (passive alternative)
    Fit LK1 only in the clock group. Omit U2, R8 and C31 to C35.
+   For a combined set of Gerbers, drills and paste use Amiga-PPC-Rev1.0-Unbuffered-Gerbers-Paste.zip.
    Use Passive/BOM-upload-Passive.csv, Passive/SMT-placement-Passive.csv and both files in Passive/Paste/.
    There are 15 BOM lines, 44 surface-mount parts (31 top, 13 bottom) and the same three headers.
    Use this assembly only with a verified 3.3 V slot clock. LK1 passes the PCI clock directly to J11 pin 13.
@@ -44,6 +46,14 @@ https://www.digikey.co.uk/en/products/detail/walsin-technology-corporation/0603B
 KiCad-positions.csv combines SMT and header positions for buffered assembly only. Do not import it together with the split files. Pad-map.csv covers numbered pads of the buffered assembly. Clock-pad-map.csv covers both stencil options. Neither pad map is a placement list. Locations are absolute millimetres from the Gerber origin, with the carrier upper left at X40, Y-45. Positive Y points upwards. Bottom X positions are not mirrored. Check rotations, pick-up centres and underside convention against the assembler preview.
 
 Paste must be absent from the unused clock parts, PCI fingers, test points and through-hole headers. Suppress the unfitted parts explicitly if regenerating stencils. A raw KiCad plot can include apertures for parts marked DNP (do not populate).
+
+BOARD HANDLING AND ALIGNMENT
+
+Check the layout before using a stencil. C1 and C2 now lie parallel to the top edge, with their pad centres 7.10 mm inboard. Retire the old stencil and placement files for the vertical parts. The same TDK 22 uF parts fit both builds. Their 1.10 x 2.40 mm pads have a 2.10 mm gap.
+
+For manual assembly, support the bare carrier and fan plate, cut the three perforated tabs on the right before placing components and remove debris. Avoid flexing the carrier. For machine assembly, obtain the assembler's panel drawing first. Check clearance for U1 and C3, support for the fan plate, process rails, tooling holes and fiducials for both sides. The supplied outline has no SMT rails or optical fiducials.
+
+J2 pins 2 and 3, J5 pin 1 and J6 pin 1 connect directly to both ground planes. Allow for heat sinking and check solder wetting and hole fill.
 
 COMMON PARTS AND PRE-POWER CHECKS
 

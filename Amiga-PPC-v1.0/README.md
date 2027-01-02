@@ -22,7 +22,7 @@ A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** 
 
 **FIT ONE ONLY** refers to the two clock paths. Use one 0603 zero-ohm resistor at R8 or LK1. The [assembly notes](Assembly/Assembly-notes.txt) also cover a manual solder bridge at the selected position. Never close both links. With both open there is no module clock. Disconnect power and remove the carrier and module before changing options.
 
-**C35 is a provisional 15 pF C0G capacitor** at the CLKOUT feedback pin (U2 pin 8) on the buffered assembly. Validate the phase under load before considering a different value. Leave C32, C33 and C34 empty in both assemblies. Identify this Rev 1.0 artwork by **AUX POWER REQUIRED** beside **J2 / FDD IN** and the four-line clock legend next to the fan opening. Earlier Rev 1.0 files use different assembly defaults. Keep each release together.
+**C35 is a provisional 15 pF C0G capacitor** at the CLKOUT feedback pin (U2 pin 8) on the buffered assembly. Validate the phase under load before considering a different value. Leave C32, C33 and C34 empty in both assemblies. Look for **AUX POWER REQUIRED** beside J2 and **C1 and C2 parallel to the top edge**. Earlier Rev 1.0 boards have different capacitor positions or clock options. Use the Gerbers, stencils and placements from the same download.
 
 The [clock routes](Reference/Clock-lengths.csv) stay on the front layer with no vias. The buffered input measures **65.983 mm** to REF and the output **46.290 mm** from CLK4 to J11. The direct route measures **119.196 mm**. Neither path has been timed on the hardware. See [electrical checks](REVIEW.md#electrical-checks) for test conditions.
 
@@ -34,10 +34,12 @@ The [clock routes](Reference/Clock-lengths.csv) stay on the front layer with no 
 | Edit the design | Extract the package and open [Amiga-PPC.kicad_pro](KiCad/Amiga-PPC.kicad_pro) in KiCad 10. Keep the local symbols, footprints and models together. Sheet 4 covers the clock. Crosses mark parts omitted from the buffered build. |
 | Review the circuit | [Schematic](Assembly/Schematic.pdf) · [Pin map](Reference/Amiga-PPC-PinMap.csv) · [Signal pairs](Reference/SignalPairs.csv) · [Track lengths](Reference/Route-lengths.csv) · [Layer plots](Checks/Plot-review.pdf) |
 | Compare the parts | [Clock option differences](Assembly/PLL-option-BOM.csv) · [Silkscreen](Reference/Silkscreen.pdf) · [Hardware for two](Assembly/Hardware-for-two.csv) · [Three through-hole headers](Assembly/Through-hole-headers.csv) |
-| **Buffered (recommended)** | [BOM](Assembly/BOM.csv) · [Assembly upload](Assembly/BOM-upload.csv) · [Stencil](Assembly/Paste/) · [47 SMT placements](Assembly/SMT-placement.csv) |
-| Unbuffered (secondary) | [BOM](Assembly/Passive/BOM-Passive.csv) · [Assembly upload](Assembly/Passive/BOM-upload-Passive.csv) · [Stencil](Assembly/Passive/Paste/) · [44 SMT placements](Assembly/Passive/SMT-placement-Passive.csv) |
+| **Buffered (recommended)** | [BOM](Assembly/BOM.csv) · [Assembly upload](Assembly/BOM-upload.csv) · [**Gerbers + both paste layers**](Amiga-PPC-Rev1.0-Buffered-Gerbers-Paste.zip) · [Paste only](Assembly/Paste/) · [47 SMT placements](Assembly/SMT-placement.csv) |
+| Unbuffered (secondary) | [BOM](Assembly/Passive/BOM-Passive.csv) · [Assembly upload](Assembly/Passive/BOM-upload-Passive.csv) · [**Gerbers + both paste layers**](Amiga-PPC-Rev1.0-Unbuffered-Gerbers-Paste.zip) · [Paste only](Assembly/Passive/Paste/) · [44 SMT placements](Assembly/Passive/SMT-placement-Passive.csv) |
 | Obtain a bare-board quotation | Send the [Gerbers and drills](Amiga-PPC-Rev1.0-PLL-option-Gerbers.zip) with the [fabricator notes](Fabricator-notes.txt). The same bare board serves both options. The ZIP excludes paste and placement files. |
 | Verify the files | [Clock checks](Checks/Clock-review.txt) · [Buffered ERC](Checks/ERC.txt) · [Buffered DRC](Checks/DRC-refill.txt) · [Unbuffered ERC](Checks/ERC-passive-model.txt) · [Unbuffered DRC](Checks/DRC-passive-model.txt) · [SHA-256 checksums](SHA256SUMS.txt) |
+
+**For a stencil or assembly quotation**, choose the buffered or unbuffered ZIP above. Each contains the same 11 bare-board files plus one front and one rear paste Gerber. Send the matching BOM and placement CSVs separately for assembly. The two front stencils differ at the clock components. See [handling and assembly checks](REVIEW.md#fabrication-and-assembly-checks) for panel rails, alignment and the top edge.
 
 The [Mouser](Assembly/Mouser-two-carriers.csv) and [DigiKey](Assembly/DigiKey-two-carriers.csv) lists each cover **one buffered and one unbuffered prototype**. Use either supplier list for the pair. The two variants share a bare board. Keep each stencil with its own placement file. A raw KiCad paste export can include empty sites.
 

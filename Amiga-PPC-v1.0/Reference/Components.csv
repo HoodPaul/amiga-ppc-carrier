@@ -9,8 +9,8 @@ R5,4k7,Review,Resistor_SMD:R_0603_1608Metric,Proposed idle bias. Verify module p
 J2,TE 171826-4,Review,Artwork:TE_171826-4_FDD_1x04_P2.50mm_Horizontal,"FDD Berg, horizontal. 171822-4 plug, 20 AWG. Check 1 +5 V, 2/3 GND, 4 +12 V. Expected lead from pin 1 is RED BLK BLK YEL. Verify independently."
 F1,2.5 A fast,Review,Fuse:Fuse_1206_3216Metric,Provisional 32 V DC minimum. Check inrush and clearing rating.
 U1,OKL-T/6-W12P-C,Review,Artwork:Murata_OKL_T6_P83,P suffix positive logic. P83 per Fig 3. Verify sample. Reflow only.
-C1,22u / 25V,Review,Capacitor_SMD:C_1210_3225Metric,X7R. Verify effective capacitance at working voltage.
-C2,22u / 25V,Review,Capacitor_SMD:C_1210_3225Metric,X7R. Verify effective capacitance at working voltage.
+C1,22u / 25V,Review,Artwork:C_1210_TDK_CGA6P_3225Metric,X7R. Verify effective capacitance at working voltage.
+C2,22u / 25V,Review,Artwork:C_1210_TDK_CGA6P_3225Metric,X7R. Verify effective capacitance at working voltage.
 C3,10u / 10V,Review,Capacitor_SMD:C_0805_2012Metric,X7R. Verify effective capacitance at working voltage.
 C4,100n / 16V,Review,Capacitor_SMD:C_0805_2012Metric,X7R. Verify effective capacitance at working voltage.
 C5,100n / 16V,Review,Capacitor_SMD:C_0805_2012Metric,X7R. Verify effective capacitance at working voltage.
