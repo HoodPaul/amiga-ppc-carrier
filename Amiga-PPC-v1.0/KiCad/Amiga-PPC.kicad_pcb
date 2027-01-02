@@ -1718,11 +1718,11 @@
 	(footprint "Artwork:C_1210_TDK_CGA6P_3225Metric"
 		(layer "F.Cu")
 		(uuid "1452c302-dd45-4fd6-9b95-9d7d574ef234")
-		(at 140.95 52.1 180)
+		(at 141.5 53.05 90)
 		(descr "TDK CGA6P3X7R1E226M250AB 1210, PA 2.10 mm, PB 1.10 mm, PC 2.40 mm")
 		(tags "capacitor")
 		(property "Reference" "C1"
-			(at -0.25 -2.8 0)
+			(at 6.35 0 0)
 			(layer "F.SilkS")
 			(uuid "d6e5d714-f49d-4906-9ee8-49a66ecee234")
 			(effects
@@ -1733,7 +1733,7 @@
 			)
 		)
 		(property "Value" "22u / 25V"
-			(at 0 2.3 180)
+			(at 0 2.3 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "809e7231-53f3-4fbc-8b92-c623187855bd")
@@ -1745,7 +1745,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f7faa2b0-0647-408a-859d-42565f803795")
@@ -1756,7 +1756,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "975b0d55-e7e8-4720-a6f8-cfff5cf9bbb3")
@@ -1767,7 +1767,7 @@
 			)
 		)
 		(property "Part" "CGA6P3X7R1E226M250AB"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "39c1ac33-b1b7-4920-8dcd-07da892ea4e4")
@@ -1779,7 +1779,7 @@
 			)
 		)
 		(property "Review" "X7R. Verify effective capacitance at working voltage."
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3943965b-895a-4676-8169-0546e930ea63")
@@ -1816,7 +1816,7 @@
 			(uuid "e6742b4e-1aa2-43f2-9971-f07ad9c85368")
 		)
 		(fp_text user "22u"
-			(at -0.25 -4.65 0)
+			(at -4.3 0 0)
 			(layer "F.SilkS")
 			(uuid "4519f1b0-0382-50fe-a3d8-9a2acf15aac1")
 			(effects
@@ -1827,7 +1827,7 @@
 			)
 		)
 		(fp_text user "25V"
-			(at -0.25 -6.5 0)
+			(at -6.15 0 0)
 			(layer "F.SilkS")
 			(uuid "17be33ad-e851-562b-ae20-cbc93ef870ff")
 			(effects
@@ -1838,7 +1838,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "710e8131-e2b2-42cc-8f8a-006aac8fb571")
 			(effects
@@ -1849,7 +1849,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.6 0 180)
+			(at -1.6 0 90)
 			(size 1.1 2.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.227273)
@@ -1858,7 +1858,7 @@
 			(uuid "6f75e269-8285-4cd4-bbd1-f50804c06c83")
 		)
 		(pad "2" smd roundrect
-			(at 1.6 0 180)
+			(at 1.6 0 90)
 			(size 1.1 2.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.227273)
@@ -2055,11 +2055,11 @@
 	(footprint "Artwork:C_1210_TDK_CGA6P_3225Metric"
 		(layer "F.Cu")
 		(uuid "161e898b-1aff-42e3-b386-4fc0741b0bd5")
-		(at 145.95 52.1 0)
+		(at 145.299 53.05 90)
 		(descr "TDK CGA6P3X7R1E226M250AB 1210, PA 2.10 mm, PB 1.10 mm, PC 2.40 mm")
 		(tags "capacitor")
 		(property "Reference" "C2"
-			(at 0 2.8 0)
+			(at 6.35 0 0)
 			(layer "F.SilkS")
 			(uuid "86bb9dac-31f8-4242-b6e7-acca75149864")
 			(effects
@@ -2070,7 +2070,7 @@
 			)
 		)
 		(property "Value" "22u / 25V"
-			(at 0 2.3 0)
+			(at 0 2.3 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "492d544a-18a4-41c8-95f0-4490ae8c592b")
@@ -2082,7 +2082,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dde8a20d-65d3-4001-94a8-8b3c0fae9533")
@@ -2093,7 +2093,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "83054f79-e86c-4f3e-8ebf-b02533864ca2")
@@ -2104,7 +2104,7 @@
 			)
 		)
 		(property "Part" "CGA6P3X7R1E226M250AB"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3c9467db-e7f1-498c-bc7f-1e8f3667627e")
@@ -2116,7 +2116,7 @@
 			)
 		)
 		(property "Review" "X7R. Verify effective capacitance at working voltage."
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "4936b0fd-3fdd-459b-8dc2-65bf6c36922a")
@@ -2153,7 +2153,7 @@
 			(uuid "f0bf4516-e042-49cd-b543-bb70bae59d08")
 		)
 		(fp_text user "22u"
-			(at 0 4.65 0)
+			(at -4.3 0 0)
 			(layer "F.SilkS")
 			(uuid "8e9ce761-ad27-56a3-99a5-7d97de92d17e")
 			(effects
@@ -2164,7 +2164,7 @@
 			)
 		)
 		(fp_text user "25V"
-			(at 0 6.5 0)
+			(at -6.15 0 0)
 			(layer "F.SilkS")
 			(uuid "805e0ede-cd7a-558f-b5d5-b26338cb4b03")
 			(effects
@@ -2175,7 +2175,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "96ab55fb-0d57-4b22-8f4a-f26a6a21f7f4")
 			(effects
@@ -2186,7 +2186,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.6 0 0)
+			(at -1.6 0 90)
 			(size 1.1 2.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.227273)
@@ -2195,7 +2195,7 @@
 			(uuid "df51b891-5f36-48b6-926b-949ec7967a7d")
 		)
 		(pad "2" smd roundrect
-			(at 1.6 0 0)
+			(at 1.6 0 90)
 			(size 1.1 2.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.227273)
@@ -39442,8 +39442,8 @@
 		(uuid "be9f0faf-23b5-5e15-8904-cbb6314503da")
 	)
 	(gr_rect
-		(start 138.45 50.55)
-		(end 148.45 53.65)
+		(start 139.82 50.55)
+		(end 146.98 55.55)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -39484,8 +39484,8 @@
 		(uuid "67ce5ed9-8f52-5a60-afc0-78965fc9f945")
 	)
 	(gr_line
-		(start 143.45 50.55)
-		(end 143.45 53.65)
+		(start 143.4 50.55)
+		(end 143.4 55.55)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -45739,8 +45739,8 @@
 		(uuid "0bb950cd-3f13-42fb-9d91-34fb5198f9f3")
 	)
 	(segment
-		(start 147.55 52.1)
-		(end 147.55 50.2)
+		(start 145.299 51.45)
+		(end 145.299 49.65)
 		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
@@ -46139,8 +46139,8 @@
 		(uuid "8b96fd61-091b-430e-951e-7e3b8121a882")
 	)
 	(segment
-		(start 139.35 52.1)
-		(end 139.35 50.2)
+		(start 141.5 51.45)
+		(end 141.5 49.65)
 		(width 0.35)
 		(layer "F.Cu")
 		(net "/GND")
@@ -46843,7 +46843,7 @@
 		(uuid "58297f06-09bb-40de-ad6d-324e7fefff1c")
 	)
 	(via
-		(at 147.55 50.2)
+		(at 145.299 49.65)
 		(size 0.5)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
@@ -47147,7 +47147,7 @@
 		(uuid "d140a3f2-5a94-406f-9d86-17671dba1ac1")
 	)
 	(via
-		(at 139.35 50.2)
+		(at 141.5 49.65)
 		(size 0.5)
 		(drill 0.25)
 		(layers "F.Cu" "B.Cu")
@@ -50252,15 +50252,15 @@
 	)
 	(segment
 		(start 138.4 56.25)
-		(end 142.55 52.1)
+		(end 139.9 56.25)
 		(width 1.32)
 		(layer "F.Cu")
 		(net "/Power and cooling/FUSED_12")
 		(uuid "06d56167-2089-5b86-b005-2549ceaca54b")
 	)
 	(segment
-		(start 142.55 52.1)
-		(end 144.35 52.1)
+		(start 139.9 56.25)
+		(end 141.5 54.65)
 		(width 1.32)
 		(layer "F.Cu")
 		(net "/Power and cooling/FUSED_12")
@@ -50275,52 +50275,44 @@
 		(uuid "513dede0-62e8-59e7-98c3-e4e4f6fd2d5b")
 	)
 	(segment
-		(start 144.35 52.1)
-		(end 144.35 50.55)
+		(start 141.5 54.65)
+		(end 145.299 54.65)
 		(width 1.32)
 		(layer "F.Cu")
 		(net "/Power and cooling/FUSED_12")
 		(uuid "56126af1-7d0d-5439-882b-43ce7edb17d7")
 	)
 	(segment
-		(start 144.35 50.55)
-		(end 146.522 48.378)
+		(start 145.299 54.65)
+		(end 151.571 48.378)
 		(width 1.32)
 		(layer "F.Cu")
 		(net "/Power and cooling/FUSED_12")
 		(uuid "6719241d-5dbc-5eae-abdc-b2d744916986")
 	)
 	(segment
-		(start 146.522 48.378)
-		(end 151.571 48.378)
-		(width 1.32)
+		(start 137 48.75)
+		(end 137 50.15)
+		(width 0.55)
 		(layer "F.Cu")
 		(net "/Power and cooling/FUSED_12")
 		(uuid "6795c741-e3f0-5635-8d94-3248d5d1feb1")
 	)
 	(segment
-		(start 137 48.75)
-		(end 142.55 48.75)
+		(start 137 50.15)
+		(end 141.5 54.65)
 		(width 0.55)
 		(layer "F.Cu")
 		(net "/Power and cooling/FUSED_12")
 		(uuid "6dfd979d-6bf8-58f2-a915-55695c37ccc1")
 	)
 	(segment
-		(start 142.55 48.75)
-		(end 144.35 50.55)
-		(width 0.55)
-		(layer "F.Cu")
-		(net "/Power and cooling/FUSED_12")
-		(uuid "aa90279c-edfc-586f-97f6-c2d635fde34b")
-	)
-	(segment
-		(start 138.4 56.25)
+		(start 139.9 56.25)
 		(end 140.6 56.25)
 		(width 0.55)
 		(layer "F.Cu")
 		(net "/Power and cooling/FUSED_12")
-		(uuid "f2b2abf5-7323-5d68-9e0a-f0f532196473")
+		(uuid "aa90279c-edfc-586f-97f6-c2d635fde34b")
 	)
 	(via
 		(at 68.25 58.45)

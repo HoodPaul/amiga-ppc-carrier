@@ -25,10 +25,10 @@ C23,1,3V3_A45,133.485,-133.325,bottom,Yes
 C23,2,/GND,133.485,-131.775,bottom,Yes
 C24,1,3V3_A53,143.645,-133.325,bottom,Yes
 C24,2,/GND,143.645,-131.775,bottom,Yes
-C1,1,/Power and cooling/FUSED_12,142.55,-52.1,top,Yes
-C1,2,/GND,139.35,-52.1,top,Yes
-C2,1,/Power and cooling/FUSED_12,144.35,-52.1,top,Yes
-C2,2,/GND,147.55,-52.1,top,Yes
+C1,1,/Power and cooling/FUSED_12,141.5,-54.65,top,Yes
+C1,2,/GND,141.5,-51.45,top,Yes
+C2,1,/Power and cooling/FUSED_12,145.299,-54.65,top,Yes
+C2,2,/GND,145.299,-51.45,top,Yes
 C3,1,/PMC_3V3,163.5,-49.95,top,Yes
 C3,2,/GND,163.5,-48.05,top,Yes
 C4,1,/PMC_3V3,195.95,-75.6,top,Yes

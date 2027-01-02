@@ -24,7 +24,7 @@ A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** 
 
 **C35 is a provisional 15 pF C0G capacitor** at the CLKOUT feedback pin (U2 pin 8) on the buffered assembly. Validate the phase under load before considering a different value. Leave C32, C33 and C34 empty in both assemblies.
 
-**Check the layout before assembly.** Look for **AUX POWER REQUIRED** below J2 on the front and beside its pin labels on the back. C1 and C2 run parallel to the top edge. The ground pins of J2, J5 and J6 have thermal reliefs. The centres of U1 and C3 are 7.95 mm and 4.00 mm from the top edge respectively. Front stencils made before U1 and C3 moved will put paste in the wrong place. This silkscreen update keeps the same pad positions as the thermal relief layout. Use the board, stencil and placement files from the same download.
+**Match the front stencil to the board.** Several layouts carry the Rev 1.0 marking. In this download C1 and C2 sit vertically, with both centres 8.05 mm below the top edge. The [12 V feed from C2 to U1](Reference/Top-Routing.pdf) is a single 45° trace. Earlier front stencils and placement files will misalign the capacitors. Use the files in this download for your chosen clock option.
 
 The [clock routes](Reference/Clock-lengths.csv) stay on the front layer with no vias. The buffered input measures **65.983 mm** to REF and the output **46.290 mm** from CLK4 to J11. The direct route measures **119.196 mm**. Neither path has been timed on the hardware. See [electrical checks](REVIEW.md#electrical-checks) for test conditions.
 
@@ -34,7 +34,7 @@ The [clock routes](Reference/Clock-lengths.csv) stay on the front layer with no 
 | --- | --- |
 | Check the bracket and PrPMC | Print the [four-page fit check](Amiga-PPC-Rev1.0-Fit-Check.pdf) on landscape A4 at 100%. Verify both 50 mm scales on each page. Use the [fixing coordinates](Reference/Hardware-pads.csv) alongside it. |
 | Edit the design | Extract the package and open [Amiga-PPC.kicad_pro](KiCad/Amiga-PPC.kicad_pro) in KiCad 10. Keep the local symbols, footprints and models together. Sheet 4 covers the clock. Crosses mark parts omitted from the buffered build. |
-| Review the circuit | [Schematic](Assembly/Schematic.pdf) · [Pin map](Reference/Amiga-PPC-PinMap.csv) · [Signal pairs](Reference/SignalPairs.csv) · [Track lengths](Reference/Route-lengths.csv) · [Layer plots](Checks/Plot-review.pdf) |
+| Review the circuit | [Schematic](Assembly/Schematic.pdf) · [Pin map](Reference/Amiga-PPC-PinMap.csv) · [Signal pairs](Reference/SignalPairs.csv) · [Track lengths](Reference/Route-lengths.csv) · [Layer plots](Checks/Plot-review.pdf) · [Power routing](Reference/Top-Routing.png) |
 | Compare the parts | [Clock option differences](Assembly/PLL-option-BOM.csv) · [Silkscreen](Reference/Silkscreen.pdf) · [Hardware for two](Assembly/Hardware-for-two.csv) · [Three through-hole headers](Assembly/Through-hole-headers.csv) |
 | **Buffered (recommended)** | [BOM](Assembly/BOM.csv) · [Assembly upload](Assembly/BOM-upload.csv) · [**Gerbers + both paste layers**](Amiga-PPC-Rev1.0-Buffered-Gerbers-Paste.zip) · [Paste only](Assembly/Paste/) · [47 SMT placements](Assembly/SMT-placement.csv) |
 | Unbuffered (secondary) | [BOM](Assembly/Passive/BOM-Passive.csv) · [Assembly upload](Assembly/Passive/BOM-upload-Passive.csv) · [**Gerbers + both paste layers**](Amiga-PPC-Rev1.0-Unbuffered-Gerbers-Paste.zip) · [Paste only](Assembly/Passive/Paste/) · [44 SMT placements](Assembly/Passive/SMT-placement-Passive.csv) |

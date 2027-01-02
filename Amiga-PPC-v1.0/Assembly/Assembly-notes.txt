@@ -49,13 +49,15 @@ Paste must be absent from the unused clock parts, PCI fingers, test points and t
 
 BOARD HANDLING AND ALIGNMENT
 
-Check the layout before using a stencil. C1 and C2 now lie parallel to the top edge, with their pad centres 7.10 mm inboard. U1 and C3 have moved 0.50 mm down. Their centres are now 7.95 mm and 4.00 mm below the top edge respectively (placement Y -52.950 and -49.000 mm). Retire front stencils and placement files that predate the U1 and C3 move. The new power legends on both faces do not change paste or placement. The same TDK 22 uF parts fit both builds. Their 1.10 x 2.40 mm pads have a 2.10 mm gap.
+Use the new front stencil and placement file for the chosen build. Older Rev 1.0 front stencils will misalign C1 and C2. Check for two vertical 1210 parts with their ground pads at the top and fused 12 V pads at the bottom. Both centres are 8.05 mm below the top edge. The nearest pads are 5.90 mm inboard. Both builds use the same TDK 22 uF capacitors with 1.10 x 2.40 mm lands and a 2.10 mm gap.
+
+In the placement files, C1 is at X 141.500 mm and C2 at X 145.299 mm, both at Y -53.050 mm and 90 degrees. U1 and C3 remain 7.95 mm and 4.00 mm from the top edge respectively (placement Y -52.950 and -49.000 mm). See Reference/Top-Routing.pdf for the change from the horizontal layout.
 
 For manual assembly, support the bare carrier and fan plate, cut the three perforated tabs on the right before placing components and remove debris. Avoid flexing the carrier. For machine assembly, obtain the assembler's panel drawing first. Check clearance for U1 and C3, support for the fan plate, process rails, tooling holes and fiducials for both sides. The supplied outline has no SMT rails or optical fiducials.
 
 U1 ASSEMBLY WITH SOLDER PASTE AND HOT AIR
 
-Fit U1 (Murata OKL-T/6-W12P-C) before the through-hole headers. For prototype assembly, use a hot air station with board preheating if you can control and verify the reflow profile. An oven is also suitable. The 12 joints are under the module, so an iron alone will not reliably reach them.
+Fit U1 (Murata OKL-T/6-W12P-C) before the through-hole headers. If hand soldering C1 and C2, fit them once U1 has cooled. Check the nominal 2.40 mm gap between the C2 pads and U1 body. For prototype assembly, use a hot air station with board preheating if you can control and verify the reflow profile. An oven is also suitable. The 12 joints are under the module, so an iron alone will not reliably reach them.
 
 1. Print solder paste on all 12 U1 lands with the matching front stencil. Check for even deposits and bridges. Align pin 1 with the dot on the PCB.
 2. Support the board and preheat it evenly from below. Use gentle, even airflow over the module to avoid disturbing parts on U1 or nearby components.
