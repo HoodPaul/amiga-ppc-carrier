@@ -9,9 +9,32 @@ Record the board revision, assembly option, host, slot, test conditions and resu
 
 ## Electrical checks
 
+### PCI bridge compatibility
+
+The target is a **32-bit, 33 MHz** PCI slot on the Elbox Mediator PCI 4000 MK-IV with the 4000Di 3V busboard. The [PRPMC8005E-1259 is a 33 MHz module](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf#page=16). Rev 1.0 grounds M66EN at J1 B49 and J12 pin 47.
+
+The [PrPMC800 manual](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf#page=45) specifies **3.3 V or 5 V PCI signalling** for the Harrier address, data and control lines. These connect directly to the slot. **CLK at J11 pin 13 is 3.3 V only.** U2 conditions only CLK. The [Elbox 3V designation](https://www.elbox.com/news_15_12_16.html) confirms a 3.3 V power rail. Check the actual slot signalling supply (VIO) and clock waveform separately.
+
+| Host bridge | Rev 1.0 status |
+| --- | --- |
+| Mediator PCI 4000 MK-IV with 4000Di 3V busboard | Primary development system. Neither clock assembly has been tested. |
+| Other Elbox Mediators | Untested. Check the specific busboard, slot key, VIO, clock and available clearance. |
+| Firebird | Untested. Confirm firmware, PCI library and DMA support on the actual system. |
+| Prometheus-Resurrector with FireStorm | Untested. The [project documents DMA and PCI bridge support](https://github.com/shanshe/Prometheus-Resurrector). Firmware support does not establish VIO or CLK levels. |
+| Original Matay Prometheus | Untested. The [PowerPCAmiga developers flag missing DMA in the original firmware](https://github.com/Sakura-IT/PowerPCAmiga/issues/5). Check the firmware and software requirements before considering a build. |
+
+### Non-Monarch mode
+
+Leave **J12 pin 64 (MONARCH#)** open. The [module's internal pull-up](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf#page=44) selects non-Monarch mode. The Amiga host enumerates the PCI bus and handles interrupts. [Grounding pin 64](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf#page=50) would select the PrPMC as system controller and could cause a conflict. [J12 pin 23 carries AD24](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf#page=49) and must never be strapped to ground.
+
+With the carrier out of the slot, all power disconnected and the PrPMC removed, check the [pin map](Reference/Amiga-PPC-PinMap.csv) against the bare board.
+
+- [ ] Confirm J12 pin 64 is isolated from adjacent ground pin 63.
+- [ ] Confirm continuity from J12 pin 23 to J1 A25 and check that AD24 is clear of ground.
+
 ### Clock selection
 
-The [PrPMC800 manual, PDF page 45](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf#page=45) specifies a **3.3 V-only PCI clock** at P11 pin 13, which mates with J11 pin 13. The other PCI I/O supports 3.3 V and 5 V signalling. U2 affects CLK only. The slot key, oscillator marking, logic chip supplies and Mediator 3V label do not establish the B16 waveform.
+Use the **buffered assembly first**. Only use the unbuffered link after verifying a 3.3 V-compatible slot clock. The slot key, oscillator marking and logic chip supplies cannot establish the B16 waveform.
 
 - [ ] Establish the actual slot key and VIO. Arrange an oscilloscope check of B16 and the receiver end at J11 pin 13 using a suitable load and low-capacitance probe. A multimeter cannot establish clock peaks, overshoot, duty cycle or timing. Keep the processor off until the clock and power are verified.
 - [ ] With all power removed, check both link footprints on the bare PCB. The [bare-board netlist](Checks/Amiga-PPC.d356) must keep CLK_IN, CLK_PMC and the PLL output separate. The 0603 pads need no track cutting.
@@ -52,7 +75,7 @@ Use the current [signal pairs](Reference/SignalPairs.csv), [connector map](Refer
 - [ ] **Check the Mediator's 32-bit slot.** REQ64# runs from A60 to J11 pin 64 and ACK64# from B60 to J12 pin 61. The [PrPMC800 manual, page 43 of the PDF](https://www.artisantg.com/info/Emerson_Motorola_PrPMC8005E_1259_Manual_202021817545.pdf#page=43) requires the baseboard to provide PCI pull-ups. On this direct connection, the [PCI host provides them](https://ics.uci.edu/~iharris/ics216/pci/PCI_22.pdf#page=124). [PCI 2.2 §4.4.3.4](https://ics.uci.edu/~iharris/ics216/pci/PCI_22.pdf#page=172) rules out adding them to the carrier on this bus.
   - Unplug the mains, remove the PCI cards and confirm the rails have discharged. Measure resistance from A60 to A59 and B60 to B59 on the empty slot. Both reference pins are VIO. Do not assume VIO is 5 V.
   - Record the readings. Parallel paths can affect them. Investigate an open circuit or near short before fitting the PrPMC. A resistance reading alone cannot verify reset timing. REQ64# must be high when RST# rises for a 32-bit slot. Check the idle level of ACK64# as well.
-- [ ] Review ACK64# and REQ64# inside G2, the VIO crossing at the PCI edge, return paths, JTAG bias R2 to R5, non-monarch mode at P12 pin 64 and direct reset from A15 to P12 pin 13. Check how reset behaves if J2 power is late or lost. U1 PGOOD is unused.
+- [ ] Review ACK64# and REQ64# inside G2, the VIO crossing at the PCI edge, return paths, JTAG bias R2 to R5 and direct reset from A15 to P12 pin 13. Check how reset behaves if J2 power is late or lost. U1 PGOOD is unused.
 - [ ] Check J2 polarity, U1 orientation and P suffix, 2.18 kΩ trim resistor R6, C1 and C2 under bias, all nine J12 supply contacts and separation of the fixed slot and local 3.3 V rails. Verify the D1 cathode at pad 1, footprints and [parts list](Assembly/BOM.csv). The 47 nF parts ordered for C6 to C30 are rated at 50 V against a 16 V schematic callout.
 - [ ] **U1 and R6.** The 12 pad centres match the [Murata P83 drawing, figure 3](https://www.murata.com/-/media/webrenewal/products/power/datasheet/okl-t6-w12.ashx?cvid=20200224053011000000&la=en-sg#page=11). The nine 1.15 mm square pads and three 1.90 × 4.16 mm pads are within its limits. Confirm pin 1 on the part before reflow. Murata specifies [2.18 kΩ for 3.3 V](https://www.murata.com/-/media/webrenewal/products/power/datasheet/okl-t6-w12.ashx?cvid=20200224053011000000&la=en-sg#page=13) and [no output overvoltage protection](https://www.murata.com/-/media/webrenewal/products/power/datasheet/okl-t6-w12.ashx?cvid=20200224053011000000&la=en-sg#page=3). A solder bridge across R6 can cause damaging overvoltage. The output with a shorted trim resistor is unspecified.
 - [ ] Review the **2.5 A fast fuse F1** against inrush, the shared J6 load, Berg contacts, cable rating, PCB current capacity and fault protection. The [Murata data sheet](https://www.murata.com/-/media/webrenewal/products/power/datasheet/okl-t6-w12.ashx?cvid=20200224053011000000&la=en-sg#page=3) lists a 10 A external input fuse. U1 has a 6 A output rating. Neither figure establishes the carrier's safe continuous load. Retain the specified protection pending a full review.
