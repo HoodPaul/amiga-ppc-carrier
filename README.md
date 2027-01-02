@@ -43,7 +43,11 @@ The [clock routes](Amiga-PPC-v1.0/Reference/Clock-lengths.csv) stay on the front
 
 **For a stencil or assembly quotation**, choose the buffered or unbuffered ZIP above. Each contains the same 11 bare-board files plus one front and one rear paste Gerber. Send the matching BOM and placement CSVs separately for assembly. The two front stencils differ at the clock components. See [handling and assembly checks](REVIEW.md#fabrication-and-assembly-checks) for panel rails, alignment and the top edge.
 
-The [Mouser](Amiga-PPC-v1.0/Assembly/Mouser-two-carriers.csv) and [DigiKey](Amiga-PPC-v1.0/Assembly/DigiKey-two-carriers.csv) lists each cover **one buffered and one unbuffered prototype**. Use either supplier list for the pair. The two variants share a bare board. Keep each stencil with its own placement file. A raw KiCad paste export can include empty sites.
+The [Mouser](Amiga-PPC-v1.0/Assembly/Mouser-two-carriers.csv) and [DigiKey](Amiga-PPC-v1.0/Assembly/DigiKey-two-carriers.csv) lists each cover **one buffered and one unbuffered prototype**. Use either supplier list for the pair. Deduct any parts you source separately from Farnell. The two variants share a bare board. Keep each stencil with its own placement file. A raw KiCad paste export can include empty sites.
+
+The [Farnell UK parts list](Amiga-PPC-v1.0/Assembly/Farnell-UK.csv) covers the clock parts sourced from Farnell and the optional capacitors. The quantities are per board. Farnell supplies U2 as **2305-1DCG8** on cut tape. Use one 0 Ω link per board, at R8 or LK1.
+
+**Leave C32–C34 and C36 empty on both builds.** The 10 pF parts are spares for clock tests. The 47 µF and 100 µF polymer capacitors are alternatives for the same C36 pads. All optional rows have zero quantity in the [buffered](Amiga-PPC-v1.0/Assembly/BOM.csv) and [unbuffered](Amiga-PPC-v1.0/Assembly/Passive/BOM-Passive.csv) BOMs.
 
 ## Power and cooling
 
@@ -51,7 +55,7 @@ The [Mouser](Amiga-PPC-v1.0/Assembly/Mouser-two-carriers.csv) and [DigiKey](Amig
 
 Use the same switched PSU as the host. The Berg connector J2 supplies 12 V through F1 to the Murata U1 converter. Its local 3.3 V output feeds J12 and the optional U2. The PCI slot supplies the signalling voltage (VIO). The fixed slot 3.3 V rail stays separate from the local supply. Ground is common.
 
-**Fit C3 and leave C36 empty on both builds.** The [front pads](Amiga-PPC-v1.0/Reference/C36.png) marked `C36` and `100u OPT` to the right of C3 allow extra filtering on the local 3.3 V supply if [bench tests](REVIEW.md#bench-checks-after-fabrication) show a need. Both builds omit C36 from the stencils, placement files and supplier lists.
+**Fit C3 and leave C36 empty on both builds.** The [front pads](Amiga-PPC-v1.0/Reference/C36.png) marked `C36` and `100u OPT` to the right of C3 allow extra filtering on the local 3.3 V supply if [bench tests](REVIEW.md#bench-checks-after-fabrication) show a need. The assembly uploads, placement files and stencils omit C36.
 
 | Probe pads | Location | What to measure |
 | --- | --- | --- |

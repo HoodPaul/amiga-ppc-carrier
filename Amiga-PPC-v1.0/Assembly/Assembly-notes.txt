@@ -7,19 +7,19 @@ FIT ONE CLOCK PATH ONLY
    Fit U2, R8, C31 and C35. Leave LK1 and C32 to C34 empty.
    For a combined set of Gerbers, drills and paste use Amiga-PPC-Rev1.0-Buffered-Gerbers-Paste.zip.
    Use BOM-upload.csv, SMT-placement.csv and both stencil files in Paste/.
-   There are 18 BOM lines, 47 surface-mount parts (34 top, 13 bottom) and three through-hole headers.
+   There are 18 fitted BOM lines, 47 surface-mount parts (34 top, 13 bottom) and three through-hole headers.
 2. Unbuffered (passive alternative)
    Fit LK1 only in the clock group. Omit U2, R8 and C31 to C35.
    For a combined set of Gerbers, drills and paste use Amiga-PPC-Rev1.0-Unbuffered-Gerbers-Paste.zip.
    Use Passive/BOM-upload-Passive.csv, Passive/SMT-placement-Passive.csv and both files in Passive/Paste/.
-   There are 15 BOM lines, 44 surface-mount parts (31 top, 13 bottom) and the same three headers.
+   There are 15 fitted BOM lines, 44 surface-mount parts (31 top, 13 bottom) and the same three headers.
    Use this assembly only with a verified 3.3 V slot clock. LK1 passes the PCI clock directly to J11 pin 13.
 
 Both variants use the same bare PCB. During assembly, keep each board with its own parts, placements and stencil. Identify the variant on the packaging before handover. Never fit both R8 and LK1. Fitting both can connect two active drivers together. Omitting both leaves the PrPMC without a clock.
 
 C36 OPTIONAL OUTPUT CAPACITOR
 
-Fit C3 and leave C36 empty on both builds. Look for 100u OPT on the front to the right of C3. The BOMs, supplier lists, placements and stencils omit it.
+Fit C3 and leave C36 empty on both builds. Look for 100u OPT on the front to the right of C3. The full BOMs list both C36 options at zero quantity. The assembly uploads, placements and stencils omit it.
 
 Only consider hand-fitting C36 if bench tests show the local 3.3 V output needs extra filtering. Use a low-profile, polarised 6.3 V polymer capacitor in an EIA 3528 B case. Try 47 µF before 100 µF. Disconnect all power, remove the carrier and separate the PrPMC before soldering. Connect the positive terminal to pad 1 (+, PMC_3V3) and the negative terminal to pad 2 (GND). Keep C3 fitted. Inspect for shorts, then repeat the supply, start-up and load checks in REVIEW.md before fitting the module.
 
@@ -44,6 +44,10 @@ To change modes, disconnect every supply, remove the carrier and separate the pr
 PARTS AND PLACEMENTS
 
 BOM.csv covers the buffered build. Passive/BOM-Passive.csv covers the unbuffered build. Each BOM gives quantities for one or two of that same build. PLL-option-BOM.csv compares the clock groups. Hardware-for-two.csv covers the separate mechanical items, fans and modules.
+
+Farnell-UK.csv lists six sourcing references. Use the full BOM for all other parts. If you buy a part from Farnell, deduct it from the Mouser or DigiKey order. Farnell code 3262814 is Renesas 2305-1DCG8 on cut tape. Fit one link from code 9233130 at either R8 or LK1. Use 721980 for C35 on the buffered build only.
+
+Optional rows have zero quantity on both boards. The 10 pF clock loads (721967) are for testing only. For C36, 1135230 (47 µF) and 1658376 (100 µF) are alternatives for the same position. Keep all optional parts off the initial assemblies.
 
 Mouser-two-carriers.csv and DigiKey-two-carriers.csv are alternative shopping lists for ONE BUFFERED AND ONE PASSIVE board. Select one supplier list only. Each includes a total of two 0 ohm resistors, one U2, one C31 and one C35. Deduct parts already held and check stock, price, packaging and minimum order quantities before purchase.
 C31 in the main BOM and Mouser list is Samsung CL10B104JB8NNND. The DigiKey list uses the cut-tape alternative Walsin 0603B104J500CT (1292-1391-1-ND) because the Samsung ordering code there is reel-only. Both are 100 nF, 50 V, 5%, X7R, 0603. Use one part only. Agree any substitution with the assembler.
