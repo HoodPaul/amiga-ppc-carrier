@@ -7504,7 +7504,7 @@
 				)
 			)
 		)
-		(property "Review" "P suffix positive logic. P83 per Fig 3. Verify sample. Reflow only."
+		(property "Review" "P suffix positive logic. P83 per Fig 3. Verify sample. Reflow with solder paste. Controlled hot air with board preheat is an option. See assembly notes."
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -44862,7 +44862,7 @@
 		)
 	)
 	(gr_text "AUX POWER REQUIRED"
-		(at 123.1 59.1 0)
+		(at 105 64.4 0)
 		(layer "F.SilkS")
 		(uuid "c32b69d6-0a34-49da-b398-c331957d6964")
 		(effects
@@ -44884,7 +44884,7 @@
 		)
 	)
 	(gr_text "12V IN / 3.3V OUT"
-		(at 142 69.95 0)
+		(at 105 67 0)
 		(layer "F.SilkS")
 		(uuid "dd5751ce-7013-5563-b2e0-daf33c3f605b")
 		(effects
@@ -44895,7 +44895,7 @@
 		)
 	)
 	(gr_text "NO SLOT 3V3"
-		(at 142 73.05 0)
+		(at 105 69.6 0)
 		(layer "F.SilkS")
 		(uuid "7398d766-0748-5a1e-9122-7d666f9d852a")
 		(effects
@@ -44994,7 +44994,7 @@
 		)
 	)
 	(gr_text "PrPMC / 32-bit PCI"
-		(at 105 71.5 0)
+		(at 80 97.5 90)
 		(layer "F.SilkS")
 		(uuid "c677d823-0c75-5d22-9f37-20f58d8e645f")
 		(effects
@@ -45272,6 +45272,18 @@
 		(at 105.05 59.1 0)
 		(layer "B.SilkS")
 		(uuid "15243fe7-d118-57bd-bda9-0d43d816e59a")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "AUX POWER REQUIRED"
+		(at 119.75 52.5 0)
+		(layer "B.SilkS")
+		(uuid "7ac0efc6-3b4c-5f6f-8ce7-ba6f466e7f80")
 		(effects
 			(font
 				(size 1.2 1.2)

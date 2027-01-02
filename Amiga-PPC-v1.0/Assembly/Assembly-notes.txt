@@ -49,11 +49,25 @@ Paste must be absent from the unused clock parts, PCI fingers, test points and t
 
 BOARD HANDLING AND ALIGNMENT
 
-Check the layout before using a stencil. C1 and C2 now lie parallel to the top edge, with their pad centres 7.10 mm inboard. U1 and C3 have moved 0.50 mm down. Their centres are now 7.95 mm and 4.00 mm below the top edge respectively (placement Y -52.950 and -49.000 mm). Retire all earlier front stencils and placement files. The same TDK 22 uF parts fit both builds. Their 1.10 x 2.40 mm pads have a 2.10 mm gap.
+Check the layout before using a stencil. C1 and C2 now lie parallel to the top edge, with their pad centres 7.10 mm inboard. U1 and C3 have moved 0.50 mm down. Their centres are now 7.95 mm and 4.00 mm below the top edge respectively (placement Y -52.950 and -49.000 mm). Retire front stencils and placement files that predate the U1 and C3 move. The new power legends on both faces do not change paste or placement. The same TDK 22 uF parts fit both builds. Their 1.10 x 2.40 mm pads have a 2.10 mm gap.
 
 For manual assembly, support the bare carrier and fan plate, cut the three perforated tabs on the right before placing components and remove debris. Avoid flexing the carrier. For machine assembly, obtain the assembler's panel drawing first. Check clearance for U1 and C3, support for the fan plate, process rails, tooling holes and fiducials for both sides. The supplied outline has no SMT rails or optical fiducials.
 
-Reflow U1 before fitting the through-hole headers. Check its orientation and solder joints. Allow for the nominal 1.45 mm gap between the U1 body and the PrPMC outline when checking the fit.
+U1 ASSEMBLY WITH SOLDER PASTE AND HOT AIR
+
+Fit U1 (Murata OKL-T/6-W12P-C) before the through-hole headers. For prototype assembly, use a hot air station with board preheating if you can control and verify the reflow profile. An oven is also suitable. The 12 joints are under the module, so an iron alone will not reliably reach them.
+
+1. Print solder paste on all 12 U1 lands with the matching front stencil. Check for even deposits and bridges. Align pin 1 with the dot on the PCB.
+2. Support the board and preheat it evenly from below. Use gentle, even airflow over the module to avoid disturbing parts on U1 or nearby components.
+3. Monitor the temperature at a representative solder joint with a thermocouple. Follow the paste supplier's profile within Murata's limits for the alloy. The station display shows air temperature, not the joint temperature. If the profile cannot be verified, use a controlled reflow process.
+4. Leave U1 undisturbed while the solder solidifies. Inspect alignment and visible joints under magnification. Visual inspection cannot confirm all the hidden joints. Check for shorts and perform the TP5 to TP6 test below before fitting the PrPMC.
+
+Murata OKL-T/6-W12 series, soldering guidelines, page 16
+https://www.murata.com/-/media/webrenewal/products/power/datasheet/okl-t6-w12.ashx?cvid=20200224053011000000&la=en-sg#page=16
+
+Allow for the nominal 1.45 mm gap between the U1 body and the PrPMC outline when checking the fit.
+
+THROUGH-HOLE HEADERS
 
 Hand solder J2, J5 and J6. Each ground pad has four thermal spokes on each inner plane, with a 0.35 mm gap. The spokes are 0.40 mm wide on J2 pins 2 and 3 and 0.30 mm wide on J5 pin 1 and J6 pin 1. Inspect wetting and barrel fill on the first board.
 
@@ -63,7 +77,7 @@ Fit J2, J5 and J6 from the top with their mating openings towards +X. See Throug
 
 In the same view, J11 and J12 have pad 1 at the top left and odd pads towards the bracket. Check both rows against the unpowered module. Check the locating pegs and mated height of J11 and J12, U1 pin 1, the D1 cathode at pad 1 and the converter reflow profile. C6 to C30 use the 25 specified 47 nF, 50 V capacitors, exceeding the 16 V nominal PCB marking. J1 is the card edge. TP1 to TP6 are probe pads. Leave the detachable plate bare during assembly.
 
-AUX POWER REQUIRED appears beside J2. Keep the host off and disconnected from the mains while fitting or removing J2. Never power the host with the carrier installed and J2 unplugged. Both clock options leave inputs connected to the live PCI bus without their normal 3.3 V supply.
+AUX POWER REQUIRED appears below J2 / FDD IN on the front and beside the J2 pin labels on the back. The front also reads 12V IN / 3.3V OUT and NO SLOT 3V3. Keep the host off and disconnected from the mains while fitting or removing J2. Never power the host with the carrier installed and J2 unplugged. Both clock options leave inputs connected to the live PCI bus without their normal 3.3 V supply.
 
 With power off and the PrPMC removed, inspect both connector rows and check for shorts. Verify the auxiliary lead and use the same switched supply as the host. TP1 is fused 12 V. TP2 is unfused 5 V before F2. A reversed J2 lead would put 12 V on TP2 and the 5 V fan header J5. TP3 and TP4 are local 3.3 V and ground at U1. TP5 and TP6 check the same pair near J12.
 

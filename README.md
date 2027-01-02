@@ -24,7 +24,7 @@ A four-layer, 32-bit PCI carrier for the **Motorola / Emerson PRPMC8005E-1259** 
 
 **C35 is a provisional 15 pF C0G capacitor** at the CLKOUT feedback pin (U2 pin 8) on the buffered assembly. Validate the phase under load before considering a different value. Leave C32, C33 and C34 empty in both assemblies.
 
-**Check the layout before assembly.** This Rev 1.0 has **AUX POWER REQUIRED** beside J2, C1 and C2 parallel to the top edge, and thermal reliefs on the J2, J5 and J6 ground pins. The centres of U1 and C3 are 7.95 mm and 4.00 mm from the top edge respectively. Earlier Rev 1.0 front stencils will put paste in the wrong place. Use the board, stencil and placement files from the same download.
+**Check the layout before assembly.** Look for **AUX POWER REQUIRED** below J2 on the front and beside its pin labels on the back. C1 and C2 run parallel to the top edge. The ground pins of J2, J5 and J6 have thermal reliefs. The centres of U1 and C3 are 7.95 mm and 4.00 mm from the top edge respectively. Front stencils made before U1 and C3 moved will put paste in the wrong place. This silkscreen update keeps the same pad positions as the thermal relief layout. Use the board, stencil and placement files from the same download.
 
 The [clock routes](Amiga-PPC-v1.0/Reference/Clock-lengths.csv) stay on the front layer with no vias. The buffered input measures **65.983 mm** to REF and the output **46.290 mm** from CLK4 to J11. The direct route measures **119.196 mm**. Neither path has been timed on the hardware. See [electrical checks](REVIEW.md#electrical-checks) for test conditions.
 

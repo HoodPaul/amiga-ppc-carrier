@@ -20,7 +20,7 @@ D1,Front,D1,GRN K,"Green, low current",Kingbright,APT2012LZGCK
 F1,Front,F1,2.5A F,"2.5 A fast, 63 V DC",Bel,C1F 2.5
 F2,Front,F2,0.5A T,"0.5 A slow, 63 V DC",Bourns,SF-1206S050-2
 F3,Front,F3,0.5A T,"0.5 A slow, 63 V DC",Bourns,SF-1206S050-2
-J2,Front,J2 / FDD IN,171826-4 / AUX POWER REQUIRED,"4-pin Berg, 2.5 mm",TE,171826-4
+J2,Front,J2 / FDD IN,171826-4 / AUX POWER REQUIRED (both faces) / 12V IN / 3.3V OUT / NO SLOT 3V3 (front),"4-pin Berg, 2.5 mm",TE,171826-4
 J5,Front,J5 / 5V FAN,XH,"XH 2-pin, 2.5 mm",JST,S2B-XH-A(LF)(SN)
 J6,Front,J6 / 12V FAN,XH,"XH 2-pin, 2.5 mm",JST,S2B-XH-A(LF)(SN)
 J11,Front,J11,MOLEX  71439-0164,64-way PMC receptacle,Molex,71439-0164
