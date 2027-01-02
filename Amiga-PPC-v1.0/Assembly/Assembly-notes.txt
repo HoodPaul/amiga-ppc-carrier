@@ -49,11 +49,13 @@ Paste must be absent from the unused clock parts, PCI fingers, test points and t
 
 BOARD HANDLING AND ALIGNMENT
 
-Check the layout before using a stencil. C1 and C2 now lie parallel to the top edge, with their pad centres 7.10 mm inboard. Retire the old stencil and placement files for the vertical parts. The same TDK 22 uF parts fit both builds. Their 1.10 x 2.40 mm pads have a 2.10 mm gap.
+Check the layout before using a stencil. C1 and C2 now lie parallel to the top edge, with their pad centres 7.10 mm inboard. U1 and C3 have moved 0.50 mm down. Their centres are now 7.95 mm and 4.00 mm below the top edge respectively (placement Y -52.950 and -49.000 mm). Retire all earlier front stencils and placement files. The same TDK 22 uF parts fit both builds. Their 1.10 x 2.40 mm pads have a 2.10 mm gap.
 
 For manual assembly, support the bare carrier and fan plate, cut the three perforated tabs on the right before placing components and remove debris. Avoid flexing the carrier. For machine assembly, obtain the assembler's panel drawing first. Check clearance for U1 and C3, support for the fan plate, process rails, tooling holes and fiducials for both sides. The supplied outline has no SMT rails or optical fiducials.
 
-J2 pins 2 and 3, J5 pin 1 and J6 pin 1 connect directly to both ground planes. Allow for heat sinking and check solder wetting and hole fill.
+Reflow U1 before fitting the through-hole headers. Check its orientation and solder joints. Allow for the nominal 1.45 mm gap between the U1 body and the PrPMC outline when checking the fit.
+
+Hand solder J2, J5 and J6. Each ground pad has four thermal spokes on each inner plane, with a 0.35 mm gap. The spokes are 0.40 mm wide on J2 pins 2 and 3 and 0.30 mm wide on J5 pin 1 and J6 pin 1. Inspect wetting and barrel fill on the first board.
 
 COMMON PARTS AND PRE-POWER CHECKS
 
